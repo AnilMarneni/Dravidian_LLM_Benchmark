@@ -1,0 +1,81 @@
+version: '3.8'
+
+services:
+  # Database container
+  mongodb:
+    image: mongo:6.0
+    container_name: indicparam-mongodb
+    ports:
+      - "27019:27017"
+    volumes:
+      - mongo-data:/data/db
+    networks:
+      - indicparam-network
+
+  # Task Queue & Cache container
+  redis:
+    image: redis:7.0-alpine
+    container_name: indicparam-redis
+    ports:
+      - "6379:6379"
+    networks:
+      - indicparam-network
+
+  # Node Express gateway
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: indicparam-backend
+    ports:
+      - "5000:5000"
+    environment:
+      - PORT=5000
+      - MONGODB_URI=mongodb://mongodb:27017/indicparam
+      - REDIS_URL=redis://redis:6379
+      - FASTAPI_SERVICE_URL=http://ai-service:8000
+      - JWT_SECRET=supersecretkeyreplaceinproduction_indicparam_2026
+      - NODE_ENV=development
+    depends_on:
+      - mongodb
+      - redis
+    networks:
+      - indicparam-network
+
+  # FastAPI NLP microservice
+  ai-service:
+    build:
+      context: ./ai-service
+      dockerfile: Dockerfile
+    container_name: indicparam-ai-service
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - NODE_ENV=development
+    networks:
+      - indicparam-network
+
+  # Vite-React client interface
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: indicparam-frontend
+    ports:
+      - "3000:3000"
+    environment:
+      - VITE_API_URL=http://localhost:5000/api
+    depends_on:
+      - backend
+    networks:
+      - indicparam-network
+
+volumes:
+  mongo-data:
+
+networks:
+  indicparam-network:
+    driver: bridge
