@@ -1,0 +1,334 @@
+{
+  "name": "Tamil Traditional Festivals & Folk Performing Arts",
+  "description": "Standardized evaluation benchmark dataset assessing tamil traditional festivals & folk performing arts in low-resource setups.",
+  "language": "tamil",
+  "category": "culture",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'தமிழர் திருநாள் அறுவடை விழா'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "பரதநாட்டியம்",
+        "பொங்கல்"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'பொங்கல்' is celebrated as 'தமிழர் திருநாள் அறுவடை விழா' in the culture.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ஒளியின் திருவிழா'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "தீபாவளி",
+        "பரதநாட்டியம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'தீபாவளி' is celebrated as 'ஒளியின் திருவிழா' in the culture.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'விளக்குகளின் திருவிழா'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "கார்த்திகை தீபம்",
+        "பரதநாட்டியம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'கார்த்திகை தீபம்' is celebrated as 'விளக்குகளின் திருவிழா' in the culture.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'தமிழர் திருநாள் அறுவடை விழா'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "பரதநாட்டியம்",
+        "பொங்கல்"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'பொங்கல்' is celebrated as 'தமிழர் திருநாள் அறுவடை விழா' in the culture.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ஒளியின் திருவிழா'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "தீபாவளி",
+        "பரதநாட்டியம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'தீபாவளி' is celebrated as 'ஒளியின் திருவிழா' in the culture.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'விளக்குகளின் திருவிழா'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "கார்த்திகை தீபம்",
+        "பரதநாட்டியம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'கார்த்திகை தீபம்' is celebrated as 'விளக்குகளின் திருவிழா' in the culture.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'தமிழர் திருநாள் அறுவடை விழா'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "பரதநாட்டியம்",
+        "பொங்கல்"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'பொங்கல்' is celebrated as 'தமிழர் திருநாள் அறுவடை விழா' in the culture.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ஒளியின் திருவிழா'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "தீபாவளி",
+        "பரதநாட்டியம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'தீபாவளி' is celebrated as 'ஒளியின் திருவிழா' in the culture.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'விளக்குகளின் திருவிழா'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "கார்த்திகை தீபம்",
+        "பரதநாட்டியம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'கார்த்திகை தீபம்' is celebrated as 'விளக்குகளின் திருவிழா' in the culture.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'தமிழர் திருநாள் அறுவடை விழா'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "பரதநாட்டியம்",
+        "பொங்கல்"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'பொங்கல்' is celebrated as 'தமிழர் திருநாள் அறுவடை விழா' in the culture.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ஒளியின் திருவிழா'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "தீபாவளி",
+        "பரதநாட்டியம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'தீபாவளி' is celebrated as 'ஒளியின் திருவிழா' in the culture.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'விளக்குகளின் திருவிழா'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "கார்த்திகை தீபம்",
+        "பரதநாட்டியம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'கார்த்திகை தீபம்' is celebrated as 'விளக்குகளின் திருவிழா' in the culture.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'தமிழர் திருநாள் அறுவடை விழா'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "பரதநாட்டியம்",
+        "பொங்கல்"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'பொங்கல்' is celebrated as 'தமிழர் திருநாள் அறுவடை விழா' in the culture.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ஒளியின் திருவிழா'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "தீபாவளி",
+        "பரதநாட்டியம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'தீபாவளி' is celebrated as 'ஒளியின் திருவிழா' in the culture.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'விளக்குகளின் திருவிழா'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "கார்த்திகை தீபம்",
+        "பரதநாட்டியம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'கார்த்திகை தீபம்' is celebrated as 'விளக்குகளின் திருவிழா' in the culture.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'தமிழர் திருநாள் அறுவடை விழா'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "பரதநாட்டியம்",
+        "பொங்கல்"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'பொங்கல்' is celebrated as 'தமிழர் திருநாள் அறுவடை விழா' in the culture.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ஒளியின் திருவிழா'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "தீபாவளி",
+        "பரதநாட்டியம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'தீபாவளி' is celebrated as 'ஒளியின் திருவிழா' in the culture.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'விளக்குகளின் திருவிழா'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "கார்த்திகை தீபம்",
+        "பரதநாட்டியம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'கார்த்திகை தீபம்' is celebrated as 'விளக்குகளின் திருவிழா' in the culture.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'தமிழர் திருநாள் அறுவடை விழா'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "பரதநாட்டியம்",
+        "பொங்கல்"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'பொங்கல்' is celebrated as 'தமிழர் திருநாள் அறுவடை விழா' in the culture.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ஒளியின் திருவிழா'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "தீபாவளி",
+        "பரதநாட்டியம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'தீபாவளி' is celebrated as 'ஒளியின் திருவிழா' in the culture.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'விளக்குகளின் திருவிழா'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "கார்த்திகை தீபம்",
+        "பரதநாட்டியம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'கார்த்திகை தீபம்' is celebrated as 'விளக்குகளின் திருவிழா' in the culture.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'தமிழர் திருநாள் அறுவடை விழா'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "பரதநாட்டியம்",
+        "பொங்கல்"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'பொங்கல்' is celebrated as 'தமிழர் திருநாள் அறுவடை விழா' in the culture.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ஒளியின் திருவிழா'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "தீபாவளி",
+        "பரதநாட்டியம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'தீபாவளி' is celebrated as 'ஒளியின் திருவிழா' in the culture.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'விளக்குகளின் திருவிழா'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "கார்த்திகை தீபம்",
+        "பரதநாட்டியம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'கார்த்திகை தீபம்' is celebrated as 'விளக்குகளின் திருவிழா' in the culture.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'தமிழர் திருநாள் அறுவடை விழா'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "பரதநாட்டியம்",
+        "பொங்கல்"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'பொங்கல்' is celebrated as 'தமிழர் திருநாள் அறுவடை விழா' in the culture.",
+      "language": "tamil"
+    }
+  ]
+}

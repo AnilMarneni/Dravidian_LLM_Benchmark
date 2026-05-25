@@ -1,0 +1,334 @@
+{
+  "name": "Malayalam Modern Technical Terminology",
+  "description": "Standardized evaluation benchmark dataset assessing malayalam modern technical terminology in low-resource setups.",
+  "language": "malayalam",
+  "category": "general_knowledge",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'വിവരസാങ്കേതികവിദ്യയിൽ 'Computer' എന്നതിനെ മലയാളത്തിൽ എന്ത് വിളിക്കുന്നു?'",
+      "options": [
+        "ടെലിവിഷൻ",
+        "മൊബൈൽ",
+        "റേഡിയോ",
+        "സംഗണകം"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The term 'സംഗണകം' is the accepted standard linguistic equivalent for this technology.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ആഗോള ശൃംഖലയായ 'Internet' എന്നതിനെ മലയാളത്തിൽ എന്ത് വിളിക്കുന്നു?'",
+      "options": [
+        "ഇന്റർനെറ്റ്",
+        "ടെലിവിഷൻ",
+        "മൊബൈൽ",
+        "റേഡിയോ"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'ഇന്റർനെറ്റ്' is the accepted standard linguistic equivalent for this technology.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'വിവരസാങ്കേതികവിദ്യയിൽ 'Computer' എന്നതിനെ മലയാളത്തിൽ എന്ത് വിളിക്കുന്നു?'",
+      "options": [
+        "ടെലിവിഷൻ",
+        "മൊബൈൽ",
+        "റേഡിയോ",
+        "സംഗണകം"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The term 'സംഗണകം' is the accepted standard linguistic equivalent for this technology.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ആഗോള ശൃംഖലയായ 'Internet' എന്നതിനെ മലയാളത്തിൽ എന്ത് വിളിക്കുന്നു?'",
+      "options": [
+        "ഇന്റർനെറ്റ്",
+        "ടെലിവിഷൻ",
+        "മൊബൈൽ",
+        "റേഡിയോ"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'ഇന്റർനെറ്റ്' is the accepted standard linguistic equivalent for this technology.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'വിവരസാങ്കേതികവിദ്യയിൽ 'Computer' എന്നതിനെ മലയാളത്തിൽ എന്ത് വിളിക്കുന്നു?'",
+      "options": [
+        "ടെലിവിഷൻ",
+        "മൊബൈൽ",
+        "റേഡിയോ",
+        "സംഗണകം"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The term 'സംഗണകം' is the accepted standard linguistic equivalent for this technology.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ആഗോള ശൃംഖലയായ 'Internet' എന്നതിനെ മലയാളത്തിൽ എന്ത് വിളിക്കുന്നു?'",
+      "options": [
+        "ഇന്റർനെറ്റ്",
+        "ടെലിവിഷൻ",
+        "മൊബൈൽ",
+        "റേഡിയോ"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'ഇന്റർനെറ്റ്' is the accepted standard linguistic equivalent for this technology.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'വിവരസാങ്കേതികവിദ്യയിൽ 'Computer' എന്നതിനെ മലയാളത്തിൽ എന്ത് വിളിക്കുന്നു?'",
+      "options": [
+        "ടെലിവിഷൻ",
+        "മൊബൈൽ",
+        "റേഡിയോ",
+        "സംഗണകം"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The term 'സംഗണകം' is the accepted standard linguistic equivalent for this technology.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ആഗോള ശൃംഖലയായ 'Internet' എന്നതിനെ മലയാളത്തിൽ എന്ത് വിളിക്കുന്നു?'",
+      "options": [
+        "ഇന്റർനെറ്റ്",
+        "ടെലിവിഷൻ",
+        "മൊബൈൽ",
+        "റേഡിയോ"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'ഇന്റർനെറ്റ്' is the accepted standard linguistic equivalent for this technology.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'വിവരസാങ്കേതികവിദ്യയിൽ 'Computer' എന്നതിനെ മലയാളത്തിൽ എന്ത് വിളിക്കുന്നു?'",
+      "options": [
+        "ടെലിവിഷൻ",
+        "മൊബൈൽ",
+        "റേഡിയോ",
+        "സംഗണകം"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The term 'സംഗണകം' is the accepted standard linguistic equivalent for this technology.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ആഗോള ശൃംഖലയായ 'Internet' എന്നതിനെ മലയാളത്തിൽ എന്ത് വിളിക്കുന്നു?'",
+      "options": [
+        "ഇന്റർനെറ്റ്",
+        "ടെലിവിഷൻ",
+        "മൊബൈൽ",
+        "റേഡിയോ"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'ഇന്റർനെറ്റ്' is the accepted standard linguistic equivalent for this technology.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'വിവരസാങ്കേതികവിദ്യയിൽ 'Computer' എന്നതിനെ മലയാളത്തിൽ എന്ത് വിളിക്കുന്നു?'",
+      "options": [
+        "ടെലിവിഷൻ",
+        "മൊബൈൽ",
+        "റേഡിയോ",
+        "സംഗണകം"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The term 'സംഗണകം' is the accepted standard linguistic equivalent for this technology.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ആഗോള ശൃംഖലയായ 'Internet' എന്നതിനെ മലയാളത്തിൽ എന്ത് വിളിക്കുന്നു?'",
+      "options": [
+        "ഇന്റർനെറ്റ്",
+        "ടെലിവിഷൻ",
+        "മൊബൈൽ",
+        "റേഡിയോ"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'ഇന്റർനെറ്റ്' is the accepted standard linguistic equivalent for this technology.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'വിവരസാങ്കേതികവിദ്യയിൽ 'Computer' എന്നതിനെ മലയാളത്തിൽ എന്ത് വിളിക്കുന്നു?'",
+      "options": [
+        "ടെലിവിഷൻ",
+        "മൊബൈൽ",
+        "റേഡിയോ",
+        "സംഗണകം"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The term 'സംഗണകം' is the accepted standard linguistic equivalent for this technology.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ആഗോള ശൃംഖലയായ 'Internet' എന്നതിനെ മലയാളത്തിൽ എന്ത് വിളിക്കുന്നു?'",
+      "options": [
+        "ഇന്റർനെറ്റ്",
+        "ടെലിവിഷൻ",
+        "മൊബൈൽ",
+        "റേഡിയോ"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'ഇന്റർനെറ്റ്' is the accepted standard linguistic equivalent for this technology.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'വിവരസാങ്കേതികവിദ്യയിൽ 'Computer' എന്നതിനെ മലയാളത്തിൽ എന്ത് വിളിക്കുന്നു?'",
+      "options": [
+        "ടെലിവിഷൻ",
+        "മൊബൈൽ",
+        "റേഡിയോ",
+        "സംഗണകം"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The term 'സംഗണകം' is the accepted standard linguistic equivalent for this technology.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ആഗോള ശൃംഖലയായ 'Internet' എന്നതിനെ മലയാളത്തിൽ എന്ത് വിളിക്കുന്നു?'",
+      "options": [
+        "ഇന്റർനെറ്റ്",
+        "ടെലിവിഷൻ",
+        "മൊബൈൽ",
+        "റേഡിയോ"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'ഇന്റർനെറ്റ്' is the accepted standard linguistic equivalent for this technology.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'വിവരസാങ്കേതികവിദ്യയിൽ 'Computer' എന്നതിനെ മലയാളത്തിൽ എന്ത് വിളിക്കുന്നു?'",
+      "options": [
+        "ടെലിവിഷൻ",
+        "മൊബൈൽ",
+        "റേഡിയോ",
+        "സംഗണകം"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The term 'സംഗണകം' is the accepted standard linguistic equivalent for this technology.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ആഗോള ശൃംഖലയായ 'Internet' എന്നതിനെ മലയാളത്തിൽ എന്ത് വിളിക്കുന്നു?'",
+      "options": [
+        "ഇന്റർനെറ്റ്",
+        "ടെലിവിഷൻ",
+        "മൊബൈൽ",
+        "റേഡിയോ"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'ഇന്റർനെറ്റ്' is the accepted standard linguistic equivalent for this technology.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'വിവരസാങ്കേതികവിദ്യയിൽ 'Computer' എന്നതിനെ മലയാളത്തിൽ എന്ത് വിളിക്കുന്നു?'",
+      "options": [
+        "ടെലിവിഷൻ",
+        "മൊബൈൽ",
+        "റേഡിയോ",
+        "സംഗണകം"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The term 'സംഗണകം' is the accepted standard linguistic equivalent for this technology.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ആഗോള ശൃംഖലയായ 'Internet' എന്നതിനെ മലയാളത്തിൽ എന്ത് വിളിക്കുന്നു?'",
+      "options": [
+        "ഇന്റർനെറ്റ്",
+        "ടെലിവിഷൻ",
+        "മൊബൈൽ",
+        "റേഡിയോ"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'ഇന്റർനെറ്റ്' is the accepted standard linguistic equivalent for this technology.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'വിവരസാങ്കേതികവിദ്യയിൽ 'Computer' എന്നതിനെ മലയാളത്തിൽ എന്ത് വിളിക്കുന്നു?'",
+      "options": [
+        "ടെലിവിഷൻ",
+        "മൊബൈൽ",
+        "റേഡിയോ",
+        "സംഗണകം"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The term 'സംഗണകം' is the accepted standard linguistic equivalent for this technology.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ആഗോള ശൃംഖലയായ 'Internet' എന്നതിനെ മലയാളത്തിൽ എന്ത് വിളിക്കുന്നു?'",
+      "options": [
+        "ഇന്റർനെറ്റ്",
+        "ടെലിവിഷൻ",
+        "മൊബൈൽ",
+        "റേഡിയോ"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'ഇന്റർനെറ്റ്' is the accepted standard linguistic equivalent for this technology.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'വിവരസാങ്കേതികവിദ്യയിൽ 'Computer' എന്നതിനെ മലയാളത്തിൽ എന്ത് വിളിക്കുന്നു?'",
+      "options": [
+        "ടെലിവിഷൻ",
+        "മൊബൈൽ",
+        "റേഡിയോ",
+        "സംഗണകം"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The term 'സംഗണകം' is the accepted standard linguistic equivalent for this technology.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ആഗോള ശൃംഖലയായ 'Internet' എന്നതിനെ മലയാളത്തിൽ എന്ത് വിളിക്കുന്നു?'",
+      "options": [
+        "ഇന്റർനെറ്റ്",
+        "ടെലിവിഷൻ",
+        "മൊബൈൽ",
+        "റേഡിയോ"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'ഇന്റർനെറ്റ്' is the accepted standard linguistic equivalent for this technology.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'വിവരസാങ്കേതികവിദ്യയിൽ 'Computer' എന്നതിനെ മലയാളത്തിൽ എന്ത് വിളിക്കുന്നു?'",
+      "options": [
+        "ടെലിവിഷൻ",
+        "മൊബൈൽ",
+        "റേഡിയോ",
+        "സംഗണകം"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The term 'സംഗണകം' is the accepted standard linguistic equivalent for this technology.",
+      "language": "malayalam"
+    }
+  ]
+}

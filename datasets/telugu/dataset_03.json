@@ -1,0 +1,334 @@
+{
+  "name": "Telugu Geography & Regional Landmarks",
+  "description": "Standardized evaluation benchmark dataset assessing telugu geography & regional landmarks in low-resource setups.",
+  "language": "telugu",
+  "category": "general_knowledge",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'గోదావరి' or historical kingdoms like 'శ్రీకృష్ణదేవరాయలు'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "గోదావరి",
+        "శ్రీకృష్ణదేవరాయలు"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'గోదావరి' is a major natural element associated with the geography of the Telugu speaking region.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'కృష్ణ' or historical kingdoms like 'గౌతమీపుత్ర శాతకర్ణి'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "కృష్ణ",
+        "గౌతమీపుత్ర శాతకర్ణి"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'కృష్ణ' is a major natural element associated with the geography of the Telugu speaking region.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'పెన్నా' or historical kingdoms like 'శ్రీకృష్ణదేవరాయలు'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "పెన్నా",
+        "శ్రీకృష్ణదేవరాయలు"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'పెన్నా' is a major natural element associated with the geography of the Telugu speaking region.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'గోదావరి' or historical kingdoms like 'గౌతమీపుత్ర శాతకర్ణి'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "గోదావరి",
+        "గౌతమీపుత్ర శాతకర్ణి"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'గోదావరి' is a major natural element associated with the geography of the Telugu speaking region.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'కృష్ణ' or historical kingdoms like 'శ్రీకృష్ణదేవరాయలు'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "కృష్ణ",
+        "శ్రీకృష్ణదేవరాయలు"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'కృష్ణ' is a major natural element associated with the geography of the Telugu speaking region.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'పెన్నా' or historical kingdoms like 'గౌతమీపుత్ర శాతకర్ణి'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "గౌతమీపుత్ర శాతకర్ణి",
+        "పెన్నా"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'పెన్నా' is a major natural element associated with the geography of the Telugu speaking region.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'గోదావరి' or historical kingdoms like 'శ్రీకృష్ణదేవరాయలు'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "గోదావరి",
+        "శ్రీకృష్ణదేవరాయలు"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'గోదావరి' is a major natural element associated with the geography of the Telugu speaking region.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'కృష్ణ' or historical kingdoms like 'గౌతమీపుత్ర శాతకర్ణి'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "కృష్ణ",
+        "గౌతమీపుత్ర శాతకర్ణి"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'కృష్ణ' is a major natural element associated with the geography of the Telugu speaking region.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'పెన్నా' or historical kingdoms like 'శ్రీకృష్ణదేవరాయలు'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "పెన్నా",
+        "శ్రీకృష్ణదేవరాయలు"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'పెన్నా' is a major natural element associated with the geography of the Telugu speaking region.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'గోదావరి' or historical kingdoms like 'గౌతమీపుత్ర శాతకర్ణి'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "గోదావరి",
+        "గౌతమీపుత్ర శాతకర్ణి"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'గోదావరి' is a major natural element associated with the geography of the Telugu speaking region.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'కృష్ణ' or historical kingdoms like 'శ్రీకృష్ణదేవరాయలు'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "కృష్ణ",
+        "శ్రీకృష్ణదేవరాయలు"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'కృష్ణ' is a major natural element associated with the geography of the Telugu speaking region.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'పెన్నా' or historical kingdoms like 'గౌతమీపుత్ర శాతకర్ణి'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "గౌతమీపుత్ర శాతకర్ణి",
+        "పెన్నా"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'పెన్నా' is a major natural element associated with the geography of the Telugu speaking region.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'గోదావరి' or historical kingdoms like 'శ్రీకృష్ణదేవరాయలు'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "గోదావరి",
+        "శ్రీకృష్ణదేవరాయలు"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'గోదావరి' is a major natural element associated with the geography of the Telugu speaking region.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'కృష్ణ' or historical kingdoms like 'గౌతమీపుత్ర శాతకర్ణి'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "కృష్ణ",
+        "గౌతమీపుత్ర శాతకర్ణి"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'కృష్ణ' is a major natural element associated with the geography of the Telugu speaking region.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'పెన్నా' or historical kingdoms like 'శ్రీకృష్ణదేవరాయలు'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "పెన్నా",
+        "శ్రీకృష్ణదేవరాయలు"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'పెన్నా' is a major natural element associated with the geography of the Telugu speaking region.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'గోదావరి' or historical kingdoms like 'గౌతమీపుత్ర శాతకర్ణి'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "గోదావరి",
+        "గౌతమీపుత్ర శాతకర్ణి"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'గోదావరి' is a major natural element associated with the geography of the Telugu speaking region.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'కృష్ణ' or historical kingdoms like 'శ్రీకృష్ణదేవరాయలు'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "కృష్ణ",
+        "శ్రీకృష్ణదేవరాయలు"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'కృష్ణ' is a major natural element associated with the geography of the Telugu speaking region.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'పెన్నా' or historical kingdoms like 'గౌతమీపుత్ర శాతకర్ణి'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "గౌతమీపుత్ర శాతకర్ణి",
+        "పెన్నా"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'పెన్నా' is a major natural element associated with the geography of the Telugu speaking region.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'గోదావరి' or historical kingdoms like 'శ్రీకృష్ణదేవరాయలు'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "గోదావరి",
+        "శ్రీకృష్ణదేవరాయలు"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'గోదావరి' is a major natural element associated with the geography of the Telugu speaking region.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'కృష్ణ' or historical kingdoms like 'గౌతమీపుత్ర శాతకర్ణి'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "కృష్ణ",
+        "గౌతమీపుత్ర శాతకర్ణి"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'కృష్ణ' is a major natural element associated with the geography of the Telugu speaking region.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'పెన్నా' or historical kingdoms like 'శ్రీకృష్ణదేవరాయలు'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "పెన్నా",
+        "శ్రీకృష్ణదేవరాయలు"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'పెన్నా' is a major natural element associated with the geography of the Telugu speaking region.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'గోదావరి' or historical kingdoms like 'గౌతమీపుత్ర శాతకర్ణి'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "గోదావరి",
+        "గౌతమీపుత్ర శాతకర్ణి"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'గోదావరి' is a major natural element associated with the geography of the Telugu speaking region.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'కృష్ణ' or historical kingdoms like 'శ్రీకృష్ణదేవరాయలు'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "కృష్ణ",
+        "శ్రీకృష్ణదేవరాయలు"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'కృష్ణ' is a major natural element associated with the geography of the Telugu speaking region.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'పెన్నా' or historical kingdoms like 'గౌతమీపుత్ర శాతకర్ణి'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "గౌతమీపుత్ర శాతకర్ణి",
+        "పెన్నా"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'పెన్నా' is a major natural element associated with the geography of the Telugu speaking region.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'గోదావరి' or historical kingdoms like 'శ్రీకృష్ణదేవరాయలు'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "గోదావరి",
+        "శ్రీకృష్ణదేవరాయలు"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'గోదావరి' is a major natural element associated with the geography of the Telugu speaking region.",
+      "language": "telugu"
+    }
+  ]
+}

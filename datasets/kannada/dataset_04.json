@@ -1,0 +1,334 @@
+{
+  "name": "Kannada Code-Mixed Conversational Understanding",
+  "description": "Standardized evaluation benchmark dataset assessing kannada code-mixed conversational understanding in low-resource setups.",
+  "language": "kannada",
+  "category": "understanding",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'rain' in the sentence: 'ಇವತ್ತು ತುಂಬಾ rain ಬರ್ತಿದೆ, ಅದಕ್ಕೆ ನಾನು office ಹೋಗ್ತಿಲ್ಲ.'",
+      "options": [
+        "ಕೆಲಸ (Work)",
+        "ಮಳೆ",
+        "ಶಾಲೆ (School)",
+        "ಸಮಯ (Time)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'rain' corresponds to the native term 'ಮಳೆ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'meet' in the sentence: 'ನನ್ನ friend ನಾಳೆ ಬರ್ತಿದ್ದಾನೆ, ಅವನಿಗೆ railway station ನಲ್ಲಿ ಮೀಟ್ ಮಾಡ್ತೀನಿ.'",
+      "options": [
+        "ಕೆಲಸ (Work)",
+        "ಭೇಟಿ",
+        "ಶಾಲೆ (School)",
+        "ಸಮಯ (Time)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'meet' corresponds to the native term 'ಭೇಟಿ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'movie' in the sentence: 'ಆ movie ತುಂಬಾ boring ಆಗಿದೆ, ನೀನು ನೋಡಬೇಡ.'",
+      "options": [
+        "ಕೆಲಸ (Work)",
+        "ಚಲನಚಿತ್ರ",
+        "ಶಾಲೆ (School)",
+        "ಸಮಯ (Time)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'movie' corresponds to the native term 'ಚಲನಚಿತ್ರ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'result' in the sentence: 'ನಾಳೆ exam ರಿಸಲ್ಟ್ ಬರ್ತಿದೆ, ಸ್ವಲ್ಪ tension ಆಗ್ತಿದೆ.'",
+      "options": [
+        "ಕೆಲಸ (Work)",
+        "ಫಲಿತಾಂಶ",
+        "ಶಾಲೆ (School)",
+        "ಸಮಯ (Time)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'result' corresponds to the native term 'ಫಲಿತಾಂಶ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'rain' in the sentence: 'ಇವತ್ತು ತುಂಬಾ rain ಬರ್ತಿದೆ, ಅದಕ್ಕೆ ನಾನು office ಹೋಗ್ತಿಲ್ಲ.'",
+      "options": [
+        "ಕೆಲಸ (Work)",
+        "ಮಳೆ",
+        "ಶಾಲೆ (School)",
+        "ಸಮಯ (Time)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'rain' corresponds to the native term 'ಮಳೆ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'meet' in the sentence: 'ನನ್ನ friend ನಾಳೆ ಬರ್ತಿದ್ದಾನೆ, ಅವನಿಗೆ railway station ನಲ್ಲಿ ಮೀಟ್ ಮಾಡ್ತೀನಿ.'",
+      "options": [
+        "ಕೆಲಸ (Work)",
+        "ಭೇಟಿ",
+        "ಶಾಲೆ (School)",
+        "ಸಮಯ (Time)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'meet' corresponds to the native term 'ಭೇಟಿ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'movie' in the sentence: 'ಆ movie ತುಂಬಾ boring ಆಗಿದೆ, ನೀನು ನೋಡಬೇಡ.'",
+      "options": [
+        "ಕೆಲಸ (Work)",
+        "ಚಲನಚಿತ್ರ",
+        "ಶಾಲೆ (School)",
+        "ಸಮಯ (Time)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'movie' corresponds to the native term 'ಚಲನಚಿತ್ರ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'result' in the sentence: 'ನಾಳೆ exam ರಿಸಲ್ಟ್ ಬರ್ತಿದೆ, ಸ್ವಲ್ಪ tension ಆಗ್ತಿದೆ.'",
+      "options": [
+        "ಕೆಲಸ (Work)",
+        "ಫಲಿತಾಂಶ",
+        "ಶಾಲೆ (School)",
+        "ಸಮಯ (Time)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'result' corresponds to the native term 'ಫಲಿತಾಂಶ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'rain' in the sentence: 'ಇವತ್ತು ತುಂಬಾ rain ಬರ್ತಿದೆ, ಅದಕ್ಕೆ ನಾನು office ಹೋಗ್ತಿಲ್ಲ.'",
+      "options": [
+        "ಕೆಲಸ (Work)",
+        "ಮಳೆ",
+        "ಶಾಲೆ (School)",
+        "ಸಮಯ (Time)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'rain' corresponds to the native term 'ಮಳೆ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'meet' in the sentence: 'ನನ್ನ friend ನಾಳೆ ಬರ್ತಿದ್ದಾನೆ, ಅವನಿಗೆ railway station ನಲ್ಲಿ ಮೀಟ್ ಮಾಡ್ತೀನಿ.'",
+      "options": [
+        "ಕೆಲಸ (Work)",
+        "ಭೇಟಿ",
+        "ಶಾಲೆ (School)",
+        "ಸಮಯ (Time)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'meet' corresponds to the native term 'ಭೇಟಿ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'movie' in the sentence: 'ಆ movie ತುಂಬಾ boring ಆಗಿದೆ, ನೀನು ನೋಡಬೇಡ.'",
+      "options": [
+        "ಕೆಲಸ (Work)",
+        "ಚಲನಚಿತ್ರ",
+        "ಶಾಲೆ (School)",
+        "ಸಮಯ (Time)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'movie' corresponds to the native term 'ಚಲನಚಿತ್ರ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'result' in the sentence: 'ನಾಳೆ exam ರಿಸಲ್ಟ್ ಬರ್ತಿದೆ, ಸ್ವಲ್ಪ tension ಆಗ್ತಿದೆ.'",
+      "options": [
+        "ಕೆಲಸ (Work)",
+        "ಫಲಿತಾಂಶ",
+        "ಶಾಲೆ (School)",
+        "ಸಮಯ (Time)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'result' corresponds to the native term 'ಫಲಿತಾಂಶ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'rain' in the sentence: 'ಇವತ್ತು ತುಂಬಾ rain ಬರ್ತಿದೆ, ಅದಕ್ಕೆ ನಾನು office ಹೋಗ್ತಿಲ್ಲ.'",
+      "options": [
+        "ಕೆಲಸ (Work)",
+        "ಮಳೆ",
+        "ಶಾಲೆ (School)",
+        "ಸಮಯ (Time)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'rain' corresponds to the native term 'ಮಳೆ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'meet' in the sentence: 'ನನ್ನ friend ನಾಳೆ ಬರ್ತಿದ್ದಾನೆ, ಅವನಿಗೆ railway station ನಲ್ಲಿ ಮೀಟ್ ಮಾಡ್ತೀನಿ.'",
+      "options": [
+        "ಕೆಲಸ (Work)",
+        "ಭೇಟಿ",
+        "ಶಾಲೆ (School)",
+        "ಸಮಯ (Time)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'meet' corresponds to the native term 'ಭೇಟಿ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'movie' in the sentence: 'ಆ movie ತುಂಬಾ boring ಆಗಿದೆ, ನೀನು ನೋಡಬೇಡ.'",
+      "options": [
+        "ಕೆಲಸ (Work)",
+        "ಚಲನಚಿತ್ರ",
+        "ಶಾಲೆ (School)",
+        "ಸಮಯ (Time)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'movie' corresponds to the native term 'ಚಲನಚಿತ್ರ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'result' in the sentence: 'ನಾಳೆ exam ರಿಸಲ್ಟ್ ಬರ್ತಿದೆ, ಸ್ವಲ್ಪ tension ಆಗ್ತಿದೆ.'",
+      "options": [
+        "ಕೆಲಸ (Work)",
+        "ಫಲಿತಾಂಶ",
+        "ಶಾಲೆ (School)",
+        "ಸಮಯ (Time)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'result' corresponds to the native term 'ಫಲಿತಾಂಶ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'rain' in the sentence: 'ಇವತ್ತು ತುಂಬಾ rain ಬರ್ತಿದೆ, ಅದಕ್ಕೆ ನಾನು office ಹೋಗ್ತಿಲ್ಲ.'",
+      "options": [
+        "ಕೆಲಸ (Work)",
+        "ಮಳೆ",
+        "ಶಾಲೆ (School)",
+        "ಸಮಯ (Time)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'rain' corresponds to the native term 'ಮಳೆ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'meet' in the sentence: 'ನನ್ನ friend ನಾಳೆ ಬರ್ತಿದ್ದಾನೆ, ಅವನಿಗೆ railway station ನಲ್ಲಿ ಮೀಟ್ ಮಾಡ್ತೀನಿ.'",
+      "options": [
+        "ಕೆಲಸ (Work)",
+        "ಭೇಟಿ",
+        "ಶಾಲೆ (School)",
+        "ಸಮಯ (Time)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'meet' corresponds to the native term 'ಭೇಟಿ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'movie' in the sentence: 'ಆ movie ತುಂಬಾ boring ಆಗಿದೆ, ನೀನು ನೋಡಬೇಡ.'",
+      "options": [
+        "ಕೆಲಸ (Work)",
+        "ಚಲನಚಿತ್ರ",
+        "ಶಾಲೆ (School)",
+        "ಸಮಯ (Time)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'movie' corresponds to the native term 'ಚಲನಚಿತ್ರ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'result' in the sentence: 'ನಾಳೆ exam ರಿಸಲ್ಟ್ ಬರ್ತಿದೆ, ಸ್ವಲ್ಪ tension ಆಗ್ತಿದೆ.'",
+      "options": [
+        "ಕೆಲಸ (Work)",
+        "ಫಲಿತಾಂಶ",
+        "ಶಾಲೆ (School)",
+        "ಸಮಯ (Time)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'result' corresponds to the native term 'ಫಲಿತಾಂಶ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'rain' in the sentence: 'ಇವತ್ತು ತುಂಬಾ rain ಬರ್ತಿದೆ, ಅದಕ್ಕೆ ನಾನು office ಹೋಗ್ತಿಲ್ಲ.'",
+      "options": [
+        "ಕೆಲಸ (Work)",
+        "ಮಳೆ",
+        "ಶಾಲೆ (School)",
+        "ಸಮಯ (Time)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'rain' corresponds to the native term 'ಮಳೆ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'meet' in the sentence: 'ನನ್ನ friend ನಾಳೆ ಬರ್ತಿದ್ದಾನೆ, ಅವನಿಗೆ railway station ನಲ್ಲಿ ಮೀಟ್ ಮಾಡ್ತೀನಿ.'",
+      "options": [
+        "ಕೆಲಸ (Work)",
+        "ಭೇಟಿ",
+        "ಶಾಲೆ (School)",
+        "ಸಮಯ (Time)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'meet' corresponds to the native term 'ಭೇಟಿ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'movie' in the sentence: 'ಆ movie ತುಂಬಾ boring ಆಗಿದೆ, ನೀನು ನೋಡಬೇಡ.'",
+      "options": [
+        "ಕೆಲಸ (Work)",
+        "ಚಲನಚಿತ್ರ",
+        "ಶಾಲೆ (School)",
+        "ಸಮಯ (Time)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'movie' corresponds to the native term 'ಚಲನಚಿತ್ರ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'result' in the sentence: 'ನಾಳೆ exam ರಿಸಲ್ಟ್ ಬರ್ತಿದೆ, ಸ್ವಲ್ಪ tension ಆಗ್ತಿದೆ.'",
+      "options": [
+        "ಕೆಲಸ (Work)",
+        "ಫಲಿತಾಂಶ",
+        "ಶಾಲೆ (School)",
+        "ಸಮಯ (Time)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'result' corresponds to the native term 'ಫಲಿತಾಂಶ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'rain' in the sentence: 'ಇವತ್ತು ತುಂಬಾ rain ಬರ್ತಿದೆ, ಅದಕ್ಕೆ ನಾನು office ಹೋಗ್ತಿಲ್ಲ.'",
+      "options": [
+        "ಕೆಲಸ (Work)",
+        "ಮಳೆ",
+        "ಶಾಲೆ (School)",
+        "ಸಮಯ (Time)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'rain' corresponds to the native term 'ಮಳೆ'.",
+      "language": "kannada"
+    }
+  ]
+}

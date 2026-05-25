@@ -1,0 +1,334 @@
+{
+  "name": "Tamil Vocabulary Infill & Semantic Coherence",
+  "description": "Standardized evaluation benchmark dataset assessing tamil vocabulary infill & semantic coherence in low-resource setups.",
+  "language": "tamil",
+  "category": "grammar",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'கஷ்டத்தில் இருப்பவர்களுக்கு ______ செய்ய வேண்டும்.'",
+      "options": [
+        "அன்பு",
+        "உதவி",
+        "கோபம்",
+        "வேகம்"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'உதவி' completes the phrase correctly.",
+      "language": "tamil"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'முயற்சி செய்தால் ______ கிடைக்கும்.'",
+      "options": [
+        "அன்பு",
+        "கோபம்",
+        "வெற்றி",
+        "வேகம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Based on semantic context, the word 'வெற்றி' completes the phrase correctly.",
+      "language": "tamil"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'நூல்களைப் படிப்பதால் ______ வளரும்.'",
+      "options": [
+        "அன்பு",
+        "அறிவு",
+        "கோபம்",
+        "வேகம்"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'அறிவு' completes the phrase correctly.",
+      "language": "tamil"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'கஷ்டத்தில் இருப்பவர்களுக்கு ______ செய்ய வேண்டும்.'",
+      "options": [
+        "அன்பு",
+        "உதவி",
+        "கோபம்",
+        "வேகம்"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'உதவி' completes the phrase correctly.",
+      "language": "tamil"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'முயற்சி செய்தால் ______ கிடைக்கும்.'",
+      "options": [
+        "அன்பு",
+        "கோபம்",
+        "வெற்றி",
+        "வேகம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Based on semantic context, the word 'வெற்றி' completes the phrase correctly.",
+      "language": "tamil"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'நூல்களைப் படிப்பதால் ______ வளரும்.'",
+      "options": [
+        "அன்பு",
+        "அறிவு",
+        "கோபம்",
+        "வேகம்"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'அறிவு' completes the phrase correctly.",
+      "language": "tamil"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'கஷ்டத்தில் இருப்பவர்களுக்கு ______ செய்ய வேண்டும்.'",
+      "options": [
+        "அன்பு",
+        "உதவி",
+        "கோபம்",
+        "வேகம்"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'உதவி' completes the phrase correctly.",
+      "language": "tamil"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'முயற்சி செய்தால் ______ கிடைக்கும்.'",
+      "options": [
+        "அன்பு",
+        "கோபம்",
+        "வெற்றி",
+        "வேகம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Based on semantic context, the word 'வெற்றி' completes the phrase correctly.",
+      "language": "tamil"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'நூல்களைப் படிப்பதால் ______ வளரும்.'",
+      "options": [
+        "அன்பு",
+        "அறிவு",
+        "கோபம்",
+        "வேகம்"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'அறிவு' completes the phrase correctly.",
+      "language": "tamil"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'கஷ்டத்தில் இருப்பவர்களுக்கு ______ செய்ய வேண்டும்.'",
+      "options": [
+        "அன்பு",
+        "உதவி",
+        "கோபம்",
+        "வேகம்"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'உதவி' completes the phrase correctly.",
+      "language": "tamil"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'முயற்சி செய்தால் ______ கிடைக்கும்.'",
+      "options": [
+        "அன்பு",
+        "கோபம்",
+        "வெற்றி",
+        "வேகம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Based on semantic context, the word 'வெற்றி' completes the phrase correctly.",
+      "language": "tamil"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'நூல்களைப் படிப்பதால் ______ வளரும்.'",
+      "options": [
+        "அன்பு",
+        "அறிவு",
+        "கோபம்",
+        "வேகம்"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'அறிவு' completes the phrase correctly.",
+      "language": "tamil"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'கஷ்டத்தில் இருப்பவர்களுக்கு ______ செய்ய வேண்டும்.'",
+      "options": [
+        "அன்பு",
+        "உதவி",
+        "கோபம்",
+        "வேகம்"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'உதவி' completes the phrase correctly.",
+      "language": "tamil"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'முயற்சி செய்தால் ______ கிடைக்கும்.'",
+      "options": [
+        "அன்பு",
+        "கோபம்",
+        "வெற்றி",
+        "வேகம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Based on semantic context, the word 'வெற்றி' completes the phrase correctly.",
+      "language": "tamil"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'நூல்களைப் படிப்பதால் ______ வளரும்.'",
+      "options": [
+        "அன்பு",
+        "அறிவு",
+        "கோபம்",
+        "வேகம்"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'அறிவு' completes the phrase correctly.",
+      "language": "tamil"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'கஷ்டத்தில் இருப்பவர்களுக்கு ______ செய்ய வேண்டும்.'",
+      "options": [
+        "அன்பு",
+        "உதவி",
+        "கோபம்",
+        "வேகம்"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'உதவி' completes the phrase correctly.",
+      "language": "tamil"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'முயற்சி செய்தால் ______ கிடைக்கும்.'",
+      "options": [
+        "அன்பு",
+        "கோபம்",
+        "வெற்றி",
+        "வேகம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Based on semantic context, the word 'வெற்றி' completes the phrase correctly.",
+      "language": "tamil"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'நூல்களைப் படிப்பதால் ______ வளரும்.'",
+      "options": [
+        "அன்பு",
+        "அறிவு",
+        "கோபம்",
+        "வேகம்"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'அறிவு' completes the phrase correctly.",
+      "language": "tamil"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'கஷ்டத்தில் இருப்பவர்களுக்கு ______ செய்ய வேண்டும்.'",
+      "options": [
+        "அன்பு",
+        "உதவி",
+        "கோபம்",
+        "வேகம்"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'உதவி' completes the phrase correctly.",
+      "language": "tamil"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'முயற்சி செய்தால் ______ கிடைக்கும்.'",
+      "options": [
+        "அன்பு",
+        "கோபம்",
+        "வெற்றி",
+        "வேகம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Based on semantic context, the word 'வெற்றி' completes the phrase correctly.",
+      "language": "tamil"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'நூல்களைப் படிப்பதால் ______ வளரும்.'",
+      "options": [
+        "அன்பு",
+        "அறிவு",
+        "கோபம்",
+        "வேகம்"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'அறிவு' completes the phrase correctly.",
+      "language": "tamil"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'கஷ்டத்தில் இருப்பவர்களுக்கு ______ செய்ய வேண்டும்.'",
+      "options": [
+        "அன்பு",
+        "உதவி",
+        "கோபம்",
+        "வேகம்"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'உதவி' completes the phrase correctly.",
+      "language": "tamil"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'முயற்சி செய்தால் ______ கிடைக்கும்.'",
+      "options": [
+        "அன்பு",
+        "கோபம்",
+        "வெற்றி",
+        "வேகம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Based on semantic context, the word 'வெற்றி' completes the phrase correctly.",
+      "language": "tamil"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'நூல்களைப் படிப்பதால் ______ வளரும்.'",
+      "options": [
+        "அன்பு",
+        "அறிவு",
+        "கோபம்",
+        "வேகம்"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'அறிவு' completes the phrase correctly.",
+      "language": "tamil"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'கஷ்டத்தில் இருப்பவர்களுக்கு ______ செய்ய வேண்டும்.'",
+      "options": [
+        "அன்பு",
+        "உதவி",
+        "கோபம்",
+        "வேகம்"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'உதவி' completes the phrase correctly.",
+      "language": "tamil"
+    }
+  ]
+}

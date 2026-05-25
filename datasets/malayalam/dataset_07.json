@@ -1,0 +1,334 @@
+{
+  "name": "Malayalam Vocabulary Infill & Semantic Coherence",
+  "description": "Standardized evaluation benchmark dataset assessing malayalam vocabulary infill & semantic coherence in low-resource setups.",
+  "language": "malayalam",
+  "category": "grammar",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'കഷ്ടതയിലുള്ളവർക്ക് ______ ചെയ്യണം.'",
+      "options": [
+        "കോപം",
+        "വേഗത",
+        "സഹായം",
+        "സ്നേഹം"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Based on semantic context, the word 'സഹായം' completes the phrase correctly.",
+      "language": "malayalam"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'ശ്രമിച്ചാൽ ______ ലഭിക്കും.'",
+      "options": [
+        "കോപം",
+        "വിജയം",
+        "വേഗത",
+        "സ്നേഹം"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'വിജയം' completes the phrase correctly.",
+      "language": "malayalam"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'പുസ്തകങ്ങൾ വായിച്ചാൽ ______ വളരും.'",
+      "options": [
+        "അറിവ്",
+        "കോപം",
+        "വേഗത",
+        "സ്നേഹം"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Based on semantic context, the word 'അറിവ്' completes the phrase correctly.",
+      "language": "malayalam"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'കഷ്ടതയിലുള്ളവർക്ക് ______ ചെയ്യണം.'",
+      "options": [
+        "കോപം",
+        "വേഗത",
+        "സഹായം",
+        "സ്നേഹം"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Based on semantic context, the word 'സഹായം' completes the phrase correctly.",
+      "language": "malayalam"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'ശ്രമിച്ചാൽ ______ ലഭിക്കും.'",
+      "options": [
+        "കോപം",
+        "വിജയം",
+        "വേഗത",
+        "സ്നേഹം"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'വിജയം' completes the phrase correctly.",
+      "language": "malayalam"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'പുസ്തകങ്ങൾ വായിച്ചാൽ ______ വളരും.'",
+      "options": [
+        "അറിവ്",
+        "കോപം",
+        "വേഗത",
+        "സ്നേഹം"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Based on semantic context, the word 'അറിവ്' completes the phrase correctly.",
+      "language": "malayalam"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'കഷ്ടതയിലുള്ളവർക്ക് ______ ചെയ്യണം.'",
+      "options": [
+        "കോപം",
+        "വേഗത",
+        "സഹായം",
+        "സ്നേഹം"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Based on semantic context, the word 'സഹായം' completes the phrase correctly.",
+      "language": "malayalam"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'ശ്രമിച്ചാൽ ______ ലഭിക്കും.'",
+      "options": [
+        "കോപം",
+        "വിജയം",
+        "വേഗത",
+        "സ്നേഹം"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'വിജയം' completes the phrase correctly.",
+      "language": "malayalam"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'പുസ്തകങ്ങൾ വായിച്ചാൽ ______ വളരും.'",
+      "options": [
+        "അറിവ്",
+        "കോപം",
+        "വേഗത",
+        "സ്നേഹം"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Based on semantic context, the word 'അറിവ്' completes the phrase correctly.",
+      "language": "malayalam"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'കഷ്ടതയിലുള്ളവർക്ക് ______ ചെയ്യണം.'",
+      "options": [
+        "കോപം",
+        "വേഗത",
+        "സഹായം",
+        "സ്നേഹം"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Based on semantic context, the word 'സഹായം' completes the phrase correctly.",
+      "language": "malayalam"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'ശ്രമിച്ചാൽ ______ ലഭിക്കും.'",
+      "options": [
+        "കോപം",
+        "വിജയം",
+        "വേഗത",
+        "സ്നേഹം"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'വിജയം' completes the phrase correctly.",
+      "language": "malayalam"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'പുസ്തകങ്ങൾ വായിച്ചാൽ ______ വളരും.'",
+      "options": [
+        "അറിവ്",
+        "കോപം",
+        "വേഗത",
+        "സ്നേഹം"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Based on semantic context, the word 'അറിവ്' completes the phrase correctly.",
+      "language": "malayalam"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'കഷ്ടതയിലുള്ളവർക്ക് ______ ചെയ്യണം.'",
+      "options": [
+        "കോപം",
+        "വേഗത",
+        "സഹായം",
+        "സ്നേഹം"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Based on semantic context, the word 'സഹായം' completes the phrase correctly.",
+      "language": "malayalam"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'ശ്രമിച്ചാൽ ______ ലഭിക്കും.'",
+      "options": [
+        "കോപം",
+        "വിജയം",
+        "വേഗത",
+        "സ്നേഹം"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'വിജയം' completes the phrase correctly.",
+      "language": "malayalam"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'പുസ്തകങ്ങൾ വായിച്ചാൽ ______ വളരും.'",
+      "options": [
+        "അറിവ്",
+        "കോപം",
+        "വേഗത",
+        "സ്നേഹം"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Based on semantic context, the word 'അറിവ്' completes the phrase correctly.",
+      "language": "malayalam"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'കഷ്ടതയിലുള്ളവർക്ക് ______ ചെയ്യണം.'",
+      "options": [
+        "കോപം",
+        "വേഗത",
+        "സഹായം",
+        "സ്നേഹം"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Based on semantic context, the word 'സഹായം' completes the phrase correctly.",
+      "language": "malayalam"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'ശ്രമിച്ചാൽ ______ ലഭിക്കും.'",
+      "options": [
+        "കോപം",
+        "വിജയം",
+        "വേഗത",
+        "സ്നേഹം"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'വിജയം' completes the phrase correctly.",
+      "language": "malayalam"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'പുസ്തകങ്ങൾ വായിച്ചാൽ ______ വളരും.'",
+      "options": [
+        "അറിവ്",
+        "കോപം",
+        "വേഗത",
+        "സ്നേഹം"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Based on semantic context, the word 'അറിവ്' completes the phrase correctly.",
+      "language": "malayalam"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'കഷ്ടതയിലുള്ളവർക്ക് ______ ചെയ്യണം.'",
+      "options": [
+        "കോപം",
+        "വേഗത",
+        "സഹായം",
+        "സ്നേഹം"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Based on semantic context, the word 'സഹായം' completes the phrase correctly.",
+      "language": "malayalam"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'ശ്രമിച്ചാൽ ______ ലഭിക്കും.'",
+      "options": [
+        "കോപം",
+        "വിജയം",
+        "വേഗത",
+        "സ്നേഹം"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'വിജയം' completes the phrase correctly.",
+      "language": "malayalam"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'പുസ്തകങ്ങൾ വായിച്ചാൽ ______ വളരും.'",
+      "options": [
+        "അറിവ്",
+        "കോപം",
+        "വേഗത",
+        "സ്നേഹം"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Based on semantic context, the word 'അറിവ്' completes the phrase correctly.",
+      "language": "malayalam"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'കഷ്ടതയിലുള്ളവർക്ക് ______ ചെയ്യണം.'",
+      "options": [
+        "കോപം",
+        "വേഗത",
+        "സഹായം",
+        "സ്നേഹം"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Based on semantic context, the word 'സഹായം' completes the phrase correctly.",
+      "language": "malayalam"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'ശ്രമിച്ചാൽ ______ ലഭിക്കും.'",
+      "options": [
+        "കോപം",
+        "വിജയം",
+        "വേഗത",
+        "സ്നേഹം"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'വിജയം' completes the phrase correctly.",
+      "language": "malayalam"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'പുസ്തകങ്ങൾ വായിച്ചാൽ ______ വളരും.'",
+      "options": [
+        "അറിവ്",
+        "കോപം",
+        "വേഗത",
+        "സ്നേഹം"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Based on semantic context, the word 'അറിവ്' completes the phrase correctly.",
+      "language": "malayalam"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'കഷ്ടതയിലുള്ളവർക്ക് ______ ചെയ്യണം.'",
+      "options": [
+        "കോപം",
+        "വേഗത",
+        "സഹായം",
+        "സ്നേഹം"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Based on semantic context, the word 'സഹായം' completes the phrase correctly.",
+      "language": "malayalam"
+    }
+  ]
+}

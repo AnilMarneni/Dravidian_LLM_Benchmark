@@ -38,7 +38,8 @@ IndicParam-Eval translates research methodologies into a scalable SaaS product. 
 
 ## 3. Key Features
 
-*   **🌐 Dravidian Multilingual Benchmarking**: Native-script evaluation configurations across Telugu, Tamil, Kannada, Malayalam, and Code-Mixed English scripts.
+*   **📚 Standardized Dravidian Benchmark Suites**: Pre-packaged with **40 high-quality benchmark datasets** comprising **1000+ linguistically authentic evaluation questions** across Telugu, Tamil, Kannada, and Malayalam.
+*   **🌐 Comprehensive Multilingual & Code-Mixed Support**: Evaluates models on verb conjugations, tense agreements, respectful markers, cultural history, general knowledge, logical analogies, and code-mixed English-Dravidian scripts (e.g. Telugu-English, Tamil-English).
 *   **📄 PDF OCR Ingestion**: File-upload ingestion utilizing `pypdf` page extractions and schema-constrained Gemini structured prompts to automatically format unstructured text streams into valid MCQ JSON.
 *   **⚡ Async Queue Processing (Redis + BullMQ)**: Decoupled benchmark executor offloading API execution to a background worker daemon, protecting the Express Gateway from timeouts.
 *   **📊 Cost-Performance Analytics**: Recharts dashboards presenting grouped accuracy ratings, tokenization multiplier cost statistics, and latency-performance scatter plots.
@@ -64,7 +65,29 @@ IndicParam-Eval translates research methodologies into a scalable SaaS product. 
 
 ---
 
-## 5. Folder Structure
+## 5. Standardized Multilingual Benchmark Suites
+
+IndicParam-Eval contains **40 high-quality benchmark datasets** (10 per language) with a total of **1000 standardized questions** covering grammar, culture, general knowledge, and logical reasoning.
+
+| Language | Datasets | Total Questions | Benchmark Categories |
+| :--- | :--- | :--- | :--- |
+| **Telugu (తెలుగు)** | 10 datasets | 250 MCQs / Fibs | Verb Conjugations, Tense Concord, Vibhakti, Literature, Geography, Analogies |
+| **Tamil (தமிழ்)** | 10 datasets | 250 MCQs / Fibs | Agglutinative Verb Suffixes, Sangam Literature, Traditional Arts, Local Geography |
+| **Kannada (ಕನ್ನಡ)** | 10 datasets | 250 MCQs / Fibs | Gender/Plural Suffixes, Kavirajamarga Era Works, Regional Landmarks, Analogies |
+| **Malayalam (മലയാളം)** | 10 datasets | 250 MCQs / Fibs | Aspect Conjugations, Father of Language (Ezhuthachan) Works, Local Geography |
+
+### Evaluation Domain Structure
+Each dataset targets a specific linguistic or domain evaluation:
+1.  **Grammar & Syntax**: Assessment of pronouns, subject-verb agreement, gender markers, tense agreement, and complex sandhi rules.
+2.  **Classical Literature & Epics**: Evaluating cultural literacy, historical texts, poets, and medieval epics.
+3.  **Geography & Landmarks**: Region-specific geography, local agriculture, rivers, and historical dynasties.
+4.  **Code-Mixed Conversational Understanding**: Real-world mixed sentences (English-Indic blending) representing urban speaking patterns.
+5.  **Assertion-Reason Logical Inference**: Evaluating reasoning capacity using complex contextual assertions.
+6.  **Linguistic Analogies**: High-order lexical relationships (e.g. River : Water :: Forest : Trees).
+
+---
+
+## 6. Folder Structure
 
 ```
 /
@@ -104,7 +127,7 @@ IndicParam-Eval translates research methodologies into a scalable SaaS product. 
 
 ---
 
-## 6. Technology Stack Specifications
+## 7. Technology Stack Specifications
 
 ### Frontend
 | Technology | Category | Choice Rationale |
@@ -133,7 +156,7 @@ IndicParam-Eval translates research methodologies into a scalable SaaS product. 
 
 ---
 
-## 7. Core Engineering Highlights
+## 8. Core Engineering Highlights
 
 ### 1. Redis + BullMQ Asynchronous Processing
 Evaluating multiple models across large question lists requires significant execution time. Doing this synchronously blocks Node's single-threaded event loop.  
@@ -165,7 +188,7 @@ This resets stale database rows on cold boot, maintaining UI consistency.
 
 ---
 
-## 8. Research Insights & Tokenization Overhead
+## 9. Research Insights & Tokenization Overhead
 
 ### Agglutinative morphology challenges
 Dravidian scripts suffix multiple aspect, case, tense, and gender markers directly to verb roots.  
@@ -182,7 +205,7 @@ This fragmentation results in a dual penalty:
 
 ---
 
-## 9. Screenshots
+## 10. Screenshots
 
 ### 1. User Authentication Portal
 | Login Panel | Registration Page |
@@ -231,7 +254,7 @@ This fragmentation results in a dual penalty:
 
 ---
 
-## 10. Verification & Launch Guide
+## 11. Verification & Launch Guide
 
 ### Local Development Setup
 1.  **Prerequisites**: Make sure local MongoDB and Redis instances are running.

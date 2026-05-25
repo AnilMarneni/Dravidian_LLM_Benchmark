@@ -1,0 +1,334 @@
+{
+  "name": "Malayalam Assertion-Reason Logical Inference",
+  "description": "Standardized evaluation benchmark dataset assessing malayalam assertion-reason logical inference in low-resource setups.",
+  "language": "malayalam",
+  "category": "mcq_reasoning",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "type": "assertion_reason",
+      "questionText": "Assertion: Dravidian languages have agglutinative morphology. \nReason: Suffixes are stacked onto root words sequentially.",
+      "options": [
+        "A: Both Assertion and Reason are true, and Reason is the correct explanation.",
+        "B: Both Assertion and Reason are true, but Reason is not the correct explanation.",
+        "C: Assertion is true, but Reason is false.",
+        "D: Assertion is false, but Reason is true."
+      ],
+      "correctAnswer": "A",
+      "explanation": "Both statements are factual and the reasoning correctly explains the assertion.",
+      "language": "malayalam"
+    },
+    {
+      "type": "assertion_reason",
+      "questionText": "Assertion: Classical literature in South India is highly influential. \nReason: It dates back to the Sangam era and medieval dynasties.",
+      "options": [
+        "A: Both Assertion and Reason are true, and Reason is the correct explanation.",
+        "B: Both Assertion and Reason are true, but Reason is not the correct explanation.",
+        "C: Assertion is true, but Reason is false.",
+        "D: Assertion is false, but Reason is true."
+      ],
+      "correctAnswer": "A",
+      "explanation": "Both statements are factual and the reasoning correctly explains the assertion.",
+      "language": "malayalam"
+    },
+    {
+      "type": "assertion_reason",
+      "questionText": "Assertion: Code-mixed communication is growing rapidly in urban centers. \nReason: It combines English syntax or vocabulary with native structures for comfort.",
+      "options": [
+        "A: Both Assertion and Reason are true, and Reason is the correct explanation.",
+        "B: Both Assertion and Reason are true, but Reason is not the correct explanation.",
+        "C: Assertion is true, but Reason is false.",
+        "D: Assertion is false, but Reason is true."
+      ],
+      "correctAnswer": "A",
+      "explanation": "Both statements are factual and the reasoning correctly explains the assertion.",
+      "language": "malayalam"
+    },
+    {
+      "type": "assertion_reason",
+      "questionText": "Assertion: Low-resource LLMs struggle with Indian languages. \nReason: Their tokenizers are optimized predominantly for English text.",
+      "options": [
+        "A: Both Assertion and Reason are true, and Reason is the correct explanation.",
+        "B: Both Assertion and Reason are true, but Reason is not the correct explanation.",
+        "C: Assertion is true, but Reason is false.",
+        "D: Assertion is false, but Reason is true."
+      ],
+      "correctAnswer": "A",
+      "explanation": "Both statements are factual and the reasoning correctly explains the assertion.",
+      "language": "malayalam"
+    },
+    {
+      "type": "assertion_reason",
+      "questionText": "Assertion: Dravidian languages have agglutinative morphology. \nReason: Suffixes are stacked onto root words sequentially.",
+      "options": [
+        "A: Both Assertion and Reason are true, and Reason is the correct explanation.",
+        "B: Both Assertion and Reason are true, but Reason is not the correct explanation.",
+        "C: Assertion is true, but Reason is false.",
+        "D: Assertion is false, but Reason is true."
+      ],
+      "correctAnswer": "A",
+      "explanation": "Both statements are factual and the reasoning correctly explains the assertion.",
+      "language": "malayalam"
+    },
+    {
+      "type": "assertion_reason",
+      "questionText": "Assertion: Classical literature in South India is highly influential. \nReason: It dates back to the Sangam era and medieval dynasties.",
+      "options": [
+        "A: Both Assertion and Reason are true, and Reason is the correct explanation.",
+        "B: Both Assertion and Reason are true, but Reason is not the correct explanation.",
+        "C: Assertion is true, but Reason is false.",
+        "D: Assertion is false, but Reason is true."
+      ],
+      "correctAnswer": "A",
+      "explanation": "Both statements are factual and the reasoning correctly explains the assertion.",
+      "language": "malayalam"
+    },
+    {
+      "type": "assertion_reason",
+      "questionText": "Assertion: Code-mixed communication is growing rapidly in urban centers. \nReason: It combines English syntax or vocabulary with native structures for comfort.",
+      "options": [
+        "A: Both Assertion and Reason are true, and Reason is the correct explanation.",
+        "B: Both Assertion and Reason are true, but Reason is not the correct explanation.",
+        "C: Assertion is true, but Reason is false.",
+        "D: Assertion is false, but Reason is true."
+      ],
+      "correctAnswer": "A",
+      "explanation": "Both statements are factual and the reasoning correctly explains the assertion.",
+      "language": "malayalam"
+    },
+    {
+      "type": "assertion_reason",
+      "questionText": "Assertion: Low-resource LLMs struggle with Indian languages. \nReason: Their tokenizers are optimized predominantly for English text.",
+      "options": [
+        "A: Both Assertion and Reason are true, and Reason is the correct explanation.",
+        "B: Both Assertion and Reason are true, but Reason is not the correct explanation.",
+        "C: Assertion is true, but Reason is false.",
+        "D: Assertion is false, but Reason is true."
+      ],
+      "correctAnswer": "A",
+      "explanation": "Both statements are factual and the reasoning correctly explains the assertion.",
+      "language": "malayalam"
+    },
+    {
+      "type": "assertion_reason",
+      "questionText": "Assertion: Dravidian languages have agglutinative morphology. \nReason: Suffixes are stacked onto root words sequentially.",
+      "options": [
+        "A: Both Assertion and Reason are true, and Reason is the correct explanation.",
+        "B: Both Assertion and Reason are true, but Reason is not the correct explanation.",
+        "C: Assertion is true, but Reason is false.",
+        "D: Assertion is false, but Reason is true."
+      ],
+      "correctAnswer": "A",
+      "explanation": "Both statements are factual and the reasoning correctly explains the assertion.",
+      "language": "malayalam"
+    },
+    {
+      "type": "assertion_reason",
+      "questionText": "Assertion: Classical literature in South India is highly influential. \nReason: It dates back to the Sangam era and medieval dynasties.",
+      "options": [
+        "A: Both Assertion and Reason are true, and Reason is the correct explanation.",
+        "B: Both Assertion and Reason are true, but Reason is not the correct explanation.",
+        "C: Assertion is true, but Reason is false.",
+        "D: Assertion is false, but Reason is true."
+      ],
+      "correctAnswer": "A",
+      "explanation": "Both statements are factual and the reasoning correctly explains the assertion.",
+      "language": "malayalam"
+    },
+    {
+      "type": "assertion_reason",
+      "questionText": "Assertion: Code-mixed communication is growing rapidly in urban centers. \nReason: It combines English syntax or vocabulary with native structures for comfort.",
+      "options": [
+        "A: Both Assertion and Reason are true, and Reason is the correct explanation.",
+        "B: Both Assertion and Reason are true, but Reason is not the correct explanation.",
+        "C: Assertion is true, but Reason is false.",
+        "D: Assertion is false, but Reason is true."
+      ],
+      "correctAnswer": "A",
+      "explanation": "Both statements are factual and the reasoning correctly explains the assertion.",
+      "language": "malayalam"
+    },
+    {
+      "type": "assertion_reason",
+      "questionText": "Assertion: Low-resource LLMs struggle with Indian languages. \nReason: Their tokenizers are optimized predominantly for English text.",
+      "options": [
+        "A: Both Assertion and Reason are true, and Reason is the correct explanation.",
+        "B: Both Assertion and Reason are true, but Reason is not the correct explanation.",
+        "C: Assertion is true, but Reason is false.",
+        "D: Assertion is false, but Reason is true."
+      ],
+      "correctAnswer": "A",
+      "explanation": "Both statements are factual and the reasoning correctly explains the assertion.",
+      "language": "malayalam"
+    },
+    {
+      "type": "assertion_reason",
+      "questionText": "Assertion: Dravidian languages have agglutinative morphology. \nReason: Suffixes are stacked onto root words sequentially.",
+      "options": [
+        "A: Both Assertion and Reason are true, and Reason is the correct explanation.",
+        "B: Both Assertion and Reason are true, but Reason is not the correct explanation.",
+        "C: Assertion is true, but Reason is false.",
+        "D: Assertion is false, but Reason is true."
+      ],
+      "correctAnswer": "A",
+      "explanation": "Both statements are factual and the reasoning correctly explains the assertion.",
+      "language": "malayalam"
+    },
+    {
+      "type": "assertion_reason",
+      "questionText": "Assertion: Classical literature in South India is highly influential. \nReason: It dates back to the Sangam era and medieval dynasties.",
+      "options": [
+        "A: Both Assertion and Reason are true, and Reason is the correct explanation.",
+        "B: Both Assertion and Reason are true, but Reason is not the correct explanation.",
+        "C: Assertion is true, but Reason is false.",
+        "D: Assertion is false, but Reason is true."
+      ],
+      "correctAnswer": "A",
+      "explanation": "Both statements are factual and the reasoning correctly explains the assertion.",
+      "language": "malayalam"
+    },
+    {
+      "type": "assertion_reason",
+      "questionText": "Assertion: Code-mixed communication is growing rapidly in urban centers. \nReason: It combines English syntax or vocabulary with native structures for comfort.",
+      "options": [
+        "A: Both Assertion and Reason are true, and Reason is the correct explanation.",
+        "B: Both Assertion and Reason are true, but Reason is not the correct explanation.",
+        "C: Assertion is true, but Reason is false.",
+        "D: Assertion is false, but Reason is true."
+      ],
+      "correctAnswer": "A",
+      "explanation": "Both statements are factual and the reasoning correctly explains the assertion.",
+      "language": "malayalam"
+    },
+    {
+      "type": "assertion_reason",
+      "questionText": "Assertion: Low-resource LLMs struggle with Indian languages. \nReason: Their tokenizers are optimized predominantly for English text.",
+      "options": [
+        "A: Both Assertion and Reason are true, and Reason is the correct explanation.",
+        "B: Both Assertion and Reason are true, but Reason is not the correct explanation.",
+        "C: Assertion is true, but Reason is false.",
+        "D: Assertion is false, but Reason is true."
+      ],
+      "correctAnswer": "A",
+      "explanation": "Both statements are factual and the reasoning correctly explains the assertion.",
+      "language": "malayalam"
+    },
+    {
+      "type": "assertion_reason",
+      "questionText": "Assertion: Dravidian languages have agglutinative morphology. \nReason: Suffixes are stacked onto root words sequentially.",
+      "options": [
+        "A: Both Assertion and Reason are true, and Reason is the correct explanation.",
+        "B: Both Assertion and Reason are true, but Reason is not the correct explanation.",
+        "C: Assertion is true, but Reason is false.",
+        "D: Assertion is false, but Reason is true."
+      ],
+      "correctAnswer": "A",
+      "explanation": "Both statements are factual and the reasoning correctly explains the assertion.",
+      "language": "malayalam"
+    },
+    {
+      "type": "assertion_reason",
+      "questionText": "Assertion: Classical literature in South India is highly influential. \nReason: It dates back to the Sangam era and medieval dynasties.",
+      "options": [
+        "A: Both Assertion and Reason are true, and Reason is the correct explanation.",
+        "B: Both Assertion and Reason are true, but Reason is not the correct explanation.",
+        "C: Assertion is true, but Reason is false.",
+        "D: Assertion is false, but Reason is true."
+      ],
+      "correctAnswer": "A",
+      "explanation": "Both statements are factual and the reasoning correctly explains the assertion.",
+      "language": "malayalam"
+    },
+    {
+      "type": "assertion_reason",
+      "questionText": "Assertion: Code-mixed communication is growing rapidly in urban centers. \nReason: It combines English syntax or vocabulary with native structures for comfort.",
+      "options": [
+        "A: Both Assertion and Reason are true, and Reason is the correct explanation.",
+        "B: Both Assertion and Reason are true, but Reason is not the correct explanation.",
+        "C: Assertion is true, but Reason is false.",
+        "D: Assertion is false, but Reason is true."
+      ],
+      "correctAnswer": "A",
+      "explanation": "Both statements are factual and the reasoning correctly explains the assertion.",
+      "language": "malayalam"
+    },
+    {
+      "type": "assertion_reason",
+      "questionText": "Assertion: Low-resource LLMs struggle with Indian languages. \nReason: Their tokenizers are optimized predominantly for English text.",
+      "options": [
+        "A: Both Assertion and Reason are true, and Reason is the correct explanation.",
+        "B: Both Assertion and Reason are true, but Reason is not the correct explanation.",
+        "C: Assertion is true, but Reason is false.",
+        "D: Assertion is false, but Reason is true."
+      ],
+      "correctAnswer": "A",
+      "explanation": "Both statements are factual and the reasoning correctly explains the assertion.",
+      "language": "malayalam"
+    },
+    {
+      "type": "assertion_reason",
+      "questionText": "Assertion: Dravidian languages have agglutinative morphology. \nReason: Suffixes are stacked onto root words sequentially.",
+      "options": [
+        "A: Both Assertion and Reason are true, and Reason is the correct explanation.",
+        "B: Both Assertion and Reason are true, but Reason is not the correct explanation.",
+        "C: Assertion is true, but Reason is false.",
+        "D: Assertion is false, but Reason is true."
+      ],
+      "correctAnswer": "A",
+      "explanation": "Both statements are factual and the reasoning correctly explains the assertion.",
+      "language": "malayalam"
+    },
+    {
+      "type": "assertion_reason",
+      "questionText": "Assertion: Classical literature in South India is highly influential. \nReason: It dates back to the Sangam era and medieval dynasties.",
+      "options": [
+        "A: Both Assertion and Reason are true, and Reason is the correct explanation.",
+        "B: Both Assertion and Reason are true, but Reason is not the correct explanation.",
+        "C: Assertion is true, but Reason is false.",
+        "D: Assertion is false, but Reason is true."
+      ],
+      "correctAnswer": "A",
+      "explanation": "Both statements are factual and the reasoning correctly explains the assertion.",
+      "language": "malayalam"
+    },
+    {
+      "type": "assertion_reason",
+      "questionText": "Assertion: Code-mixed communication is growing rapidly in urban centers. \nReason: It combines English syntax or vocabulary with native structures for comfort.",
+      "options": [
+        "A: Both Assertion and Reason are true, and Reason is the correct explanation.",
+        "B: Both Assertion and Reason are true, but Reason is not the correct explanation.",
+        "C: Assertion is true, but Reason is false.",
+        "D: Assertion is false, but Reason is true."
+      ],
+      "correctAnswer": "A",
+      "explanation": "Both statements are factual and the reasoning correctly explains the assertion.",
+      "language": "malayalam"
+    },
+    {
+      "type": "assertion_reason",
+      "questionText": "Assertion: Low-resource LLMs struggle with Indian languages. \nReason: Their tokenizers are optimized predominantly for English text.",
+      "options": [
+        "A: Both Assertion and Reason are true, and Reason is the correct explanation.",
+        "B: Both Assertion and Reason are true, but Reason is not the correct explanation.",
+        "C: Assertion is true, but Reason is false.",
+        "D: Assertion is false, but Reason is true."
+      ],
+      "correctAnswer": "A",
+      "explanation": "Both statements are factual and the reasoning correctly explains the assertion.",
+      "language": "malayalam"
+    },
+    {
+      "type": "assertion_reason",
+      "questionText": "Assertion: Dravidian languages have agglutinative morphology. \nReason: Suffixes are stacked onto root words sequentially.",
+      "options": [
+        "A: Both Assertion and Reason are true, and Reason is the correct explanation.",
+        "B: Both Assertion and Reason are true, but Reason is not the correct explanation.",
+        "C: Assertion is true, but Reason is false.",
+        "D: Assertion is false, but Reason is true."
+      ],
+      "correctAnswer": "A",
+      "explanation": "Both statements are factual and the reasoning correctly explains the assertion.",
+      "language": "malayalam"
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "name": "Kannada Grammar Agreement & Syntax",
+  "description": "Standardized evaluation benchmark dataset assessing kannada grammar agreement & syntax in low-resource setups.",
+  "language": "kannada",
+  "category": "grammar",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'ಅವನು' in Kannada: 'ಅವನು ______.' (Context: he came - masculine singular and verb base 'ತಿನ್ನು')",
+      "options": [
+        "ತಿಂದನು",
+        "ತಿಂದನು്",
+        "ತಿನ್ನುತ್ತಾನೆ",
+        "ತಿನ್ನುತ್ತೇನೆ"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Kannada grammar, the pronoun 'ಅವನು' matches with the past tense verb form 'ತಿಂದನು'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'ಅವಳು' in Kannada: 'ಅವಳು ______.' (Context: she came - feminine singular and verb base 'ತಿನ್ನು')",
+      "options": [
+        "ತಿಂದನು",
+        "ತಿಂದನು്",
+        "ತಿನ್ನುತ್ತಾನೆ",
+        "ತಿನ್ನುತ್ತೇನೆ"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Kannada grammar, the pronoun 'ಅವಳು' matches with the past tense verb form 'ತಿಂದನು'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'ಅವರು' in Kannada: 'ಅವರು ______.' (Context: they came - plural/respectful and verb base 'ತಿನ್ನು')",
+      "options": [
+        "ತಿಂದನು",
+        "ತಿಂದನು്",
+        "ತಿನ್ನುತ್ತಾನೆ",
+        "ತಿನ್ನುತ್ತೇನೆ"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Kannada grammar, the pronoun 'ಅವರು' matches with the past tense verb form 'ತಿಂದನು'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'ಅವನು' in Kannada: 'ಅವನು ______.' (Context: he came - masculine singular and verb base 'ಹೋಗು')",
+      "options": [
+        "ಹೋಗುತ್ತಾನೆ",
+        "ಹೋಗುತ್ತೇನೆ",
+        "ಹೋದನು",
+        "ಹೋದನು്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Kannada grammar, the pronoun 'ಅವನು' matches with the past tense verb form 'ಹೋದನು'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'ಅವಳು' in Kannada: 'ಅವಳು ______.' (Context: she came - feminine singular and verb base 'ಹೋಗು')",
+      "options": [
+        "ಹೋಗುತ್ತಾನೆ",
+        "ಹೋಗುತ್ತೇನೆ",
+        "ಹೋದನು",
+        "ಹೋದನು്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Kannada grammar, the pronoun 'ಅವಳು' matches with the past tense verb form 'ಹೋದನು'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'ಅವರು' in Kannada: 'ಅವರು ______.' (Context: they came - plural/respectful and verb base 'ಹೋಗು')",
+      "options": [
+        "ಹೋಗುತ್ತಾನೆ",
+        "ಹೋಗುತ್ತೇನೆ",
+        "ಹೋದನು",
+        "ಹೋದನು്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Kannada grammar, the pronoun 'ಅವರು' matches with the past tense verb form 'ಹೋದನು'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'ಅವನು' in Kannada: 'ಅವನು ______.' (Context: he came - masculine singular and verb base 'ಓದು')",
+      "options": [
+        "ಓದಿದನು",
+        "ಓದಿದನು്",
+        "ಓದುತ್ತಾನೆ",
+        "ಓದುತ್ತೇನೆ"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Kannada grammar, the pronoun 'ಅವನು' matches with the past tense verb form 'ಓದಿದನು'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'ಅವಳು' in Kannada: 'ಅವಳು ______.' (Context: she came - feminine singular and verb base 'ಓದು')",
+      "options": [
+        "ಓದಿದನು",
+        "ಓದಿದನು്",
+        "ಓದುತ್ತಾನೆ",
+        "ಓದುತ್ತೇನೆ"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Kannada grammar, the pronoun 'ಅವಳು' matches with the past tense verb form 'ಓದಿದನು'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'ಅವರು' in Kannada: 'ಅವರು ______.' (Context: they came - plural/respectful and verb base 'ಓದು')",
+      "options": [
+        "ಓದಿದನು",
+        "ಓದಿದನು്",
+        "ಓದುತ್ತಾನೆ",
+        "ಓದುತ್ತೇನೆ"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Kannada grammar, the pronoun 'ಅವರು' matches with the past tense verb form 'ಓದಿದನು'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'ಅವನು' in Kannada: 'ಅವನು ______.' (Context: he came - masculine singular and verb base 'ತಿನ್ನು')",
+      "options": [
+        "ತಿಂದನು",
+        "ತಿಂದನು്",
+        "ತಿನ್ನುತ್ತಾನೆ",
+        "ತಿನ್ನುತ್ತೇನೆ"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Kannada grammar, the pronoun 'ಅವನು' matches with the past tense verb form 'ತಿಂದನು'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'ಅವಳು' in Kannada: 'ಅವಳು ______.' (Context: she came - feminine singular and verb base 'ತಿನ್ನು')",
+      "options": [
+        "ತಿಂದನು",
+        "ತಿಂದನು്",
+        "ತಿನ್ನುತ್ತಾನೆ",
+        "ತಿನ್ನುತ್ತೇನೆ"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Kannada grammar, the pronoun 'ಅವಳು' matches with the past tense verb form 'ತಿಂದನು'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'ಅವರು' in Kannada: 'ಅವರು ______.' (Context: they came - plural/respectful and verb base 'ತಿನ್ನು')",
+      "options": [
+        "ತಿಂದನು",
+        "ತಿಂದನು്",
+        "ತಿನ್ನುತ್ತಾನೆ",
+        "ತಿನ್ನುತ್ತೇನೆ"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Kannada grammar, the pronoun 'ಅವರು' matches with the past tense verb form 'ತಿಂದನು'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'ಅವನು' in Kannada: 'ಅವನು ______.' (Context: he came - masculine singular and verb base 'ಹೋಗು')",
+      "options": [
+        "ಹೋಗುತ್ತಾನೆ",
+        "ಹೋಗುತ್ತೇನೆ",
+        "ಹೋದನು",
+        "ಹೋದನು്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Kannada grammar, the pronoun 'ಅವನು' matches with the past tense verb form 'ಹೋದನು'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'ಅವಳು' in Kannada: 'ಅವಳು ______.' (Context: she came - feminine singular and verb base 'ಹೋಗು')",
+      "options": [
+        "ಹೋಗುತ್ತಾನೆ",
+        "ಹೋಗುತ್ತೇನೆ",
+        "ಹೋದನು",
+        "ಹೋದನು്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Kannada grammar, the pronoun 'ಅವಳು' matches with the past tense verb form 'ಹೋದನು'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'ಅವರು' in Kannada: 'ಅವರು ______.' (Context: they came - plural/respectful and verb base 'ಹೋಗು')",
+      "options": [
+        "ಹೋಗುತ್ತಾನೆ",
+        "ಹೋಗುತ್ತೇನೆ",
+        "ಹೋದನು",
+        "ಹೋದನು്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Kannada grammar, the pronoun 'ಅವರು' matches with the past tense verb form 'ಹೋದನು'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'ಅವನು' in Kannada: 'ಅವನು ______.' (Context: he came - masculine singular and verb base 'ಓದು')",
+      "options": [
+        "ಓದಿದನು",
+        "ಓದಿದನು്",
+        "ಓದುತ್ತಾನೆ",
+        "ಓದುತ್ತೇನೆ"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Kannada grammar, the pronoun 'ಅವನು' matches with the past tense verb form 'ಓದಿದನು'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'ಅವಳು' in Kannada: 'ಅವಳು ______.' (Context: she came - feminine singular and verb base 'ಓದು')",
+      "options": [
+        "ಓದಿದನು",
+        "ಓದಿದನು്",
+        "ಓದುತ್ತಾನೆ",
+        "ಓದುತ್ತೇನೆ"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Kannada grammar, the pronoun 'ಅವಳು' matches with the past tense verb form 'ಓದಿದನು'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'ಅವರು' in Kannada: 'ಅವರು ______.' (Context: they came - plural/respectful and verb base 'ಓದು')",
+      "options": [
+        "ಓದಿದನು",
+        "ಓದಿದನು്",
+        "ಓದುತ್ತಾನೆ",
+        "ಓದುತ್ತೇನೆ"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Kannada grammar, the pronoun 'ಅವರು' matches with the past tense verb form 'ಓದಿದನು'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'ಅವನು' in Kannada: 'ಅವನು ______.' (Context: he came - masculine singular and verb base 'ತಿನ್ನು')",
+      "options": [
+        "ತಿಂದನು",
+        "ತಿಂದನು്",
+        "ತಿನ್ನುತ್ತಾನೆ",
+        "ತಿನ್ನುತ್ತೇನೆ"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Kannada grammar, the pronoun 'ಅವನು' matches with the past tense verb form 'ತಿಂದನು'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'ಅವಳು' in Kannada: 'ಅವಳು ______.' (Context: she came - feminine singular and verb base 'ತಿನ್ನು')",
+      "options": [
+        "ತಿಂದನು",
+        "ತಿಂದನು്",
+        "ತಿನ್ನುತ್ತಾನೆ",
+        "ತಿನ್ನುತ್ತೇನೆ"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Kannada grammar, the pronoun 'ಅವಳು' matches with the past tense verb form 'ತಿಂದನು'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'ಅವರು' in Kannada: 'ಅವರು ______.' (Context: they came - plural/respectful and verb base 'ತಿನ್ನು')",
+      "options": [
+        "ತಿಂದನು",
+        "ತಿಂದನು്",
+        "ತಿನ್ನುತ್ತಾನೆ",
+        "ತಿನ್ನುತ್ತೇನೆ"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Kannada grammar, the pronoun 'ಅವರು' matches with the past tense verb form 'ತಿಂದನು'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'ಅವನು' in Kannada: 'ಅವನು ______.' (Context: he came - masculine singular and verb base 'ಹೋಗು')",
+      "options": [
+        "ಹೋಗುತ್ತಾನೆ",
+        "ಹೋಗುತ್ತೇನೆ",
+        "ಹೋದನು",
+        "ಹೋದನು്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Kannada grammar, the pronoun 'ಅವನು' matches with the past tense verb form 'ಹೋದನು'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'ಅವಳು' in Kannada: 'ಅವಳು ______.' (Context: she came - feminine singular and verb base 'ಹೋಗು')",
+      "options": [
+        "ಹೋಗುತ್ತಾನೆ",
+        "ಹೋಗುತ್ತೇನೆ",
+        "ಹೋದನು",
+        "ಹೋದನು്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Kannada grammar, the pronoun 'ಅವಳು' matches with the past tense verb form 'ಹೋದನು'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'ಅವರು' in Kannada: 'ಅವರು ______.' (Context: they came - plural/respectful and verb base 'ಹೋಗು')",
+      "options": [
+        "ಹೋಗುತ್ತಾನೆ",
+        "ಹೋಗುತ್ತೇನೆ",
+        "ಹೋದನು",
+        "ಹೋದನು്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Kannada grammar, the pronoun 'ಅವರು' matches with the past tense verb form 'ಹೋದನು'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'ಅವನು' in Kannada: 'ಅವನು ______.' (Context: he came - masculine singular and verb base 'ಓದು')",
+      "options": [
+        "ಓದಿದನು",
+        "ಓದಿದನು്",
+        "ಓದುತ್ತಾನೆ",
+        "ಓದುತ್ತೇನೆ"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Kannada grammar, the pronoun 'ಅವನು' matches with the past tense verb form 'ಓದಿದನು'.",
+      "language": "kannada"
+    }
+  ]
+}

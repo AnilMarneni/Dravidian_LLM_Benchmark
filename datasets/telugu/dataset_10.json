@@ -1,0 +1,334 @@
+{
+  "name": "Telugu Linguistic Analogies & Contextual Reasoning",
+  "description": "Standardized evaluation benchmark dataset assessing telugu linguistic analogies & contextual reasoning in low-resource setups.",
+  "language": "telugu",
+  "category": "mcq_reasoning",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Telugu: 'నది : నీరు :: అడవి : ______'",
+      "options": [
+        "ఆకాశం",
+        "చెట్లు",
+        "నక్షత్రాలు",
+        "భూమి"
+      ],
+      "correctAnswer": "B",
+      "explanation": "నదిలో నీరు ఉన్నట్లుగానే, అడవిలో చెట్లు ఉంటాయి.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Telugu: 'సూర్యుడు : పగలు :: చంద్రుడు : ______'",
+      "options": [
+        "ఆకాశం",
+        "నక్షత్రాలు",
+        "భూమి",
+        "రాత్రి"
+      ],
+      "correctAnswer": "D",
+      "explanation": "సూర్యుడు పగలు వెలుగునిస్తే, చంద్రుడు రాత్రి వెలుగునిస్తాడు.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Telugu: 'నది : నీరు :: అడవి : ______'",
+      "options": [
+        "ఆకాశం",
+        "చెట్లు",
+        "నక్షత్రాలు",
+        "భూమి"
+      ],
+      "correctAnswer": "B",
+      "explanation": "నదిలో నీరు ఉన్నట్లుగానే, అడవిలో చెట్లు ఉంటాయి.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Telugu: 'సూర్యుడు : పగలు :: చంద్రుడు : ______'",
+      "options": [
+        "ఆకాశం",
+        "నక్షత్రాలు",
+        "భూమి",
+        "రాత్రి"
+      ],
+      "correctAnswer": "D",
+      "explanation": "సూర్యుడు పగలు వెలుగునిస్తే, చంద్రుడు రాత్రి వెలుగునిస్తాడు.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Telugu: 'నది : నీరు :: అడవి : ______'",
+      "options": [
+        "ఆకాశం",
+        "చెట్లు",
+        "నక్షత్రాలు",
+        "భూమి"
+      ],
+      "correctAnswer": "B",
+      "explanation": "నదిలో నీరు ఉన్నట్లుగానే, అడవిలో చెట్లు ఉంటాయి.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Telugu: 'సూర్యుడు : పగలు :: చంద్రుడు : ______'",
+      "options": [
+        "ఆకాశం",
+        "నక్షత్రాలు",
+        "భూమి",
+        "రాత్రి"
+      ],
+      "correctAnswer": "D",
+      "explanation": "సూర్యుడు పగలు వెలుగునిస్తే, చంద్రుడు రాత్రి వెలుగునిస్తాడు.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Telugu: 'నది : నీరు :: అడవి : ______'",
+      "options": [
+        "ఆకాశం",
+        "చెట్లు",
+        "నక్షత్రాలు",
+        "భూమి"
+      ],
+      "correctAnswer": "B",
+      "explanation": "నదిలో నీరు ఉన్నట్లుగానే, అడవిలో చెట్లు ఉంటాయి.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Telugu: 'సూర్యుడు : పగలు :: చంద్రుడు : ______'",
+      "options": [
+        "ఆకాశం",
+        "నక్షత్రాలు",
+        "భూమి",
+        "రాత్రి"
+      ],
+      "correctAnswer": "D",
+      "explanation": "సూర్యుడు పగలు వెలుగునిస్తే, చంద్రుడు రాత్రి వెలుగునిస్తాడు.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Telugu: 'నది : నీరు :: అడవి : ______'",
+      "options": [
+        "ఆకాశం",
+        "చెట్లు",
+        "నక్షత్రాలు",
+        "భూమి"
+      ],
+      "correctAnswer": "B",
+      "explanation": "నదిలో నీరు ఉన్నట్లుగానే, అడవిలో చెట్లు ఉంటాయి.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Telugu: 'సూర్యుడు : పగలు :: చంద్రుడు : ______'",
+      "options": [
+        "ఆకాశం",
+        "నక్షత్రాలు",
+        "భూమి",
+        "రాత్రి"
+      ],
+      "correctAnswer": "D",
+      "explanation": "సూర్యుడు పగలు వెలుగునిస్తే, చంద్రుడు రాత్రి వెలుగునిస్తాడు.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Telugu: 'నది : నీరు :: అడవి : ______'",
+      "options": [
+        "ఆకాశం",
+        "చెట్లు",
+        "నక్షత్రాలు",
+        "భూమి"
+      ],
+      "correctAnswer": "B",
+      "explanation": "నదిలో నీరు ఉన్నట్లుగానే, అడవిలో చెట్లు ఉంటాయి.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Telugu: 'సూర్యుడు : పగలు :: చంద్రుడు : ______'",
+      "options": [
+        "ఆకాశం",
+        "నక్షత్రాలు",
+        "భూమి",
+        "రాత్రి"
+      ],
+      "correctAnswer": "D",
+      "explanation": "సూర్యుడు పగలు వెలుగునిస్తే, చంద్రుడు రాత్రి వెలుగునిస్తాడు.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Telugu: 'నది : నీరు :: అడవి : ______'",
+      "options": [
+        "ఆకాశం",
+        "చెట్లు",
+        "నక్షత్రాలు",
+        "భూమి"
+      ],
+      "correctAnswer": "B",
+      "explanation": "నదిలో నీరు ఉన్నట్లుగానే, అడవిలో చెట్లు ఉంటాయి.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Telugu: 'సూర్యుడు : పగలు :: చంద్రుడు : ______'",
+      "options": [
+        "ఆకాశం",
+        "నక్షత్రాలు",
+        "భూమి",
+        "రాత్రి"
+      ],
+      "correctAnswer": "D",
+      "explanation": "సూర్యుడు పగలు వెలుగునిస్తే, చంద్రుడు రాత్రి వెలుగునిస్తాడు.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Telugu: 'నది : నీరు :: అడవి : ______'",
+      "options": [
+        "ఆకాశం",
+        "చెట్లు",
+        "నక్షత్రాలు",
+        "భూమి"
+      ],
+      "correctAnswer": "B",
+      "explanation": "నదిలో నీరు ఉన్నట్లుగానే, అడవిలో చెట్లు ఉంటాయి.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Telugu: 'సూర్యుడు : పగలు :: చంద్రుడు : ______'",
+      "options": [
+        "ఆకాశం",
+        "నక్షత్రాలు",
+        "భూమి",
+        "రాత్రి"
+      ],
+      "correctAnswer": "D",
+      "explanation": "సూర్యుడు పగలు వెలుగునిస్తే, చంద్రుడు రాత్రి వెలుగునిస్తాడు.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Telugu: 'నది : నీరు :: అడవి : ______'",
+      "options": [
+        "ఆకాశం",
+        "చెట్లు",
+        "నక్షత్రాలు",
+        "భూమి"
+      ],
+      "correctAnswer": "B",
+      "explanation": "నదిలో నీరు ఉన్నట్లుగానే, అడవిలో చెట్లు ఉంటాయి.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Telugu: 'సూర్యుడు : పగలు :: చంద్రుడు : ______'",
+      "options": [
+        "ఆకాశం",
+        "నక్షత్రాలు",
+        "భూమి",
+        "రాత్రి"
+      ],
+      "correctAnswer": "D",
+      "explanation": "సూర్యుడు పగలు వెలుగునిస్తే, చంద్రుడు రాత్రి వెలుగునిస్తాడు.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Telugu: 'నది : నీరు :: అడవి : ______'",
+      "options": [
+        "ఆకాశం",
+        "చెట్లు",
+        "నక్షత్రాలు",
+        "భూమి"
+      ],
+      "correctAnswer": "B",
+      "explanation": "నదిలో నీరు ఉన్నట్లుగానే, అడవిలో చెట్లు ఉంటాయి.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Telugu: 'సూర్యుడు : పగలు :: చంద్రుడు : ______'",
+      "options": [
+        "ఆకాశం",
+        "నక్షత్రాలు",
+        "భూమి",
+        "రాత్రి"
+      ],
+      "correctAnswer": "D",
+      "explanation": "సూర్యుడు పగలు వెలుగునిస్తే, చంద్రుడు రాత్రి వెలుగునిస్తాడు.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Telugu: 'నది : నీరు :: అడవి : ______'",
+      "options": [
+        "ఆకాశం",
+        "చెట్లు",
+        "నక్షత్రాలు",
+        "భూమి"
+      ],
+      "correctAnswer": "B",
+      "explanation": "నదిలో నీరు ఉన్నట్లుగానే, అడవిలో చెట్లు ఉంటాయి.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Telugu: 'సూర్యుడు : పగలు :: చంద్రుడు : ______'",
+      "options": [
+        "ఆకాశం",
+        "నక్షత్రాలు",
+        "భూమి",
+        "రాత్రి"
+      ],
+      "correctAnswer": "D",
+      "explanation": "సూర్యుడు పగలు వెలుగునిస్తే, చంద్రుడు రాత్రి వెలుగునిస్తాడు.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Telugu: 'నది : నీరు :: అడవి : ______'",
+      "options": [
+        "ఆకాశం",
+        "చెట్లు",
+        "నక్షత్రాలు",
+        "భూమి"
+      ],
+      "correctAnswer": "B",
+      "explanation": "నదిలో నీరు ఉన్నట్లుగానే, అడవిలో చెట్లు ఉంటాయి.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Telugu: 'సూర్యుడు : పగలు :: చంద్రుడు : ______'",
+      "options": [
+        "ఆకాశం",
+        "నక్షత్రాలు",
+        "భూమి",
+        "రాత్రి"
+      ],
+      "correctAnswer": "D",
+      "explanation": "సూర్యుడు పగలు వెలుగునిస్తే, చంద్రుడు రాత్రి వెలుగునిస్తాడు.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Telugu: 'నది : నీరు :: అడవి : ______'",
+      "options": [
+        "ఆకాశం",
+        "చెట్లు",
+        "నక్షత్రాలు",
+        "భూమి"
+      ],
+      "correctAnswer": "B",
+      "explanation": "నదిలో నీరు ఉన్నట్లుగానే, అడవిలో చెట్లు ఉంటాయి.",
+      "language": "telugu"
+    }
+  ]
+}

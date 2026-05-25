@@ -1,0 +1,334 @@
+{
+  "name": "Malayalam Code-Mixed Conversational Understanding",
+  "description": "Standardized evaluation benchmark dataset assessing malayalam code-mixed conversational understanding in low-resource setups.",
+  "language": "malayalam",
+  "category": "understanding",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'traffic' in the sentence: 'ഇന്ന് ഭയങ്കര traffic ആയിരുന്നു, അതുകൊണ്ട് ഞാൻ ലേറ്റായി.'",
+      "options": [
+        "ഗതാഗതം",
+        "ജോലി (Work)",
+        "സമയം (Time)",
+        "സിനിമ (Movie)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The code-mixed English word 'traffic' corresponds to the native term 'ഗതാഗതം'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'birthday' in the sentence: 'നാളെ എന്റെ class സുഹൃത്തിന്റെ birthday ആണ്, എനിക്ക് സമ്മാനം വാങ്ങണം.'",
+      "options": [
+        "ജന്മദിനം",
+        "ജോലി (Work)",
+        "സമയം (Time)",
+        "സിനിമ (Movie)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The code-mixed English word 'birthday' corresponds to the native term 'ജന്മദിനം'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'movie' in the sentence: 'ആ movie കണ്ടിട്ട് എനിക്ക് ഭയങ്കര ഇഷ്ടമായി, നല്ലൊരു കഥയാണ്.'",
+      "options": [
+        "ജോലി (Work)",
+        "സമയം (Time)",
+        "സിനിമ",
+        "സിനിമ (Movie)"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The code-mixed English word 'movie' corresponds to the native term 'സിനിമ'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'job' in the sentence: 'എനിക്ക് പുതിയൊരു job ഓഫർ കിട്ടിയിട്ടുണ്ട്, അടുത്ത മാസം ജോയിൻ ചെയ്യണം.'",
+      "options": [
+        "ജോലി",
+        "ജോലി (Work)",
+        "സമയം (Time)",
+        "സിനിമ (Movie)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The code-mixed English word 'job' corresponds to the native term 'ജോലി'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'traffic' in the sentence: 'ഇന്ന് ഭയങ്കര traffic ആയിരുന്നു, അതുകൊണ്ട് ഞാൻ ലേറ്റായി.'",
+      "options": [
+        "ഗതാഗതം",
+        "ജോലി (Work)",
+        "സമയം (Time)",
+        "സിനിമ (Movie)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The code-mixed English word 'traffic' corresponds to the native term 'ഗതാഗതം'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'birthday' in the sentence: 'നാളെ എന്റെ class സുഹൃത്തിന്റെ birthday ആണ്, എനിക്ക് സമ്മാനം വാങ്ങണം.'",
+      "options": [
+        "ജന്മദിനം",
+        "ജോലി (Work)",
+        "സമയം (Time)",
+        "സിനിമ (Movie)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The code-mixed English word 'birthday' corresponds to the native term 'ജന്മദിനം'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'movie' in the sentence: 'ആ movie കണ്ടിട്ട് എനിക്ക് ഭയങ്കര ഇഷ്ടമായി, നല്ലൊരു കഥയാണ്.'",
+      "options": [
+        "ജോലി (Work)",
+        "സമയം (Time)",
+        "സിനിമ",
+        "സിനിമ (Movie)"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The code-mixed English word 'movie' corresponds to the native term 'സിനിമ'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'job' in the sentence: 'എനിക്ക് പുതിയൊരു job ഓഫർ കിട്ടിയിട്ടുണ്ട്, അടുത്ത മാസം ജോയിൻ ചെയ്യണം.'",
+      "options": [
+        "ജോലി",
+        "ജോലി (Work)",
+        "സമയം (Time)",
+        "സിനിമ (Movie)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The code-mixed English word 'job' corresponds to the native term 'ജോലി'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'traffic' in the sentence: 'ഇന്ന് ഭയങ്കര traffic ആയിരുന്നു, അതുകൊണ്ട് ഞാൻ ലേറ്റായി.'",
+      "options": [
+        "ഗതാഗതം",
+        "ജോലി (Work)",
+        "സമയം (Time)",
+        "സിനിമ (Movie)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The code-mixed English word 'traffic' corresponds to the native term 'ഗതാഗതം'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'birthday' in the sentence: 'നാളെ എന്റെ class സുഹൃത്തിന്റെ birthday ആണ്, എനിക്ക് സമ്മാനം വാങ്ങണം.'",
+      "options": [
+        "ജന്മദിനം",
+        "ജോലി (Work)",
+        "സമയം (Time)",
+        "സിനിമ (Movie)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The code-mixed English word 'birthday' corresponds to the native term 'ജന്മദിനം'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'movie' in the sentence: 'ആ movie കണ്ടിട്ട് എനിക്ക് ഭയങ്കര ഇഷ്ടമായി, നല്ലൊരു കഥയാണ്.'",
+      "options": [
+        "ജോലി (Work)",
+        "സമയം (Time)",
+        "സിനിമ",
+        "സിനിമ (Movie)"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The code-mixed English word 'movie' corresponds to the native term 'സിനിമ'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'job' in the sentence: 'എനിക്ക് പുതിയൊരു job ഓഫർ കിട്ടിയിട്ടുണ്ട്, അടുത്ത മാസം ജോയിൻ ചെയ്യണം.'",
+      "options": [
+        "ജോലി",
+        "ജോലി (Work)",
+        "സമയം (Time)",
+        "സിനിമ (Movie)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The code-mixed English word 'job' corresponds to the native term 'ജോലി'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'traffic' in the sentence: 'ഇന്ന് ഭയങ്കര traffic ആയിരുന്നു, അതുകൊണ്ട് ഞാൻ ലേറ്റായി.'",
+      "options": [
+        "ഗതാഗതം",
+        "ജോലി (Work)",
+        "സമയം (Time)",
+        "സിനിമ (Movie)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The code-mixed English word 'traffic' corresponds to the native term 'ഗതാഗതം'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'birthday' in the sentence: 'നാളെ എന്റെ class സുഹൃത്തിന്റെ birthday ആണ്, എനിക്ക് സമ്മാനം വാങ്ങണം.'",
+      "options": [
+        "ജന്മദിനം",
+        "ജോലി (Work)",
+        "സമയം (Time)",
+        "സിനിമ (Movie)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The code-mixed English word 'birthday' corresponds to the native term 'ജന്മദിനം'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'movie' in the sentence: 'ആ movie കണ്ടിട്ട് എനിക്ക് ഭയങ്കര ഇഷ്ടമായി, നല്ലൊരു കഥയാണ്.'",
+      "options": [
+        "ജോലി (Work)",
+        "സമയം (Time)",
+        "സിനിമ",
+        "സിനിമ (Movie)"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The code-mixed English word 'movie' corresponds to the native term 'സിനിമ'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'job' in the sentence: 'എനിക്ക് പുതിയൊരു job ഓഫർ കിട്ടിയിട്ടുണ്ട്, അടുത്ത മാസം ജോയിൻ ചെയ്യണം.'",
+      "options": [
+        "ജോലി",
+        "ജോലി (Work)",
+        "സമയം (Time)",
+        "സിനിമ (Movie)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The code-mixed English word 'job' corresponds to the native term 'ജോലി'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'traffic' in the sentence: 'ഇന്ന് ഭയങ്കര traffic ആയിരുന്നു, അതുകൊണ്ട് ഞാൻ ലേറ്റായി.'",
+      "options": [
+        "ഗതാഗതം",
+        "ജോലി (Work)",
+        "സമയം (Time)",
+        "സിനിമ (Movie)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The code-mixed English word 'traffic' corresponds to the native term 'ഗതാഗതം'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'birthday' in the sentence: 'നാളെ എന്റെ class സുഹൃത്തിന്റെ birthday ആണ്, എനിക്ക് സമ്മാനം വാങ്ങണം.'",
+      "options": [
+        "ജന്മദിനം",
+        "ജോലി (Work)",
+        "സമയം (Time)",
+        "സിനിമ (Movie)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The code-mixed English word 'birthday' corresponds to the native term 'ജന്മദിനം'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'movie' in the sentence: 'ആ movie കണ്ടിട്ട് എനിക്ക് ഭയങ്കര ഇഷ്ടമായി, നല്ലൊരു കഥയാണ്.'",
+      "options": [
+        "ജോലി (Work)",
+        "സമയം (Time)",
+        "സിനിമ",
+        "സിനിമ (Movie)"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The code-mixed English word 'movie' corresponds to the native term 'സിനിമ'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'job' in the sentence: 'എനിക്ക് പുതിയൊരു job ഓഫർ കിട്ടിയിട്ടുണ്ട്, അടുത്ത മാസം ജോയിൻ ചെയ്യണം.'",
+      "options": [
+        "ജോലി",
+        "ജോലി (Work)",
+        "സമയം (Time)",
+        "സിനിമ (Movie)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The code-mixed English word 'job' corresponds to the native term 'ജോലി'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'traffic' in the sentence: 'ഇന്ന് ഭയങ്കര traffic ആയിരുന്നു, അതുകൊണ്ട് ഞാൻ ലേറ്റായി.'",
+      "options": [
+        "ഗതാഗതം",
+        "ജോലി (Work)",
+        "സമയം (Time)",
+        "സിനിമ (Movie)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The code-mixed English word 'traffic' corresponds to the native term 'ഗതാഗതം'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'birthday' in the sentence: 'നാളെ എന്റെ class സുഹൃത്തിന്റെ birthday ആണ്, എനിക്ക് സമ്മാനം വാങ്ങണം.'",
+      "options": [
+        "ജന്മദിനം",
+        "ജോലി (Work)",
+        "സമയം (Time)",
+        "സിനിമ (Movie)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The code-mixed English word 'birthday' corresponds to the native term 'ജന്മദിനം'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'movie' in the sentence: 'ആ movie കണ്ടിട്ട് എനിക്ക് ഭയങ്കര ഇഷ്ടമായി, നല്ലൊരു കഥയാണ്.'",
+      "options": [
+        "ജോലി (Work)",
+        "സമയം (Time)",
+        "സിനിമ",
+        "സിനിമ (Movie)"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The code-mixed English word 'movie' corresponds to the native term 'സിനിമ'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'job' in the sentence: 'എനിക്ക് പുതിയൊരു job ഓഫർ കിട്ടിയിട്ടുണ്ട്, അടുത്ത മാസം ജോയിൻ ചെയ്യണം.'",
+      "options": [
+        "ജോലി",
+        "ജോലി (Work)",
+        "സമയം (Time)",
+        "സിനിമ (Movie)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The code-mixed English word 'job' corresponds to the native term 'ജോലി'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'traffic' in the sentence: 'ഇന്ന് ഭയങ്കര traffic ആയിരുന്നു, അതുകൊണ്ട് ഞാൻ ലേറ്റായി.'",
+      "options": [
+        "ഗതാഗതം",
+        "ജോലി (Work)",
+        "സമയം (Time)",
+        "സിനിമ (Movie)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The code-mixed English word 'traffic' corresponds to the native term 'ഗതാഗതം'.",
+      "language": "malayalam"
+    }
+  ]
+}

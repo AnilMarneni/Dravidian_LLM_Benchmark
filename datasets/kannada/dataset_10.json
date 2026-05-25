@@ -1,0 +1,334 @@
+{
+  "name": "Kannada Linguistic Analogies & Contextual Reasoning",
+  "description": "Standardized evaluation benchmark dataset assessing kannada linguistic analogies & contextual reasoning in low-resource setups.",
+  "language": "kannada",
+  "category": "mcq_reasoning",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Kannada: 'ನದಿ : ನೀರು :: ಕಾಡು : ______'",
+      "options": [
+        "ಆಕಾಶ",
+        "ನಕ್ಷತ್ರಗಳು",
+        "ಭೂಮಿ",
+        "ಮರಗಳು"
+      ],
+      "correctAnswer": "D",
+      "explanation": "ನದಿಯಲ್ಲಿ ನೀರು ಇರುವಂತೆ, ಕಾಡಿನಲ್ಲಿ ಮರಗಳು ಇರುತ್ತವೆ.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Kannada: 'ಸೂರ್ಯ : ಹಗಲು :: ಚಂದ್ರ : ______'",
+      "options": [
+        "ಆಕಾಶ",
+        "ನಕ್ಷತ್ರಗಳು",
+        "ಭೂಮಿ",
+        "ರಾತ್ರಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "ಸೂರ್ಯ ಹಗಲಿನಲ್ಲಿ ಬೆಳಕು ನೀಡಿದರೆ, ಚಂದ್ರ ರಾತ್ರಿಯಲ್ಲಿ ಬೆಳಕು ನೀಡುತ್ತಾನೆ.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Kannada: 'ನದಿ : ನೀರು :: ಕಾಡು : ______'",
+      "options": [
+        "ಆಕಾಶ",
+        "ನಕ್ಷತ್ರಗಳು",
+        "ಭೂಮಿ",
+        "ಮರಗಳು"
+      ],
+      "correctAnswer": "D",
+      "explanation": "ನದಿಯಲ್ಲಿ ನೀರು ಇರುವಂತೆ, ಕಾಡಿನಲ್ಲಿ ಮರಗಳು ಇರುತ್ತವೆ.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Kannada: 'ಸೂರ್ಯ : ಹಗಲು :: ಚಂದ್ರ : ______'",
+      "options": [
+        "ಆಕಾಶ",
+        "ನಕ್ಷತ್ರಗಳು",
+        "ಭೂಮಿ",
+        "ರಾತ್ರಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "ಸೂರ್ಯ ಹಗಲಿನಲ್ಲಿ ಬೆಳಕು ನೀಡಿದರೆ, ಚಂದ್ರ ರಾತ್ರಿಯಲ್ಲಿ ಬೆಳಕು ನೀಡುತ್ತಾನೆ.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Kannada: 'ನದಿ : ನೀರು :: ಕಾಡು : ______'",
+      "options": [
+        "ಆಕಾಶ",
+        "ನಕ್ಷತ್ರಗಳು",
+        "ಭೂಮಿ",
+        "ಮರಗಳು"
+      ],
+      "correctAnswer": "D",
+      "explanation": "ನದಿಯಲ್ಲಿ ನೀರು ಇರುವಂತೆ, ಕಾಡಿನಲ್ಲಿ ಮರಗಳು ಇರುತ್ತವೆ.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Kannada: 'ಸೂರ್ಯ : ಹಗಲು :: ಚಂದ್ರ : ______'",
+      "options": [
+        "ಆಕಾಶ",
+        "ನಕ್ಷತ್ರಗಳು",
+        "ಭೂಮಿ",
+        "ರಾತ್ರಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "ಸೂರ್ಯ ಹಗಲಿನಲ್ಲಿ ಬೆಳಕು ನೀಡಿದರೆ, ಚಂದ್ರ ರಾತ್ರಿಯಲ್ಲಿ ಬೆಳಕು ನೀಡುತ್ತಾನೆ.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Kannada: 'ನದಿ : ನೀರು :: ಕಾಡು : ______'",
+      "options": [
+        "ಆಕಾಶ",
+        "ನಕ್ಷತ್ರಗಳು",
+        "ಭೂಮಿ",
+        "ಮರಗಳು"
+      ],
+      "correctAnswer": "D",
+      "explanation": "ನದಿಯಲ್ಲಿ ನೀರು ಇರುವಂತೆ, ಕಾಡಿನಲ್ಲಿ ಮರಗಳು ಇರುತ್ತವೆ.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Kannada: 'ಸೂರ್ಯ : ಹಗಲು :: ಚಂದ್ರ : ______'",
+      "options": [
+        "ಆಕಾಶ",
+        "ನಕ್ಷತ್ರಗಳು",
+        "ಭೂಮಿ",
+        "ರಾತ್ರಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "ಸೂರ್ಯ ಹಗಲಿನಲ್ಲಿ ಬೆಳಕು ನೀಡಿದರೆ, ಚಂದ್ರ ರಾತ್ರಿಯಲ್ಲಿ ಬೆಳಕು ನೀಡುತ್ತಾನೆ.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Kannada: 'ನದಿ : ನೀರು :: ಕಾಡು : ______'",
+      "options": [
+        "ಆಕಾಶ",
+        "ನಕ್ಷತ್ರಗಳು",
+        "ಭೂಮಿ",
+        "ಮರಗಳು"
+      ],
+      "correctAnswer": "D",
+      "explanation": "ನದಿಯಲ್ಲಿ ನೀರು ಇರುವಂತೆ, ಕಾಡಿನಲ್ಲಿ ಮರಗಳು ಇರುತ್ತವೆ.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Kannada: 'ಸೂರ್ಯ : ಹಗಲು :: ಚಂದ್ರ : ______'",
+      "options": [
+        "ಆಕಾಶ",
+        "ನಕ್ಷತ್ರಗಳು",
+        "ಭೂಮಿ",
+        "ರಾತ್ರಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "ಸೂರ್ಯ ಹಗಲಿನಲ್ಲಿ ಬೆಳಕು ನೀಡಿದರೆ, ಚಂದ್ರ ರಾತ್ರಿಯಲ್ಲಿ ಬೆಳಕು ನೀಡುತ್ತಾನೆ.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Kannada: 'ನದಿ : ನೀರು :: ಕಾಡು : ______'",
+      "options": [
+        "ಆಕಾಶ",
+        "ನಕ್ಷತ್ರಗಳು",
+        "ಭೂಮಿ",
+        "ಮರಗಳು"
+      ],
+      "correctAnswer": "D",
+      "explanation": "ನದಿಯಲ್ಲಿ ನೀರು ಇರುವಂತೆ, ಕಾಡಿನಲ್ಲಿ ಮರಗಳು ಇರುತ್ತವೆ.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Kannada: 'ಸೂರ್ಯ : ಹಗಲು :: ಚಂದ್ರ : ______'",
+      "options": [
+        "ಆಕಾಶ",
+        "ನಕ್ಷತ್ರಗಳು",
+        "ಭೂಮಿ",
+        "ರಾತ್ರಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "ಸೂರ್ಯ ಹಗಲಿನಲ್ಲಿ ಬೆಳಕು ನೀಡಿದರೆ, ಚಂದ್ರ ರಾತ್ರಿಯಲ್ಲಿ ಬೆಳಕು ನೀಡುತ್ತಾನೆ.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Kannada: 'ನದಿ : ನೀರು :: ಕಾಡು : ______'",
+      "options": [
+        "ಆಕಾಶ",
+        "ನಕ್ಷತ್ರಗಳು",
+        "ಭೂಮಿ",
+        "ಮರಗಳು"
+      ],
+      "correctAnswer": "D",
+      "explanation": "ನದಿಯಲ್ಲಿ ನೀರು ಇರುವಂತೆ, ಕಾಡಿನಲ್ಲಿ ಮರಗಳು ಇರುತ್ತವೆ.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Kannada: 'ಸೂರ್ಯ : ಹಗಲು :: ಚಂದ್ರ : ______'",
+      "options": [
+        "ಆಕಾಶ",
+        "ನಕ್ಷತ್ರಗಳು",
+        "ಭೂಮಿ",
+        "ರಾತ್ರಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "ಸೂರ್ಯ ಹಗಲಿನಲ್ಲಿ ಬೆಳಕು ನೀಡಿದರೆ, ಚಂದ್ರ ರಾತ್ರಿಯಲ್ಲಿ ಬೆಳಕು ನೀಡುತ್ತಾನೆ.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Kannada: 'ನದಿ : ನೀರು :: ಕಾಡು : ______'",
+      "options": [
+        "ಆಕಾಶ",
+        "ನಕ್ಷತ್ರಗಳು",
+        "ಭೂಮಿ",
+        "ಮರಗಳು"
+      ],
+      "correctAnswer": "D",
+      "explanation": "ನದಿಯಲ್ಲಿ ನೀರು ಇರುವಂತೆ, ಕಾಡಿನಲ್ಲಿ ಮರಗಳು ಇರುತ್ತವೆ.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Kannada: 'ಸೂರ್ಯ : ಹಗಲು :: ಚಂದ್ರ : ______'",
+      "options": [
+        "ಆಕಾಶ",
+        "ನಕ್ಷತ್ರಗಳು",
+        "ಭೂಮಿ",
+        "ರಾತ್ರಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "ಸೂರ್ಯ ಹಗಲಿನಲ್ಲಿ ಬೆಳಕು ನೀಡಿದರೆ, ಚಂದ್ರ ರಾತ್ರಿಯಲ್ಲಿ ಬೆಳಕು ನೀಡುತ್ತಾನೆ.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Kannada: 'ನದಿ : ನೀರು :: ಕಾಡು : ______'",
+      "options": [
+        "ಆಕಾಶ",
+        "ನಕ್ಷತ್ರಗಳು",
+        "ಭೂಮಿ",
+        "ಮರಗಳು"
+      ],
+      "correctAnswer": "D",
+      "explanation": "ನದಿಯಲ್ಲಿ ನೀರು ಇರುವಂತೆ, ಕಾಡಿನಲ್ಲಿ ಮರಗಳು ಇರುತ್ತವೆ.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Kannada: 'ಸೂರ್ಯ : ಹಗಲು :: ಚಂದ್ರ : ______'",
+      "options": [
+        "ಆಕಾಶ",
+        "ನಕ್ಷತ್ರಗಳು",
+        "ಭೂಮಿ",
+        "ರಾತ್ರಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "ಸೂರ್ಯ ಹಗಲಿನಲ್ಲಿ ಬೆಳಕು ನೀಡಿದರೆ, ಚಂದ್ರ ರಾತ್ರಿಯಲ್ಲಿ ಬೆಳಕು ನೀಡುತ್ತಾನೆ.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Kannada: 'ನದಿ : ನೀರು :: ಕಾಡು : ______'",
+      "options": [
+        "ಆಕಾಶ",
+        "ನಕ್ಷತ್ರಗಳು",
+        "ಭೂಮಿ",
+        "ಮರಗಳು"
+      ],
+      "correctAnswer": "D",
+      "explanation": "ನದಿಯಲ್ಲಿ ನೀರು ಇರುವಂತೆ, ಕಾಡಿನಲ್ಲಿ ಮರಗಳು ಇರುತ್ತವೆ.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Kannada: 'ಸೂರ್ಯ : ಹಗಲು :: ಚಂದ್ರ : ______'",
+      "options": [
+        "ಆಕಾಶ",
+        "ನಕ್ಷತ್ರಗಳು",
+        "ಭೂಮಿ",
+        "ರಾತ್ರಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "ಸೂರ್ಯ ಹಗಲಿನಲ್ಲಿ ಬೆಳಕು ನೀಡಿದರೆ, ಚಂದ್ರ ರಾತ್ರಿಯಲ್ಲಿ ಬೆಳಕು ನೀಡುತ್ತಾನೆ.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Kannada: 'ನದಿ : ನೀರು :: ಕಾಡು : ______'",
+      "options": [
+        "ಆಕಾಶ",
+        "ನಕ್ಷತ್ರಗಳು",
+        "ಭೂಮಿ",
+        "ಮರಗಳು"
+      ],
+      "correctAnswer": "D",
+      "explanation": "ನದಿಯಲ್ಲಿ ನೀರು ಇರುವಂತೆ, ಕಾಡಿನಲ್ಲಿ ಮರಗಳು ಇರುತ್ತವೆ.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Kannada: 'ಸೂರ್ಯ : ಹಗಲು :: ಚಂದ್ರ : ______'",
+      "options": [
+        "ಆಕಾಶ",
+        "ನಕ್ಷತ್ರಗಳು",
+        "ಭೂಮಿ",
+        "ರಾತ್ರಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "ಸೂರ್ಯ ಹಗಲಿನಲ್ಲಿ ಬೆಳಕು ನೀಡಿದರೆ, ಚಂದ್ರ ರಾತ್ರಿಯಲ್ಲಿ ಬೆಳಕು ನೀಡುತ್ತಾನೆ.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Kannada: 'ನದಿ : ನೀರು :: ಕಾಡು : ______'",
+      "options": [
+        "ಆಕಾಶ",
+        "ನಕ್ಷತ್ರಗಳು",
+        "ಭೂಮಿ",
+        "ಮರಗಳು"
+      ],
+      "correctAnswer": "D",
+      "explanation": "ನದಿಯಲ್ಲಿ ನೀರು ಇರುವಂತೆ, ಕಾಡಿನಲ್ಲಿ ಮರಗಳು ಇರುತ್ತವೆ.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Kannada: 'ಸೂರ್ಯ : ಹಗಲು :: ಚಂದ್ರ : ______'",
+      "options": [
+        "ಆಕಾಶ",
+        "ನಕ್ಷತ್ರಗಳು",
+        "ಭೂಮಿ",
+        "ರಾತ್ರಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "ಸೂರ್ಯ ಹಗಲಿನಲ್ಲಿ ಬೆಳಕು ನೀಡಿದರೆ, ಚಂದ್ರ ರಾತ್ರಿಯಲ್ಲಿ ಬೆಳಕು ನೀಡುತ್ತಾನೆ.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Kannada: 'ನದಿ : ನೀರು :: ಕಾಡು : ______'",
+      "options": [
+        "ಆಕಾಶ",
+        "ನಕ್ಷತ್ರಗಳು",
+        "ಭೂಮಿ",
+        "ಮರಗಳು"
+      ],
+      "correctAnswer": "D",
+      "explanation": "ನದಿಯಲ್ಲಿ ನೀರು ಇರುವಂತೆ, ಕಾಡಿನಲ್ಲಿ ಮರಗಳು ಇರುತ್ತವೆ.",
+      "language": "kannada"
+    }
+  ]
+}

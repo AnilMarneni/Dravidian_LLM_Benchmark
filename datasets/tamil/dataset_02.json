@@ -1,0 +1,334 @@
+{
+  "name": "Tamil Classical Literature & Epics",
+  "description": "Standardized evaluation benchmark dataset assessing tamil classical literature & epics in low-resource setups.",
+  "language": "tamil",
+  "category": "culture",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "type": "mcq",
+      "questionText": "Which famous Tamil literary work or historical milestone is associated with the scholar/writer 'திருவள்ளுவர்'?",
+      "options": [
+        "Other literary work 3",
+        "சிலப்பதிகாரம்",
+        "திருக்குறள்",
+        "மணிமேகலை"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'திருவள்ளுவர்' is renowned for contributions related to 'மணிமேகலை'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Tamil literary work or historical milestone is associated with the scholar/writer 'பாரதியார்'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "திருக்குறள்",
+        "மணிமேகலை"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'பாரதியார்' is renowned for contributions related to 'திருக்குறள்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Tamil literary work or historical milestone is associated with the scholar/writer 'கம்பர்'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "சிலப்பதிகாரம்",
+        "திருக்குறள்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'கம்பர்' is renowned for contributions related to 'சிலப்பதிகாரம்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Tamil literary work or historical milestone is associated with the scholar/writer 'திருவள்ளுவர்'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "சிலப்பதிகாரம்",
+        "மணிமேகலை"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'திருவள்ளுவர்' is renowned for contributions related to 'மணிமேகலை'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Tamil literary work or historical milestone is associated with the scholar/writer 'பாரதியார்'?",
+      "options": [
+        "Other literary work 3",
+        "சிலப்பதிகாரம்",
+        "திருக்குறள்",
+        "மணிமேகலை"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'பாரதியார்' is renowned for contributions related to 'திருக்குறள்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Tamil literary work or historical milestone is associated with the scholar/writer 'கம்பர்'?",
+      "options": [
+        "Other literary work 3",
+        "சிலப்பதிகாரம்",
+        "திருக்குறள்",
+        "மணிமேகலை"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The scholar 'கம்பர்' is renowned for contributions related to 'சிலப்பதிகாரம்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Tamil literary work or historical milestone is associated with the scholar/writer 'திருவள்ளுவர்'?",
+      "options": [
+        "Other literary work 3",
+        "சிலப்பதிகாரம்",
+        "திருக்குறள்",
+        "மணிமேகலை"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'திருவள்ளுவர்' is renowned for contributions related to 'மணிமேகலை'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Tamil literary work or historical milestone is associated with the scholar/writer 'பாரதியார்'?",
+      "options": [
+        "Other literary work 3",
+        "சிலப்பதிகாரம்",
+        "திருக்குறள்",
+        "மணிமேகலை"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'பாரதியார்' is renowned for contributions related to 'திருக்குறள்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Tamil literary work or historical milestone is associated with the scholar/writer 'கம்பர்'?",
+      "options": [
+        "Other literary work 3",
+        "சிலப்பதிகாரம்",
+        "திருக்குறள்",
+        "மணிமேகலை"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The scholar 'கம்பர்' is renowned for contributions related to 'சிலப்பதிகாரம்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Tamil literary work or historical milestone is associated with the scholar/writer 'திருவள்ளுவர்'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "திருக்குறள்",
+        "மணிமேகலை"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'திருவள்ளுவர்' is renowned for contributions related to 'மணிமேகலை'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Tamil literary work or historical milestone is associated with the scholar/writer 'பாரதியார்'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "சிலப்பதிகாரம்",
+        "திருக்குறள்"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'பாரதியார்' is renowned for contributions related to 'திருக்குறள்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Tamil literary work or historical milestone is associated with the scholar/writer 'கம்பர்'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "சிலப்பதிகாரம்",
+        "மணிமேகலை"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'கம்பர்' is renowned for contributions related to 'சிலப்பதிகாரம்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Tamil literary work or historical milestone is associated with the scholar/writer 'திருவள்ளுவர்'?",
+      "options": [
+        "Other literary work 3",
+        "சிலப்பதிகாரம்",
+        "திருக்குறள்",
+        "மணிமேகலை"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'திருவள்ளுவர்' is renowned for contributions related to 'மணிமேகலை'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Tamil literary work or historical milestone is associated with the scholar/writer 'பாரதியார்'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "திருக்குறள்",
+        "மணிமேகலை"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'பாரதியார்' is renowned for contributions related to 'திருக்குறள்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Tamil literary work or historical milestone is associated with the scholar/writer 'கம்பர்'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "சிலப்பதிகாரம்",
+        "திருக்குறள்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'கம்பர்' is renowned for contributions related to 'சிலப்பதிகாரம்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Tamil literary work or historical milestone is associated with the scholar/writer 'திருவள்ளுவர்'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "சிலப்பதிகாரம்",
+        "மணிமேகலை"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'திருவள்ளுவர்' is renowned for contributions related to 'மணிமேகலை'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Tamil literary work or historical milestone is associated with the scholar/writer 'பாரதியார்'?",
+      "options": [
+        "Other literary work 3",
+        "சிலப்பதிகாரம்",
+        "திருக்குறள்",
+        "மணிமேகலை"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'பாரதியார்' is renowned for contributions related to 'திருக்குறள்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Tamil literary work or historical milestone is associated with the scholar/writer 'கம்பர்'?",
+      "options": [
+        "Other literary work 3",
+        "சிலப்பதிகாரம்",
+        "திருக்குறள்",
+        "மணிமேகலை"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The scholar 'கம்பர்' is renowned for contributions related to 'சிலப்பதிகாரம்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Tamil literary work or historical milestone is associated with the scholar/writer 'திருவள்ளுவர்'?",
+      "options": [
+        "Other literary work 3",
+        "சிலப்பதிகாரம்",
+        "திருக்குறள்",
+        "மணிமேகலை"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'திருவள்ளுவர்' is renowned for contributions related to 'மணிமேகலை'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Tamil literary work or historical milestone is associated with the scholar/writer 'பாரதியார்'?",
+      "options": [
+        "Other literary work 3",
+        "சிலப்பதிகாரம்",
+        "திருக்குறள்",
+        "மணிமேகலை"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'பாரதியார்' is renowned for contributions related to 'திருக்குறள்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Tamil literary work or historical milestone is associated with the scholar/writer 'கம்பர்'?",
+      "options": [
+        "Other literary work 3",
+        "சிலப்பதிகாரம்",
+        "திருக்குறள்",
+        "மணிமேகலை"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The scholar 'கம்பர்' is renowned for contributions related to 'சிலப்பதிகாரம்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Tamil literary work or historical milestone is associated with the scholar/writer 'திருவள்ளுவர்'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "திருக்குறள்",
+        "மணிமேகலை"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'திருவள்ளுவர்' is renowned for contributions related to 'மணிமேகலை'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Tamil literary work or historical milestone is associated with the scholar/writer 'பாரதியார்'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "சிலப்பதிகாரம்",
+        "திருக்குறள்"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'பாரதியார்' is renowned for contributions related to 'திருக்குறள்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Tamil literary work or historical milestone is associated with the scholar/writer 'கம்பர்'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "சிலப்பதிகாரம்",
+        "மணிமேகலை"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'கம்பர்' is renowned for contributions related to 'சிலப்பதிகாரம்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Tamil literary work or historical milestone is associated with the scholar/writer 'திருவள்ளுவர்'?",
+      "options": [
+        "Other literary work 3",
+        "சிலப்பதிகாரம்",
+        "திருக்குறள்",
+        "மணிமேகலை"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'திருவள்ளுவர்' is renowned for contributions related to 'மணிமேகலை'.",
+      "language": "tamil"
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "name": "Malayalam Traditional Festivals & Folk Performing Arts",
+  "description": "Standardized evaluation benchmark dataset assessing malayalam traditional festivals & folk performing arts in low-resource setups.",
+  "language": "malayalam",
+  "category": "culture",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'കേരളത്തിന്റെ ദേശീയോത്സവം'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ഓണം",
+        "മോഹിനിയാട്ടം"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ഓണം' is celebrated as 'കേരളത്തിന്റെ ദേശീയോത്സവം' in the culture.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'കൊല്ലവർഷാരംഭ ഉത്സവം'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "കഥകളി",
+        "വിഷു"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'വിഷു' is celebrated as 'കൊല്ലവർഷാരംഭ ഉത്സവം' in the culture.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ശിവപൂജാ ഉത്സവം'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "തിരുവാതിര",
+        "മോഹിനിയാട്ടം"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'തിരുവാതിര' is celebrated as 'ശിവപൂജാ ഉത്സവം' in the culture.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'കേരളത്തിന്റെ ദേശീയോത്സവം'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ഓണം",
+        "കഥകളി"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ഓണം' is celebrated as 'കേരളത്തിന്റെ ദേശീയോത്സവം' in the culture.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'കൊല്ലവർഷാരംഭ ഉത്സവം'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "മോഹിനിയാട്ടം",
+        "വിഷു"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'വിഷു' is celebrated as 'കൊല്ലവർഷാരംഭ ഉത്സവം' in the culture.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ശിവപൂജാ ഉത്സവം'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "കഥകളി",
+        "തിരുവാതിര"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'തിരുവാതിര' is celebrated as 'ശിവപൂജാ ഉത്സവം' in the culture.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'കേരളത്തിന്റെ ദേശീയോത്സവം'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ഓണം",
+        "മോഹിനിയാട്ടം"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ഓണം' is celebrated as 'കേരളത്തിന്റെ ദേശീയോത്സവം' in the culture.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'കൊല്ലവർഷാരംഭ ഉത്സവം'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "കഥകളി",
+        "വിഷു"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'വിഷു' is celebrated as 'കൊല്ലവർഷാരംഭ ഉത്സവം' in the culture.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ശിവപൂജാ ഉത്സവം'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "തിരുവാതിര",
+        "മോഹിനിയാട്ടം"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'തിരുവാതിര' is celebrated as 'ശിവപൂജാ ഉത്സവം' in the culture.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'കേരളത്തിന്റെ ദേശീയോത്സവം'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ഓണം",
+        "കഥകളി"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ഓണം' is celebrated as 'കേരളത്തിന്റെ ദേശീയോത്സവം' in the culture.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'കൊല്ലവർഷാരംഭ ഉത്സവം'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "മോഹിനിയാട്ടം",
+        "വിഷു"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'വിഷു' is celebrated as 'കൊല്ലവർഷാരംഭ ഉത്സവം' in the culture.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ശിവപൂജാ ഉത്സവം'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "കഥകളി",
+        "തിരുവാതിര"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'തിരുവാതിര' is celebrated as 'ശിവപൂജാ ഉത്സവം' in the culture.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'കേരളത്തിന്റെ ദേശീയോത്സവം'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ഓണം",
+        "മോഹിനിയാട്ടം"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ഓണം' is celebrated as 'കേരളത്തിന്റെ ദേശീയോത്സവം' in the culture.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'കൊല്ലവർഷാരംഭ ഉത്സവം'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "കഥകളി",
+        "വിഷു"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'വിഷു' is celebrated as 'കൊല്ലവർഷാരംഭ ഉത്സവം' in the culture.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ശിവപൂജാ ഉത്സവം'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "തിരുവാതിര",
+        "മോഹിനിയാട്ടം"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'തിരുവാതിര' is celebrated as 'ശിവപൂജാ ഉത്സവം' in the culture.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'കേരളത്തിന്റെ ദേശീയോത്സവം'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ഓണം",
+        "കഥകളി"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ഓണം' is celebrated as 'കേരളത്തിന്റെ ദേശീയോത്സവം' in the culture.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'കൊല്ലവർഷാരംഭ ഉത്സവം'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "മോഹിനിയാട്ടം",
+        "വിഷു"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'വിഷു' is celebrated as 'കൊല്ലവർഷാരംഭ ഉത്സവം' in the culture.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ശിവപൂജാ ഉത്സവം'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "കഥകളി",
+        "തിരുവാതിര"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'തിരുവാതിര' is celebrated as 'ശിവപൂജാ ഉത്സവം' in the culture.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'കേരളത്തിന്റെ ദേശീയോത്സവം'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ഓണം",
+        "മോഹിനിയാട്ടം"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ഓണം' is celebrated as 'കേരളത്തിന്റെ ദേശീയോത്സവം' in the culture.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'കൊല്ലവർഷാരംഭ ഉത്സവം'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "കഥകളി",
+        "വിഷു"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'വിഷു' is celebrated as 'കൊല്ലവർഷാരംഭ ഉത്സവം' in the culture.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ശിവപൂജാ ഉത്സവം'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "തിരുവാതിര",
+        "മോഹിനിയാട്ടം"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'തിരുവാതിര' is celebrated as 'ശിവപൂജാ ഉത്സവം' in the culture.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'കേരളത്തിന്റെ ദേശീയോത്സവം'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ഓണം",
+        "കഥകളി"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ഓണം' is celebrated as 'കേരളത്തിന്റെ ദേശീയോത്സവം' in the culture.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'കൊല്ലവർഷാരംഭ ഉത്സവം'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "മോഹിനിയാട്ടം",
+        "വിഷു"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'വിഷു' is celebrated as 'കൊല്ലവർഷാരംഭ ഉത്സവം' in the culture.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ശിവപൂജാ ഉത്സവം'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "കഥകളി",
+        "തിരുവാതിര"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'തിരുവാതിര' is celebrated as 'ശിവപൂജാ ഉത്സവം' in the culture.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'കേരളത്തിന്റെ ദേശീയോത്സവം'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ഓണം",
+        "മോഹിനിയാട്ടം"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ഓണം' is celebrated as 'കേരളത്തിന്റെ ദേശീയോത്സവം' in the culture.",
+      "language": "malayalam"
+    }
+  ]
+}

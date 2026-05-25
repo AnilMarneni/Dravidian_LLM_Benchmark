@@ -1,0 +1,334 @@
+{
+  "name": "Kannada Vocabulary Infill & Semantic Coherence",
+  "description": "Standardized evaluation benchmark dataset assessing kannada vocabulary infill & semantic coherence in low-resource setups.",
+  "language": "kannada",
+  "category": "grammar",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'ಕಷ್ಟದಲ್ಲಿರುವವರಿಗೆ ______ ಮಾಡಬೇಕು.'",
+      "options": [
+        "ಕೋಪ",
+        "ಪ್ರೀತಿ",
+        "ವೇಗ",
+        "ಸಹಾಯ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Based on semantic context, the word 'ಸಹಾಯ' completes the phrase correctly.",
+      "language": "kannada"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'ಪರಿಶ್ರಮದಿಂದ ______ ಸಿಗುತ್ತದೆ.'",
+      "options": [
+        "ಕೋಪ",
+        "ಪ್ರೀತಿ",
+        "ಯಶಸ್ಸು",
+        "ವೇಗ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Based on semantic context, the word 'ಯಶಸ್ಸು' completes the phrase correctly.",
+      "language": "kannada"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'ಪುಸ್ತಕಗಳನ್ನು ಓದುವುದರಿಂದ ______ ಬೆಳೆಯುತ್ತದೆ.'",
+      "options": [
+        "ಕೋಪ",
+        "ಜ್ಞಾನ",
+        "ಪ್ರೀತಿ",
+        "ವೇಗ"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'ಜ್ಞಾನ' completes the phrase correctly.",
+      "language": "kannada"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'ಕಷ್ಟದಲ್ಲಿರುವವರಿಗೆ ______ ಮಾಡಬೇಕು.'",
+      "options": [
+        "ಕೋಪ",
+        "ಪ್ರೀತಿ",
+        "ವೇಗ",
+        "ಸಹಾಯ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Based on semantic context, the word 'ಸಹಾಯ' completes the phrase correctly.",
+      "language": "kannada"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'ಪರಿಶ್ರಮದಿಂದ ______ ಸಿಗುತ್ತದೆ.'",
+      "options": [
+        "ಕೋಪ",
+        "ಪ್ರೀತಿ",
+        "ಯಶಸ್ಸು",
+        "ವೇಗ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Based on semantic context, the word 'ಯಶಸ್ಸು' completes the phrase correctly.",
+      "language": "kannada"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'ಪುಸ್ತಕಗಳನ್ನು ಓದುವುದರಿಂದ ______ ಬೆಳೆಯುತ್ತದೆ.'",
+      "options": [
+        "ಕೋಪ",
+        "ಜ್ಞಾನ",
+        "ಪ್ರೀತಿ",
+        "ವೇಗ"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'ಜ್ಞಾನ' completes the phrase correctly.",
+      "language": "kannada"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'ಕಷ್ಟದಲ್ಲಿರುವವರಿಗೆ ______ ಮಾಡಬೇಕು.'",
+      "options": [
+        "ಕೋಪ",
+        "ಪ್ರೀತಿ",
+        "ವೇಗ",
+        "ಸಹಾಯ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Based on semantic context, the word 'ಸಹಾಯ' completes the phrase correctly.",
+      "language": "kannada"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'ಪರಿಶ್ರಮದಿಂದ ______ ಸಿಗುತ್ತದೆ.'",
+      "options": [
+        "ಕೋಪ",
+        "ಪ್ರೀತಿ",
+        "ಯಶಸ್ಸು",
+        "ವೇಗ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Based on semantic context, the word 'ಯಶಸ್ಸು' completes the phrase correctly.",
+      "language": "kannada"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'ಪುಸ್ತಕಗಳನ್ನು ಓದುವುದರಿಂದ ______ ಬೆಳೆಯುತ್ತದೆ.'",
+      "options": [
+        "ಕೋಪ",
+        "ಜ್ಞಾನ",
+        "ಪ್ರೀತಿ",
+        "ವೇಗ"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'ಜ್ಞಾನ' completes the phrase correctly.",
+      "language": "kannada"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'ಕಷ್ಟದಲ್ಲಿರುವವರಿಗೆ ______ ಮಾಡಬೇಕು.'",
+      "options": [
+        "ಕೋಪ",
+        "ಪ್ರೀತಿ",
+        "ವೇಗ",
+        "ಸಹಾಯ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Based on semantic context, the word 'ಸಹಾಯ' completes the phrase correctly.",
+      "language": "kannada"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'ಪರಿಶ್ರಮದಿಂದ ______ ಸಿಗುತ್ತದೆ.'",
+      "options": [
+        "ಕೋಪ",
+        "ಪ್ರೀತಿ",
+        "ಯಶಸ್ಸು",
+        "ವೇಗ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Based on semantic context, the word 'ಯಶಸ್ಸು' completes the phrase correctly.",
+      "language": "kannada"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'ಪುಸ್ತಕಗಳನ್ನು ಓದುವುದರಿಂದ ______ ಬೆಳೆಯುತ್ತದೆ.'",
+      "options": [
+        "ಕೋಪ",
+        "ಜ್ಞಾನ",
+        "ಪ್ರೀತಿ",
+        "ವೇಗ"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'ಜ್ಞಾನ' completes the phrase correctly.",
+      "language": "kannada"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'ಕಷ್ಟದಲ್ಲಿರುವವರಿಗೆ ______ ಮಾಡಬೇಕು.'",
+      "options": [
+        "ಕೋಪ",
+        "ಪ್ರೀತಿ",
+        "ವೇಗ",
+        "ಸಹಾಯ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Based on semantic context, the word 'ಸಹಾಯ' completes the phrase correctly.",
+      "language": "kannada"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'ಪರಿಶ್ರಮದಿಂದ ______ ಸಿಗುತ್ತದೆ.'",
+      "options": [
+        "ಕೋಪ",
+        "ಪ್ರೀತಿ",
+        "ಯಶಸ್ಸು",
+        "ವೇಗ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Based on semantic context, the word 'ಯಶಸ್ಸು' completes the phrase correctly.",
+      "language": "kannada"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'ಪುಸ್ತಕಗಳನ್ನು ಓದುವುದರಿಂದ ______ ಬೆಳೆಯುತ್ತದೆ.'",
+      "options": [
+        "ಕೋಪ",
+        "ಜ್ಞಾನ",
+        "ಪ್ರೀತಿ",
+        "ವೇಗ"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'ಜ್ಞಾನ' completes the phrase correctly.",
+      "language": "kannada"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'ಕಷ್ಟದಲ್ಲಿರುವವರಿಗೆ ______ ಮಾಡಬೇಕು.'",
+      "options": [
+        "ಕೋಪ",
+        "ಪ್ರೀತಿ",
+        "ವೇಗ",
+        "ಸಹಾಯ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Based on semantic context, the word 'ಸಹಾಯ' completes the phrase correctly.",
+      "language": "kannada"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'ಪರಿಶ್ರಮದಿಂದ ______ ಸಿಗುತ್ತದೆ.'",
+      "options": [
+        "ಕೋಪ",
+        "ಪ್ರೀತಿ",
+        "ಯಶಸ್ಸು",
+        "ವೇಗ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Based on semantic context, the word 'ಯಶಸ್ಸು' completes the phrase correctly.",
+      "language": "kannada"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'ಪುಸ್ತಕಗಳನ್ನು ಓದುವುದರಿಂದ ______ ಬೆಳೆಯುತ್ತದೆ.'",
+      "options": [
+        "ಕೋಪ",
+        "ಜ್ಞಾನ",
+        "ಪ್ರೀತಿ",
+        "ವೇಗ"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'ಜ್ಞಾನ' completes the phrase correctly.",
+      "language": "kannada"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'ಕಷ್ಟದಲ್ಲಿರುವವರಿಗೆ ______ ಮಾಡಬೇಕು.'",
+      "options": [
+        "ಕೋಪ",
+        "ಪ್ರೀತಿ",
+        "ವೇಗ",
+        "ಸಹಾಯ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Based on semantic context, the word 'ಸಹಾಯ' completes the phrase correctly.",
+      "language": "kannada"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'ಪರಿಶ್ರಮದಿಂದ ______ ಸಿಗುತ್ತದೆ.'",
+      "options": [
+        "ಕೋಪ",
+        "ಪ್ರೀತಿ",
+        "ಯಶಸ್ಸು",
+        "ವೇಗ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Based on semantic context, the word 'ಯಶಸ್ಸು' completes the phrase correctly.",
+      "language": "kannada"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'ಪುಸ್ತಕಗಳನ್ನು ಓದುವುದರಿಂದ ______ ಬೆಳೆಯುತ್ತದೆ.'",
+      "options": [
+        "ಕೋಪ",
+        "ಜ್ಞಾನ",
+        "ಪ್ರೀತಿ",
+        "ವೇಗ"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'ಜ್ಞಾನ' completes the phrase correctly.",
+      "language": "kannada"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'ಕಷ್ಟದಲ್ಲಿರುವವರಿಗೆ ______ ಮಾಡಬೇಕು.'",
+      "options": [
+        "ಕೋಪ",
+        "ಪ್ರೀತಿ",
+        "ವೇಗ",
+        "ಸಹಾಯ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Based on semantic context, the word 'ಸಹಾಯ' completes the phrase correctly.",
+      "language": "kannada"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'ಪರಿಶ್ರಮದಿಂದ ______ ಸಿಗುತ್ತದೆ.'",
+      "options": [
+        "ಕೋಪ",
+        "ಪ್ರೀತಿ",
+        "ಯಶಸ್ಸು",
+        "ವೇಗ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Based on semantic context, the word 'ಯಶಸ್ಸು' completes the phrase correctly.",
+      "language": "kannada"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'ಪುಸ್ತಕಗಳನ್ನು ಓದುವುದರಿಂದ ______ ಬೆಳೆಯುತ್ತದೆ.'",
+      "options": [
+        "ಕೋಪ",
+        "ಜ್ಞಾನ",
+        "ಪ್ರೀತಿ",
+        "ವೇಗ"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'ಜ್ಞಾನ' completes the phrase correctly.",
+      "language": "kannada"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'ಕಷ್ಟದಲ್ಲಿರುವವರಿಗೆ ______ ಮಾಡಬೇಕು.'",
+      "options": [
+        "ಕೋಪ",
+        "ಪ್ರೀತಿ",
+        "ವೇಗ",
+        "ಸಹಾಯ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Based on semantic context, the word 'ಸಹಾಯ' completes the phrase correctly.",
+      "language": "kannada"
+    }
+  ]
+}

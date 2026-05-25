@@ -1,0 +1,334 @@
+{
+  "name": "Malayalam Linguistic Analogies & Contextual Reasoning",
+  "description": "Standardized evaluation benchmark dataset assessing malayalam linguistic analogies & contextual reasoning in low-resource setups.",
+  "language": "malayalam",
+  "category": "mcq_reasoning",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Malayalam: 'നദി : വെള്ളം :: കാട് : ______'",
+      "options": [
+        "ആകാശം",
+        "നക്ഷത്രങ്ങൾ",
+        "ഭൂമി",
+        "മരങ്ങൾ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "നദിയിൽ വെള്ളമുള്ളതുപോലെ കാട്ടിൽ മരങ്ങളുണ്ട്.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Malayalam: 'സൂര്യൻ : പകൽ :: ചന്ദ്രൻ : ______'",
+      "options": [
+        "ആകാശം",
+        "നക്ഷത്രങ്ങൾ",
+        "ഭൂമി",
+        "രാത്രി"
+      ],
+      "correctAnswer": "D",
+      "explanation": "സൂര്യൻ പകൽ വെളിച്ചം നൽകുമ്പോൾ ചന്ദ്രൻ രാത്രിയിൽ വെളിച്ചം നൽകുന്നു.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Malayalam: 'നദി : വെള്ളം :: കാട് : ______'",
+      "options": [
+        "ആകാശം",
+        "നക്ഷത്രങ്ങൾ",
+        "ഭൂമി",
+        "മരങ്ങൾ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "നദിയിൽ വെള്ളമുള്ളതുപോലെ കാട്ടിൽ മരങ്ങളുണ്ട്.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Malayalam: 'സൂര്യൻ : പകൽ :: ചന്ദ്രൻ : ______'",
+      "options": [
+        "ആകാശം",
+        "നക്ഷത്രങ്ങൾ",
+        "ഭൂമി",
+        "രാത്രി"
+      ],
+      "correctAnswer": "D",
+      "explanation": "സൂര്യൻ പകൽ വെളിച്ചം നൽകുമ്പോൾ ചന്ദ്രൻ രാത്രിയിൽ വെളിച്ചം നൽകുന്നു.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Malayalam: 'നദി : വെള്ളം :: കാട് : ______'",
+      "options": [
+        "ആകാശം",
+        "നക്ഷത്രങ്ങൾ",
+        "ഭൂമി",
+        "മരങ്ങൾ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "നദിയിൽ വെള്ളമുള്ളതുപോലെ കാട്ടിൽ മരങ്ങളുണ്ട്.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Malayalam: 'സൂര്യൻ : പകൽ :: ചന്ദ്രൻ : ______'",
+      "options": [
+        "ആകാശം",
+        "നക്ഷത്രങ്ങൾ",
+        "ഭൂമി",
+        "രാത്രി"
+      ],
+      "correctAnswer": "D",
+      "explanation": "സൂര്യൻ പകൽ വെളിച്ചം നൽകുമ്പോൾ ചന്ദ്രൻ രാത്രിയിൽ വെളിച്ചം നൽകുന്നു.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Malayalam: 'നദി : വെള്ളം :: കാട് : ______'",
+      "options": [
+        "ആകാശം",
+        "നക്ഷത്രങ്ങൾ",
+        "ഭൂമി",
+        "മരങ്ങൾ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "നദിയിൽ വെള്ളമുള്ളതുപോലെ കാട്ടിൽ മരങ്ങളുണ്ട്.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Malayalam: 'സൂര്യൻ : പകൽ :: ചന്ദ്രൻ : ______'",
+      "options": [
+        "ആകാശം",
+        "നക്ഷത്രങ്ങൾ",
+        "ഭൂമി",
+        "രാത്രി"
+      ],
+      "correctAnswer": "D",
+      "explanation": "സൂര്യൻ പകൽ വെളിച്ചം നൽകുമ്പോൾ ചന്ദ്രൻ രാത്രിയിൽ വെളിച്ചം നൽകുന്നു.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Malayalam: 'നദി : വെള്ളം :: കാട് : ______'",
+      "options": [
+        "ആകാശം",
+        "നക്ഷത്രങ്ങൾ",
+        "ഭൂമി",
+        "മരങ്ങൾ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "നദിയിൽ വെള്ളമുള്ളതുപോലെ കാട്ടിൽ മരങ്ങളുണ്ട്.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Malayalam: 'സൂര്യൻ : പകൽ :: ചന്ദ്രൻ : ______'",
+      "options": [
+        "ആകാശം",
+        "നക്ഷത്രങ്ങൾ",
+        "ഭൂമി",
+        "രാത്രി"
+      ],
+      "correctAnswer": "D",
+      "explanation": "സൂര്യൻ പകൽ വെളിച്ചം നൽകുമ്പോൾ ചന്ദ്രൻ രാത്രിയിൽ വെളിച്ചം നൽകുന്നു.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Malayalam: 'നദി : വെള്ളം :: കാട് : ______'",
+      "options": [
+        "ആകാശം",
+        "നക്ഷത്രങ്ങൾ",
+        "ഭൂമി",
+        "മരങ്ങൾ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "നദിയിൽ വെള്ളമുള്ളതുപോലെ കാട്ടിൽ മരങ്ങളുണ്ട്.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Malayalam: 'സൂര്യൻ : പകൽ :: ചന്ദ്രൻ : ______'",
+      "options": [
+        "ആകാശം",
+        "നക്ഷത്രങ്ങൾ",
+        "ഭൂമി",
+        "രാത്രി"
+      ],
+      "correctAnswer": "D",
+      "explanation": "സൂര്യൻ പകൽ വെളിച്ചം നൽകുമ്പോൾ ചന്ദ്രൻ രാത്രിയിൽ വെളിച്ചം നൽകുന്നു.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Malayalam: 'നദി : വെള്ളം :: കാട് : ______'",
+      "options": [
+        "ആകാശം",
+        "നക്ഷത്രങ്ങൾ",
+        "ഭൂമി",
+        "മരങ്ങൾ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "നദിയിൽ വെള്ളമുള്ളതുപോലെ കാട്ടിൽ മരങ്ങളുണ്ട്.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Malayalam: 'സൂര്യൻ : പകൽ :: ചന്ദ്രൻ : ______'",
+      "options": [
+        "ആകാശം",
+        "നക്ഷത്രങ്ങൾ",
+        "ഭൂമി",
+        "രാത്രി"
+      ],
+      "correctAnswer": "D",
+      "explanation": "സൂര്യൻ പകൽ വെളിച്ചം നൽകുമ്പോൾ ചന്ദ്രൻ രാത്രിയിൽ വെളിച്ചം നൽകുന്നു.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Malayalam: 'നദി : വെള്ളം :: കാട് : ______'",
+      "options": [
+        "ആകാശം",
+        "നക്ഷത്രങ്ങൾ",
+        "ഭൂമി",
+        "മരങ്ങൾ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "നദിയിൽ വെള്ളമുള്ളതുപോലെ കാട്ടിൽ മരങ്ങളുണ്ട്.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Malayalam: 'സൂര്യൻ : പകൽ :: ചന്ദ്രൻ : ______'",
+      "options": [
+        "ആകാശം",
+        "നക്ഷത്രങ്ങൾ",
+        "ഭൂമി",
+        "രാത്രി"
+      ],
+      "correctAnswer": "D",
+      "explanation": "സൂര്യൻ പകൽ വെളിച്ചം നൽകുമ്പോൾ ചന്ദ്രൻ രാത്രിയിൽ വെളിച്ചം നൽകുന്നു.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Malayalam: 'നദി : വെള്ളം :: കാട് : ______'",
+      "options": [
+        "ആകാശം",
+        "നക്ഷത്രങ്ങൾ",
+        "ഭൂമി",
+        "മരങ്ങൾ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "നദിയിൽ വെള്ളമുള്ളതുപോലെ കാട്ടിൽ മരങ്ങളുണ്ട്.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Malayalam: 'സൂര്യൻ : പകൽ :: ചന്ദ്രൻ : ______'",
+      "options": [
+        "ആകാശം",
+        "നക്ഷത്രങ്ങൾ",
+        "ഭൂമി",
+        "രാത്രി"
+      ],
+      "correctAnswer": "D",
+      "explanation": "സൂര്യൻ പകൽ വെളിച്ചം നൽകുമ്പോൾ ചന്ദ്രൻ രാത്രിയിൽ വെളിച്ചം നൽകുന്നു.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Malayalam: 'നദി : വെള്ളം :: കാട് : ______'",
+      "options": [
+        "ആകാശം",
+        "നക്ഷത്രങ്ങൾ",
+        "ഭൂമി",
+        "മരങ്ങൾ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "നദിയിൽ വെള്ളമുള്ളതുപോലെ കാട്ടിൽ മരങ്ങളുണ്ട്.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Malayalam: 'സൂര്യൻ : പകൽ :: ചന്ദ്രൻ : ______'",
+      "options": [
+        "ആകാശം",
+        "നക്ഷത്രങ്ങൾ",
+        "ഭൂമി",
+        "രാത്രി"
+      ],
+      "correctAnswer": "D",
+      "explanation": "സൂര്യൻ പകൽ വെളിച്ചം നൽകുമ്പോൾ ചന്ദ്രൻ രാത്രിയിൽ വെളിച്ചം നൽകുന്നു.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Malayalam: 'നദി : വെള്ളം :: കാട് : ______'",
+      "options": [
+        "ആകാശം",
+        "നക്ഷത്രങ്ങൾ",
+        "ഭൂമി",
+        "മരങ്ങൾ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "നദിയിൽ വെള്ളമുള്ളതുപോലെ കാട്ടിൽ മരങ്ങളുണ്ട്.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Malayalam: 'സൂര്യൻ : പകൽ :: ചന്ദ്രൻ : ______'",
+      "options": [
+        "ആകാശം",
+        "നക്ഷത്രങ്ങൾ",
+        "ഭൂമി",
+        "രാത്രി"
+      ],
+      "correctAnswer": "D",
+      "explanation": "സൂര്യൻ പകൽ വെളിച്ചം നൽകുമ്പോൾ ചന്ദ്രൻ രാത്രിയിൽ വെളിച്ചം നൽകുന്നു.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Malayalam: 'നദി : വെള്ളം :: കാട് : ______'",
+      "options": [
+        "ആകാശം",
+        "നക്ഷത്രങ്ങൾ",
+        "ഭൂമി",
+        "മരങ്ങൾ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "നദിയിൽ വെള്ളമുള്ളതുപോലെ കാട്ടിൽ മരങ്ങളുണ്ട്.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Malayalam: 'സൂര്യൻ : പകൽ :: ചന്ദ്രൻ : ______'",
+      "options": [
+        "ആകാശം",
+        "നക്ഷത്രങ്ങൾ",
+        "ഭൂമി",
+        "രാത്രി"
+      ],
+      "correctAnswer": "D",
+      "explanation": "സൂര്യൻ പകൽ വെളിച്ചം നൽകുമ്പോൾ ചന്ദ്രൻ രാത്രിയിൽ വെളിച്ചം നൽകുന്നു.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Malayalam: 'നദി : വെള്ളം :: കാട് : ______'",
+      "options": [
+        "ആകാശം",
+        "നക്ഷത്രങ്ങൾ",
+        "ഭൂമി",
+        "മരങ്ങൾ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "നദിയിൽ വെള്ളമുള്ളതുപോലെ കാട്ടിൽ മരങ്ങളുണ്ട്.",
+      "language": "malayalam"
+    }
+  ]
+}

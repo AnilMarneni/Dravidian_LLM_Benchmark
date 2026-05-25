@@ -1,0 +1,334 @@
+{
+  "name": "Telugu Code-Mixed Conversational Understanding",
+  "description": "Standardized evaluation benchmark dataset assessing telugu code-mixed conversational understanding in low-resource setups.",
+  "language": "telugu",
+  "category": "understanding",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'deadline' in the sentence: 'ఈ రోజు project submission deadline ఉంది, చాలా stress గా ఉంది.'",
+      "options": [
+        "ఆఖరి తేదీ",
+        "ఉత్తేజం (Excitement)",
+        "కార్యాలయం (Office)",
+        "సమయం (Time)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The code-mixed English word 'deadline' corresponds to the native term 'ఆఖరి తేదీ'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'pick up' in the sentence: 'నేను రేపు morning train లో వస్తున్నాను, నన్ను station లో pick up చేసుకోండి.'",
+      "options": [
+        "ఉత్తేజం (Excitement)",
+        "కార్యాలయం (Office)",
+        "తీసుకొని వెళ్ళడం",
+        "సమయం (Time)"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The code-mixed English word 'pick up' corresponds to the native term 'తీసుకొని వెళ్ళడం'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'updates' in the sentence: 'meeting లో manager చాలా updates ఇచ్చారు, అన్ని note చేసుకున్నాను.'",
+      "options": [
+        "ఉత్తేజం (Excitement)",
+        "కార్యాలయం (Office)",
+        "తాజా సమాచారం",
+        "సమయం (Time)"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The code-mixed English word 'updates' corresponds to the native term 'తాజా సమాచారం'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'watch' in the sentence: 'ఆ movie చాలా interesting గా ఉంది, తప్పకుండా watch చెయ్యి.'",
+      "options": [
+        "ఉత్తేజం (Excitement)",
+        "కార్యాలయం (Office)",
+        "చూడడం",
+        "సమయం (Time)"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The code-mixed English word 'watch' corresponds to the native term 'చూడడం'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'deadline' in the sentence: 'ఈ రోజు project submission deadline ఉంది, చాలా stress గా ఉంది.'",
+      "options": [
+        "ఆఖరి తేదీ",
+        "ఉత్తేజం (Excitement)",
+        "కార్యాలయం (Office)",
+        "సమయం (Time)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The code-mixed English word 'deadline' corresponds to the native term 'ఆఖరి తేదీ'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'pick up' in the sentence: 'నేను రేపు morning train లో వస్తున్నాను, నన్ను station లో pick up చేసుకోండి.'",
+      "options": [
+        "ఉత్తేజం (Excitement)",
+        "కార్యాలయం (Office)",
+        "తీసుకొని వెళ్ళడం",
+        "సమయం (Time)"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The code-mixed English word 'pick up' corresponds to the native term 'తీసుకొని వెళ్ళడం'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'updates' in the sentence: 'meeting లో manager చాలా updates ఇచ్చారు, అన్ని note చేసుకున్నాను.'",
+      "options": [
+        "ఉత్తేజం (Excitement)",
+        "కార్యాలయం (Office)",
+        "తాజా సమాచారం",
+        "సమయం (Time)"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The code-mixed English word 'updates' corresponds to the native term 'తాజా సమాచారం'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'watch' in the sentence: 'ఆ movie చాలా interesting గా ఉంది, తప్పకుండా watch చెయ్యి.'",
+      "options": [
+        "ఉత్తేజం (Excitement)",
+        "కార్యాలయం (Office)",
+        "చూడడం",
+        "సమయం (Time)"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The code-mixed English word 'watch' corresponds to the native term 'చూడడం'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'deadline' in the sentence: 'ఈ రోజు project submission deadline ఉంది, చాలా stress గా ఉంది.'",
+      "options": [
+        "ఆఖరి తేదీ",
+        "ఉత్తేజం (Excitement)",
+        "కార్యాలయం (Office)",
+        "సమయం (Time)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The code-mixed English word 'deadline' corresponds to the native term 'ఆఖరి తేదీ'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'pick up' in the sentence: 'నేను రేపు morning train లో వస్తున్నాను, నన్ను station లో pick up చేసుకోండి.'",
+      "options": [
+        "ఉత్తేజం (Excitement)",
+        "కార్యాలయం (Office)",
+        "తీసుకొని వెళ్ళడం",
+        "సమయం (Time)"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The code-mixed English word 'pick up' corresponds to the native term 'తీసుకొని వెళ్ళడం'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'updates' in the sentence: 'meeting లో manager చాలా updates ఇచ్చారు, అన్ని note చేసుకున్నాను.'",
+      "options": [
+        "ఉత్తేజం (Excitement)",
+        "కార్యాలయం (Office)",
+        "తాజా సమాచారం",
+        "సమయం (Time)"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The code-mixed English word 'updates' corresponds to the native term 'తాజా సమాచారం'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'watch' in the sentence: 'ఆ movie చాలా interesting గా ఉంది, తప్పకుండా watch చెయ్యి.'",
+      "options": [
+        "ఉత్తేజం (Excitement)",
+        "కార్యాలయం (Office)",
+        "చూడడం",
+        "సమయం (Time)"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The code-mixed English word 'watch' corresponds to the native term 'చూడడం'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'deadline' in the sentence: 'ఈ రోజు project submission deadline ఉంది, చాలా stress గా ఉంది.'",
+      "options": [
+        "ఆఖరి తేదీ",
+        "ఉత్తేజం (Excitement)",
+        "కార్యాలయం (Office)",
+        "సమయం (Time)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The code-mixed English word 'deadline' corresponds to the native term 'ఆఖరి తేదీ'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'pick up' in the sentence: 'నేను రేపు morning train లో వస్తున్నాను, నన్ను station లో pick up చేసుకోండి.'",
+      "options": [
+        "ఉత్తేజం (Excitement)",
+        "కార్యాలయం (Office)",
+        "తీసుకొని వెళ్ళడం",
+        "సమయం (Time)"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The code-mixed English word 'pick up' corresponds to the native term 'తీసుకొని వెళ్ళడం'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'updates' in the sentence: 'meeting లో manager చాలా updates ఇచ్చారు, అన్ని note చేసుకున్నాను.'",
+      "options": [
+        "ఉత్తేజం (Excitement)",
+        "కార్యాలయం (Office)",
+        "తాజా సమాచారం",
+        "సమయం (Time)"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The code-mixed English word 'updates' corresponds to the native term 'తాజా సమాచారం'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'watch' in the sentence: 'ఆ movie చాలా interesting గా ఉంది, తప్పకుండా watch చెయ్యి.'",
+      "options": [
+        "ఉత్తేజం (Excitement)",
+        "కార్యాలయం (Office)",
+        "చూడడం",
+        "సమయం (Time)"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The code-mixed English word 'watch' corresponds to the native term 'చూడడం'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'deadline' in the sentence: 'ఈ రోజు project submission deadline ఉంది, చాలా stress గా ఉంది.'",
+      "options": [
+        "ఆఖరి తేదీ",
+        "ఉత్తేజం (Excitement)",
+        "కార్యాలయం (Office)",
+        "సమయం (Time)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The code-mixed English word 'deadline' corresponds to the native term 'ఆఖరి తేదీ'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'pick up' in the sentence: 'నేను రేపు morning train లో వస్తున్నాను, నన్ను station లో pick up చేసుకోండి.'",
+      "options": [
+        "ఉత్తేజం (Excitement)",
+        "కార్యాలయం (Office)",
+        "తీసుకొని వెళ్ళడం",
+        "సమయం (Time)"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The code-mixed English word 'pick up' corresponds to the native term 'తీసుకొని వెళ్ళడం'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'updates' in the sentence: 'meeting లో manager చాలా updates ఇచ్చారు, అన్ని note చేసుకున్నాను.'",
+      "options": [
+        "ఉత్తేజం (Excitement)",
+        "కార్యాలయం (Office)",
+        "తాజా సమాచారం",
+        "సమయం (Time)"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The code-mixed English word 'updates' corresponds to the native term 'తాజా సమాచారం'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'watch' in the sentence: 'ఆ movie చాలా interesting గా ఉంది, తప్పకుండా watch చెయ్యి.'",
+      "options": [
+        "ఉత్తేజం (Excitement)",
+        "కార్యాలయం (Office)",
+        "చూడడం",
+        "సమయం (Time)"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The code-mixed English word 'watch' corresponds to the native term 'చూడడం'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'deadline' in the sentence: 'ఈ రోజు project submission deadline ఉంది, చాలా stress గా ఉంది.'",
+      "options": [
+        "ఆఖరి తేదీ",
+        "ఉత్తేజం (Excitement)",
+        "కార్యాలయం (Office)",
+        "సమయం (Time)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The code-mixed English word 'deadline' corresponds to the native term 'ఆఖరి తేదీ'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'pick up' in the sentence: 'నేను రేపు morning train లో వస్తున్నాను, నన్ను station లో pick up చేసుకోండి.'",
+      "options": [
+        "ఉత్తేజం (Excitement)",
+        "కార్యాలయం (Office)",
+        "తీసుకొని వెళ్ళడం",
+        "సమయం (Time)"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The code-mixed English word 'pick up' corresponds to the native term 'తీసుకొని వెళ్ళడం'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'updates' in the sentence: 'meeting లో manager చాలా updates ఇచ్చారు, అన్ని note చేసుకున్నాను.'",
+      "options": [
+        "ఉత్తేజం (Excitement)",
+        "కార్యాలయం (Office)",
+        "తాజా సమాచారం",
+        "సమయం (Time)"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The code-mixed English word 'updates' corresponds to the native term 'తాజా సమాచారం'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'watch' in the sentence: 'ఆ movie చాలా interesting గా ఉంది, తప్పకుండా watch చెయ్యి.'",
+      "options": [
+        "ఉత్తేజం (Excitement)",
+        "కార్యాలయం (Office)",
+        "చూడడం",
+        "సమయం (Time)"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The code-mixed English word 'watch' corresponds to the native term 'చూడడం'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'deadline' in the sentence: 'ఈ రోజు project submission deadline ఉంది, చాలా stress గా ఉంది.'",
+      "options": [
+        "ఆఖరి తేదీ",
+        "ఉత్తేజం (Excitement)",
+        "కార్యాలయం (Office)",
+        "సమయం (Time)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The code-mixed English word 'deadline' corresponds to the native term 'ఆఖరి తేదీ'.",
+      "language": "telugu"
+    }
+  ]
+}

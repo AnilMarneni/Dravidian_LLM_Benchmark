@@ -1,0 +1,334 @@
+{
+  "name": "Kannada Classical Literature & Epics",
+  "description": "Standardized evaluation benchmark dataset assessing kannada classical literature & epics in low-resource setups.",
+  "language": "kannada",
+  "category": "culture",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "type": "mcq",
+      "questionText": "Which famous Kannada literary work or historical milestone is associated with the scholar/writer 'ಪಂಪ'?",
+      "options": [
+        "Other literary work 3",
+        "ಕವಿರಾಜಮಾರ್ಗ",
+        "ಮುಕಜ್ಜಿಯ ಕನಸುಗಳು",
+        "ಹರಿಶ್ಚಂದ್ರ ಕಾವ್ಯ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'ಪಂಪ' is renowned for contributions related to 'ಹರಿಶ್ಚಂದ್ರ ಕಾವ್ಯ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Kannada literary work or historical milestone is associated with the scholar/writer 'ಕುವೆಂಪು'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "ಮುಕಜ್ಜಿಯ ಕನಸುಗಳು",
+        "ಹರಿಶ್ಚಂದ್ರ ಕಾವ್ಯ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'ಕುವೆಂಪು' is renowned for contributions related to 'ಮುಕಜ್ಜಿಯ ಕನಸುಗಳು'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Kannada literary work or historical milestone is associated with the scholar/writer 'ಕುಮಾರವ್ಯಾಸ'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "ಕವಿರಾಜಮಾರ್ಗ",
+        "ಮುಕಜ್ಜಿಯ ಕನಸುಗಳು"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'ಕುಮಾರವ್ಯಾಸ' is renowned for contributions related to 'ಕವಿರಾಜಮಾರ್ಗ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Kannada literary work or historical milestone is associated with the scholar/writer 'ಪಂಪ'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "ಕವಿರಾಜಮಾರ್ಗ",
+        "ಹರಿಶ್ಚಂದ್ರ ಕಾವ್ಯ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'ಪಂಪ' is renowned for contributions related to 'ಹರಿಶ್ಚಂದ್ರ ಕಾವ್ಯ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Kannada literary work or historical milestone is associated with the scholar/writer 'ಕುವೆಂಪು'?",
+      "options": [
+        "Other literary work 3",
+        "ಕವಿರಾಜಮಾರ್ಗ",
+        "ಮುಕಜ್ಜಿಯ ಕನಸುಗಳು",
+        "ಹರಿಶ್ಚಂದ್ರ ಕಾವ್ಯ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'ಕುವೆಂಪು' is renowned for contributions related to 'ಮುಕಜ್ಜಿಯ ಕನಸುಗಳು'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Kannada literary work or historical milestone is associated with the scholar/writer 'ಕುಮಾರವ್ಯಾಸ'?",
+      "options": [
+        "Other literary work 3",
+        "ಕವಿರಾಜಮಾರ್ಗ",
+        "ಮುಕಜ್ಜಿಯ ಕನಸುಗಳು",
+        "ಹರಿಶ್ಚಂದ್ರ ಕಾವ್ಯ"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The scholar 'ಕುಮಾರವ್ಯಾಸ' is renowned for contributions related to 'ಕವಿರಾಜಮಾರ್ಗ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Kannada literary work or historical milestone is associated with the scholar/writer 'ಪಂಪ'?",
+      "options": [
+        "Other literary work 3",
+        "ಕವಿರಾಜಮಾರ್ಗ",
+        "ಮುಕಜ್ಜಿಯ ಕನಸುಗಳು",
+        "ಹರಿಶ್ಚಂದ್ರ ಕಾವ್ಯ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'ಪಂಪ' is renowned for contributions related to 'ಹರಿಶ್ಚಂದ್ರ ಕಾವ್ಯ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Kannada literary work or historical milestone is associated with the scholar/writer 'ಕುವೆಂಪು'?",
+      "options": [
+        "Other literary work 3",
+        "ಕವಿರಾಜಮಾರ್ಗ",
+        "ಮುಕಜ್ಜಿಯ ಕನಸುಗಳು",
+        "ಹರಿಶ್ಚಂದ್ರ ಕಾವ್ಯ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'ಕುವೆಂಪು' is renowned for contributions related to 'ಮುಕಜ್ಜಿಯ ಕನಸುಗಳು'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Kannada literary work or historical milestone is associated with the scholar/writer 'ಕುಮಾರವ್ಯಾಸ'?",
+      "options": [
+        "Other literary work 3",
+        "ಕವಿರಾಜಮಾರ್ಗ",
+        "ಮುಕಜ್ಜಿಯ ಕನಸುಗಳು",
+        "ಹರಿಶ್ಚಂದ್ರ ಕಾವ್ಯ"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The scholar 'ಕುಮಾರವ್ಯಾಸ' is renowned for contributions related to 'ಕವಿರಾಜಮಾರ್ಗ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Kannada literary work or historical milestone is associated with the scholar/writer 'ಪಂಪ'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "ಮುಕಜ್ಜಿಯ ಕನಸುಗಳು",
+        "ಹರಿಶ್ಚಂದ್ರ ಕಾವ್ಯ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'ಪಂಪ' is renowned for contributions related to 'ಹರಿಶ್ಚಂದ್ರ ಕಾವ್ಯ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Kannada literary work or historical milestone is associated with the scholar/writer 'ಕುವೆಂಪು'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "ಕವಿರಾಜಮಾರ್ಗ",
+        "ಮುಕಜ್ಜಿಯ ಕನಸುಗಳು"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'ಕುವೆಂಪು' is renowned for contributions related to 'ಮುಕಜ್ಜಿಯ ಕನಸುಗಳು'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Kannada literary work or historical milestone is associated with the scholar/writer 'ಕುಮಾರವ್ಯಾಸ'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "ಕವಿರಾಜಮಾರ್ಗ",
+        "ಹರಿಶ್ಚಂದ್ರ ಕಾವ್ಯ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'ಕುಮಾರವ್ಯಾಸ' is renowned for contributions related to 'ಕವಿರಾಜಮಾರ್ಗ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Kannada literary work or historical milestone is associated with the scholar/writer 'ಪಂಪ'?",
+      "options": [
+        "Other literary work 3",
+        "ಕವಿರಾಜಮಾರ್ಗ",
+        "ಮುಕಜ್ಜಿಯ ಕನಸುಗಳು",
+        "ಹರಿಶ್ಚಂದ್ರ ಕಾವ್ಯ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'ಪಂಪ' is renowned for contributions related to 'ಹರಿಶ್ಚಂದ್ರ ಕಾವ್ಯ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Kannada literary work or historical milestone is associated with the scholar/writer 'ಕುವೆಂಪು'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "ಮುಕಜ್ಜಿಯ ಕನಸುಗಳು",
+        "ಹರಿಶ್ಚಂದ್ರ ಕಾವ್ಯ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'ಕುವೆಂಪು' is renowned for contributions related to 'ಮುಕಜ್ಜಿಯ ಕನಸುಗಳು'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Kannada literary work or historical milestone is associated with the scholar/writer 'ಕುಮಾರವ್ಯಾಸ'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "ಕವಿರಾಜಮಾರ್ಗ",
+        "ಮುಕಜ್ಜಿಯ ಕನಸುಗಳು"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'ಕುಮಾರವ್ಯಾಸ' is renowned for contributions related to 'ಕವಿರಾಜಮಾರ್ಗ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Kannada literary work or historical milestone is associated with the scholar/writer 'ಪಂಪ'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "ಕವಿರಾಜಮಾರ್ಗ",
+        "ಹರಿಶ್ಚಂದ್ರ ಕಾವ್ಯ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'ಪಂಪ' is renowned for contributions related to 'ಹರಿಶ್ಚಂದ್ರ ಕಾವ್ಯ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Kannada literary work or historical milestone is associated with the scholar/writer 'ಕುವೆಂಪು'?",
+      "options": [
+        "Other literary work 3",
+        "ಕವಿರಾಜಮಾರ್ಗ",
+        "ಮುಕಜ್ಜಿಯ ಕನಸುಗಳು",
+        "ಹರಿಶ್ಚಂದ್ರ ಕಾವ್ಯ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'ಕುವೆಂಪು' is renowned for contributions related to 'ಮುಕಜ್ಜಿಯ ಕನಸುಗಳು'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Kannada literary work or historical milestone is associated with the scholar/writer 'ಕುಮಾರವ್ಯಾಸ'?",
+      "options": [
+        "Other literary work 3",
+        "ಕವಿರಾಜಮಾರ್ಗ",
+        "ಮುಕಜ್ಜಿಯ ಕನಸುಗಳು",
+        "ಹರಿಶ್ಚಂದ್ರ ಕಾವ್ಯ"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The scholar 'ಕುಮಾರವ್ಯಾಸ' is renowned for contributions related to 'ಕವಿರಾಜಮಾರ್ಗ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Kannada literary work or historical milestone is associated with the scholar/writer 'ಪಂಪ'?",
+      "options": [
+        "Other literary work 3",
+        "ಕವಿರಾಜಮಾರ್ಗ",
+        "ಮುಕಜ್ಜಿಯ ಕನಸುಗಳು",
+        "ಹರಿಶ್ಚಂದ್ರ ಕಾವ್ಯ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'ಪಂಪ' is renowned for contributions related to 'ಹರಿಶ್ಚಂದ್ರ ಕಾವ್ಯ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Kannada literary work or historical milestone is associated with the scholar/writer 'ಕುವೆಂಪು'?",
+      "options": [
+        "Other literary work 3",
+        "ಕವಿರಾಜಮಾರ್ಗ",
+        "ಮುಕಜ್ಜಿಯ ಕನಸುಗಳು",
+        "ಹರಿಶ್ಚಂದ್ರ ಕಾವ್ಯ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'ಕುವೆಂಪು' is renowned for contributions related to 'ಮುಕಜ್ಜಿಯ ಕನಸುಗಳು'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Kannada literary work or historical milestone is associated with the scholar/writer 'ಕುಮಾರವ್ಯಾಸ'?",
+      "options": [
+        "Other literary work 3",
+        "ಕವಿರಾಜಮಾರ್ಗ",
+        "ಮುಕಜ್ಜಿಯ ಕನಸುಗಳು",
+        "ಹರಿಶ್ಚಂದ್ರ ಕಾವ್ಯ"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The scholar 'ಕುಮಾರವ್ಯಾಸ' is renowned for contributions related to 'ಕವಿರಾಜಮಾರ್ಗ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Kannada literary work or historical milestone is associated with the scholar/writer 'ಪಂಪ'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "ಮುಕಜ್ಜಿಯ ಕನಸುಗಳು",
+        "ಹರಿಶ್ಚಂದ್ರ ಕಾವ್ಯ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'ಪಂಪ' is renowned for contributions related to 'ಹರಿಶ್ಚಂದ್ರ ಕಾವ್ಯ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Kannada literary work or historical milestone is associated with the scholar/writer 'ಕುವೆಂಪು'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "ಕವಿರಾಜಮಾರ್ಗ",
+        "ಮುಕಜ್ಜಿಯ ಕನಸುಗಳು"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'ಕುವೆಂಪು' is renowned for contributions related to 'ಮುಕಜ್ಜಿಯ ಕನಸುಗಳು'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Kannada literary work or historical milestone is associated with the scholar/writer 'ಕುಮಾರವ್ಯಾಸ'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "ಕವಿರಾಜಮಾರ್ಗ",
+        "ಹರಿಶ್ಚಂದ್ರ ಕಾವ್ಯ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'ಕುಮಾರವ್ಯಾಸ' is renowned for contributions related to 'ಕವಿರಾಜಮಾರ್ಗ'.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Kannada literary work or historical milestone is associated with the scholar/writer 'ಪಂಪ'?",
+      "options": [
+        "Other literary work 3",
+        "ಕವಿರಾಜಮಾರ್ಗ",
+        "ಮುಕಜ್ಜಿಯ ಕನಸುಗಳು",
+        "ಹರಿಶ್ಚಂದ್ರ ಕಾವ್ಯ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'ಪಂಪ' is renowned for contributions related to 'ಹರಿಶ್ಚಂದ್ರ ಕಾವ್ಯ'.",
+      "language": "kannada"
+    }
+  ]
+}

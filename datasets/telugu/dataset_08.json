@@ -1,0 +1,334 @@
+{
+  "name": "Telugu Respectful Verb Conjugations & Honorifics",
+  "description": "Standardized evaluation benchmark dataset assessing telugu respectful verb conjugations & honorifics in low-resource setups.",
+  "language": "telugu",
+  "category": "grammar",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'వారు' (Context verb: 'తిను'):",
+      "options": [
+        "తింటాడు",
+        "తింటాను",
+        "తిన్నాడు",
+        "తిన్నాడుారు"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'వారు' (Context verb: 'వెళ్లు'):",
+      "options": [
+        "వెళ్తాడు",
+        "వెళ్తాను",
+        "వెళ్లాడు",
+        "వెళ్లాడుారు"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'వారు' (Context verb: 'చదువు'):",
+      "options": [
+        "చదివాడు",
+        "చదివాడుారు",
+        "చదువుతాడు",
+        "చదువుతాను"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'వారు' (Context verb: 'తిను'):",
+      "options": [
+        "తింటాడు",
+        "తింటాను",
+        "తిన్నాడు",
+        "తిన్నాడుారు"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'వారు' (Context verb: 'వెళ్లు'):",
+      "options": [
+        "వెళ్తాడు",
+        "వెళ్తాను",
+        "వెళ్లాడు",
+        "వెళ్లాడుారు"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'వారు' (Context verb: 'చదువు'):",
+      "options": [
+        "చదివాడు",
+        "చదివాడుారు",
+        "చదువుతాడు",
+        "చదువుతాను"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'వారు' (Context verb: 'తిను'):",
+      "options": [
+        "తింటాడు",
+        "తింటాను",
+        "తిన్నాడు",
+        "తిన్నాడుారు"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'వారు' (Context verb: 'వెళ్లు'):",
+      "options": [
+        "వెళ్తాడు",
+        "వెళ్తాను",
+        "వెళ్లాడు",
+        "వెళ్లాడుారు"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'వారు' (Context verb: 'చదువు'):",
+      "options": [
+        "చదివాడు",
+        "చదివాడుారు",
+        "చదువుతాడు",
+        "చదువుతాను"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'వారు' (Context verb: 'తిను'):",
+      "options": [
+        "తింటాడు",
+        "తింటాను",
+        "తిన్నాడు",
+        "తిన్నాడుారు"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'వారు' (Context verb: 'వెళ్లు'):",
+      "options": [
+        "వెళ్తాడు",
+        "వెళ్తాను",
+        "వెళ్లాడు",
+        "వెళ్లాడుారు"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'వారు' (Context verb: 'చదువు'):",
+      "options": [
+        "చదివాడు",
+        "చదివాడుారు",
+        "చదువుతాడు",
+        "చదువుతాను"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'వారు' (Context verb: 'తిను'):",
+      "options": [
+        "తింటాడు",
+        "తింటాను",
+        "తిన్నాడు",
+        "తిన్నాడుారు"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'వారు' (Context verb: 'వెళ్లు'):",
+      "options": [
+        "వెళ్తాడు",
+        "వెళ్తాను",
+        "వెళ్లాడు",
+        "వెళ్లాడుారు"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'వారు' (Context verb: 'చదువు'):",
+      "options": [
+        "చదివాడు",
+        "చదివాడుారు",
+        "చదువుతాడు",
+        "చదువుతాను"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'వారు' (Context verb: 'తిను'):",
+      "options": [
+        "తింటాడు",
+        "తింటాను",
+        "తిన్నాడు",
+        "తిన్నాడుారు"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'వారు' (Context verb: 'వెళ్లు'):",
+      "options": [
+        "వెళ్తాడు",
+        "వెళ్తాను",
+        "వెళ్లాడు",
+        "వెళ్లాడుారు"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'వారు' (Context verb: 'చదువు'):",
+      "options": [
+        "చదివాడు",
+        "చదివాడుారు",
+        "చదువుతాడు",
+        "చదువుతాను"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'వారు' (Context verb: 'తిను'):",
+      "options": [
+        "తింటాడు",
+        "తింటాను",
+        "తిన్నాడు",
+        "తిన్నాడుారు"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'వారు' (Context verb: 'వెళ్లు'):",
+      "options": [
+        "వెళ్తాడు",
+        "వెళ్తాను",
+        "వెళ్లాడు",
+        "వెళ్లాడుారు"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'వారు' (Context verb: 'చదువు'):",
+      "options": [
+        "చదివాడు",
+        "చదివాడుారు",
+        "చదువుతాడు",
+        "చదువుతాను"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'వారు' (Context verb: 'తిను'):",
+      "options": [
+        "తింటాడు",
+        "తింటాను",
+        "తిన్నాడు",
+        "తిన్నాడుారు"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'వారు' (Context verb: 'వెళ్లు'):",
+      "options": [
+        "వెళ్తాడు",
+        "వెళ్తాను",
+        "వెళ్లాడు",
+        "వెళ్లాడుారు"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'వారు' (Context verb: 'చదువు'):",
+      "options": [
+        "చదివాడు",
+        "చదివాడుారు",
+        "చదువుతాడు",
+        "చదువుతాను"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'వారు' (Context verb: 'తిను'):",
+      "options": [
+        "తింటాడు",
+        "తింటాను",
+        "తిన్నాడు",
+        "తిన్నాడుారు"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "telugu"
+    }
+  ]
+}

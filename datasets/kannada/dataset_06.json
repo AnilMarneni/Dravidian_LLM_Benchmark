@@ -1,0 +1,334 @@
+{
+  "name": "Kannada Traditional Festivals & Folk Performing Arts",
+  "description": "Standardized evaluation benchmark dataset assessing kannada traditional festivals & folk performing arts in low-resource setups.",
+  "language": "kannada",
+  "category": "culture",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ಹೊಸ ವರ್ಷದ ಹಬ್ಬ'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ಯಕ್ಷಗಾನ",
+        "ಯುಗಾದಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'ಯುಗಾದಿ' is celebrated as 'ಹೊಸ ವರ್ಷದ ಹಬ್ಬ' in the culture.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ಮೈಸೂರು ನಾಡಹಬ್ಬ'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ದಸರಾ",
+        "ಯಕ್ಷಗಾನ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ದಸರಾ' is celebrated as 'ಮೈಸೂರು ನಾಡಹಬ್ಬ' in the culture.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ಸುಗ್ಗಿ ಹಬ್ಬ'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ಯಕ್ಷಗಾನ",
+        "ಸಂಕ್ರಾಂತಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'ಸಂಕ್ರಾಂತಿ' is celebrated as 'ಸುಗ್ಗಿ ಹಬ್ಬ' in the culture.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ಹೊಸ ವರ್ಷದ ಹಬ್ಬ'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ಯಕ್ಷಗಾನ",
+        "ಯುಗಾದಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'ಯುಗಾದಿ' is celebrated as 'ಹೊಸ ವರ್ಷದ ಹಬ್ಬ' in the culture.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ಮೈಸೂರು ನಾಡಹಬ್ಬ'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ದಸರಾ",
+        "ಯಕ್ಷಗಾನ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ದಸರಾ' is celebrated as 'ಮೈಸೂರು ನಾಡಹಬ್ಬ' in the culture.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ಸುಗ್ಗಿ ಹಬ್ಬ'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ಯಕ್ಷಗಾನ",
+        "ಸಂಕ್ರಾಂತಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'ಸಂಕ್ರಾಂತಿ' is celebrated as 'ಸುಗ್ಗಿ ಹಬ್ಬ' in the culture.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ಹೊಸ ವರ್ಷದ ಹಬ್ಬ'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ಯಕ್ಷಗಾನ",
+        "ಯುಗಾದಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'ಯುಗಾದಿ' is celebrated as 'ಹೊಸ ವರ್ಷದ ಹಬ್ಬ' in the culture.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ಮೈಸೂರು ನಾಡಹಬ್ಬ'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ದಸರಾ",
+        "ಯಕ್ಷಗಾನ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ದಸರಾ' is celebrated as 'ಮೈಸೂರು ನಾಡಹಬ್ಬ' in the culture.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ಸುಗ್ಗಿ ಹಬ್ಬ'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ಯಕ್ಷಗಾನ",
+        "ಸಂಕ್ರಾಂತಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'ಸಂಕ್ರಾಂತಿ' is celebrated as 'ಸುಗ್ಗಿ ಹಬ್ಬ' in the culture.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ಹೊಸ ವರ್ಷದ ಹಬ್ಬ'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ಯಕ್ಷಗಾನ",
+        "ಯುಗಾದಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'ಯುಗಾದಿ' is celebrated as 'ಹೊಸ ವರ್ಷದ ಹಬ್ಬ' in the culture.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ಮೈಸೂರು ನಾಡಹಬ್ಬ'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ದಸರಾ",
+        "ಯಕ್ಷಗಾನ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ದಸರಾ' is celebrated as 'ಮೈಸೂರು ನಾಡಹಬ್ಬ' in the culture.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ಸುಗ್ಗಿ ಹಬ್ಬ'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ಯಕ್ಷಗಾನ",
+        "ಸಂಕ್ರಾಂತಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'ಸಂಕ್ರಾಂತಿ' is celebrated as 'ಸುಗ್ಗಿ ಹಬ್ಬ' in the culture.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ಹೊಸ ವರ್ಷದ ಹಬ್ಬ'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ಯಕ್ಷಗಾನ",
+        "ಯುಗಾದಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'ಯುಗಾದಿ' is celebrated as 'ಹೊಸ ವರ್ಷದ ಹಬ್ಬ' in the culture.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ಮೈಸೂರು ನಾಡಹಬ್ಬ'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ದಸರಾ",
+        "ಯಕ್ಷಗಾನ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ದಸರಾ' is celebrated as 'ಮೈಸೂರು ನಾಡಹಬ್ಬ' in the culture.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ಸುಗ್ಗಿ ಹಬ್ಬ'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ಯಕ್ಷಗಾನ",
+        "ಸಂಕ್ರಾಂತಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'ಸಂಕ್ರಾಂತಿ' is celebrated as 'ಸುಗ್ಗಿ ಹಬ್ಬ' in the culture.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ಹೊಸ ವರ್ಷದ ಹಬ್ಬ'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ಯಕ್ಷಗಾನ",
+        "ಯುಗಾದಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'ಯುಗಾದಿ' is celebrated as 'ಹೊಸ ವರ್ಷದ ಹಬ್ಬ' in the culture.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ಮೈಸೂರು ನಾಡಹಬ್ಬ'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ದಸರಾ",
+        "ಯಕ್ಷಗಾನ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ದಸರಾ' is celebrated as 'ಮೈಸೂರು ನಾಡಹಬ್ಬ' in the culture.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ಸುಗ್ಗಿ ಹಬ್ಬ'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ಯಕ್ಷಗಾನ",
+        "ಸಂಕ್ರಾಂತಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'ಸಂಕ್ರಾಂತಿ' is celebrated as 'ಸುಗ್ಗಿ ಹಬ್ಬ' in the culture.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ಹೊಸ ವರ್ಷದ ಹಬ್ಬ'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ಯಕ್ಷಗಾನ",
+        "ಯುಗಾದಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'ಯುಗಾದಿ' is celebrated as 'ಹೊಸ ವರ್ಷದ ಹಬ್ಬ' in the culture.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ಮೈಸೂರು ನಾಡಹಬ್ಬ'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ದಸರಾ",
+        "ಯಕ್ಷಗಾನ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ದಸರಾ' is celebrated as 'ಮೈಸೂರು ನಾಡಹಬ್ಬ' in the culture.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ಸುಗ್ಗಿ ಹಬ್ಬ'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ಯಕ್ಷಗಾನ",
+        "ಸಂಕ್ರಾಂತಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'ಸಂಕ್ರಾಂತಿ' is celebrated as 'ಸುಗ್ಗಿ ಹಬ್ಬ' in the culture.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ಹೊಸ ವರ್ಷದ ಹಬ್ಬ'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ಯಕ್ಷಗಾನ",
+        "ಯುಗಾದಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'ಯುಗಾದಿ' is celebrated as 'ಹೊಸ ವರ್ಷದ ಹಬ್ಬ' in the culture.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ಮೈಸೂರು ನಾಡಹಬ್ಬ'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ದಸರಾ",
+        "ಯಕ್ಷಗಾನ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ದಸರಾ' is celebrated as 'ಮೈಸೂರು ನಾಡಹಬ್ಬ' in the culture.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ಸುಗ್ಗಿ ಹಬ್ಬ'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ಯಕ್ಷಗಾನ",
+        "ಸಂಕ್ರಾಂತಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'ಸಂಕ್ರಾಂತಿ' is celebrated as 'ಸುಗ್ಗಿ ಹಬ್ಬ' in the culture.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'ಹೊಸ ವರ್ಷದ ಹಬ್ಬ'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ಯಕ್ಷಗಾನ",
+        "ಯುಗಾದಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'ಯುಗಾದಿ' is celebrated as 'ಹೊಸ ವರ್ಷದ ಹಬ್ಬ' in the culture.",
+      "language": "kannada"
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "name": "Telugu Classical Literature & Epics",
+  "description": "Standardized evaluation benchmark dataset assessing telugu classical literature & epics in low-resource setups.",
+  "language": "telugu",
+  "category": "culture",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "type": "mcq",
+      "questionText": "Which famous Telugu literary work or historical milestone is associated with the scholar/writer 'నన్నయ'?",
+      "options": [
+        "Other literary work 3",
+        "ఆముక్తమాల్యద",
+        "కన్యాశుల్కం",
+        "మనుచరిత్ర"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The scholar 'నన్నయ' is renowned for contributions related to 'ఆముక్తమాల్యద'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Telugu literary work or historical milestone is associated with the scholar/writer 'శ్రీనాథుడు'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "ఆముక్తమాల్యద",
+        "కన్యాశుల్కం"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'శ్రీనాథుడు' is renowned for contributions related to 'కన్యాశుల్కం'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Telugu literary work or historical milestone is associated with the scholar/writer 'పోతన'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "కన్యాశుల్కం",
+        "మనుచరిత్ర"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'పోతన' is renowned for contributions related to 'మనుచరిత్ర'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Telugu literary work or historical milestone is associated with the scholar/writer 'నన్నయ'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "ఆముక్తమాల్యద",
+        "మనుచరిత్ర"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'నన్నయ' is renowned for contributions related to 'ఆముక్తమాల్యద'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Telugu literary work or historical milestone is associated with the scholar/writer 'శ్రీనాథుడు'?",
+      "options": [
+        "Other literary work 3",
+        "ఆముక్తమాల్యద",
+        "కన్యాశుల్కం",
+        "మనుచరిత్ర"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'శ్రీనాథుడు' is renowned for contributions related to 'కన్యాశుల్కం'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Telugu literary work or historical milestone is associated with the scholar/writer 'పోతన'?",
+      "options": [
+        "Other literary work 3",
+        "ఆముక్తమాల్యద",
+        "కన్యాశుల్కం",
+        "మనుచరిత్ర"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'పోతన' is renowned for contributions related to 'మనుచరిత్ర'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Telugu literary work or historical milestone is associated with the scholar/writer 'నన్నయ'?",
+      "options": [
+        "Other literary work 3",
+        "ఆముక్తమాల్యద",
+        "కన్యాశుల్కం",
+        "మనుచరిత్ర"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The scholar 'నన్నయ' is renowned for contributions related to 'ఆముక్తమాల్యద'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Telugu literary work or historical milestone is associated with the scholar/writer 'శ్రీనాథుడు'?",
+      "options": [
+        "Other literary work 3",
+        "ఆముక్తమాల్యద",
+        "కన్యాశుల్కం",
+        "మనుచరిత్ర"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'శ్రీనాథుడు' is renowned for contributions related to 'కన్యాశుల్కం'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Telugu literary work or historical milestone is associated with the scholar/writer 'పోతన'?",
+      "options": [
+        "Other literary work 3",
+        "ఆముక్తమాల్యద",
+        "కన్యాశుల్కం",
+        "మనుచరిత్ర"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'పోతన' is renowned for contributions related to 'మనుచరిత్ర'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Telugu literary work or historical milestone is associated with the scholar/writer 'నన్నయ'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "ఆముక్తమాల్యద",
+        "కన్యాశుల్కం"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'నన్నయ' is renowned for contributions related to 'ఆముక్తమాల్యద'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Telugu literary work or historical milestone is associated with the scholar/writer 'శ్రీనాథుడు'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "కన్యాశుల్కం",
+        "మనుచరిత్ర"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'శ్రీనాథుడు' is renowned for contributions related to 'కన్యాశుల్కం'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Telugu literary work or historical milestone is associated with the scholar/writer 'పోతన'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "ఆముక్తమాల్యద",
+        "మనుచరిత్ర"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'పోతన' is renowned for contributions related to 'మనుచరిత్ర'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Telugu literary work or historical milestone is associated with the scholar/writer 'నన్నయ'?",
+      "options": [
+        "Other literary work 3",
+        "ఆముక్తమాల్యద",
+        "కన్యాశుల్కం",
+        "మనుచరిత్ర"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The scholar 'నన్నయ' is renowned for contributions related to 'ఆముక్తమాల్యద'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Telugu literary work or historical milestone is associated with the scholar/writer 'శ్రీనాథుడు'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "ఆముక్తమాల్యద",
+        "కన్యాశుల్కం"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'శ్రీనాథుడు' is renowned for contributions related to 'కన్యాశుల్కం'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Telugu literary work or historical milestone is associated with the scholar/writer 'పోతన'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "కన్యాశుల్కం",
+        "మనుచరిత్ర"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'పోతన' is renowned for contributions related to 'మనుచరిత్ర'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Telugu literary work or historical milestone is associated with the scholar/writer 'నన్నయ'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "ఆముక్తమాల్యద",
+        "మనుచరిత్ర"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'నన్నయ' is renowned for contributions related to 'ఆముక్తమాల్యద'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Telugu literary work or historical milestone is associated with the scholar/writer 'శ్రీనాథుడు'?",
+      "options": [
+        "Other literary work 3",
+        "ఆముక్తమాల్యద",
+        "కన్యాశుల్కం",
+        "మనుచరిత్ర"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'శ్రీనాథుడు' is renowned for contributions related to 'కన్యాశుల్కం'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Telugu literary work or historical milestone is associated with the scholar/writer 'పోతన'?",
+      "options": [
+        "Other literary work 3",
+        "ఆముక్తమాల్యద",
+        "కన్యాశుల్కం",
+        "మనుచరిత్ర"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'పోతన' is renowned for contributions related to 'మనుచరిత్ర'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Telugu literary work or historical milestone is associated with the scholar/writer 'నన్నయ'?",
+      "options": [
+        "Other literary work 3",
+        "ఆముక్తమాల్యద",
+        "కన్యాశుల్కం",
+        "మనుచరిత్ర"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The scholar 'నన్నయ' is renowned for contributions related to 'ఆముక్తమాల్యద'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Telugu literary work or historical milestone is associated with the scholar/writer 'శ్రీనాథుడు'?",
+      "options": [
+        "Other literary work 3",
+        "ఆముక్తమాల్యద",
+        "కన్యాశుల్కం",
+        "మనుచరిత్ర"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'శ్రీనాథుడు' is renowned for contributions related to 'కన్యాశుల్కం'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Telugu literary work or historical milestone is associated with the scholar/writer 'పోతన'?",
+      "options": [
+        "Other literary work 3",
+        "ఆముక్తమాల్యద",
+        "కన్యాశుల్కం",
+        "మనుచరిత్ర"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'పోతన' is renowned for contributions related to 'మనుచరిత్ర'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Telugu literary work or historical milestone is associated with the scholar/writer 'నన్నయ'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "ఆముక్తమాల్యద",
+        "కన్యాశుల్కం"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'నన్నయ' is renowned for contributions related to 'ఆముక్తమాల్యద'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Telugu literary work or historical milestone is associated with the scholar/writer 'శ్రీనాథుడు'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "కన్యాశుల్కం",
+        "మనుచరిత్ర"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'శ్రీనాథుడు' is renowned for contributions related to 'కన్యాశుల్కం'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Telugu literary work or historical milestone is associated with the scholar/writer 'పోతన'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "ఆముక్తమాల్యద",
+        "మనుచరిత్ర"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'పోతన' is renowned for contributions related to 'మనుచరిత్ర'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Telugu literary work or historical milestone is associated with the scholar/writer 'నన్నయ'?",
+      "options": [
+        "Other literary work 3",
+        "ఆముక్తమాల్యద",
+        "కన్యాశుల్కం",
+        "మనుచరిత్ర"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The scholar 'నన్నయ' is renowned for contributions related to 'ఆముక్తమాల్యద'.",
+      "language": "telugu"
+    }
+  ]
+}

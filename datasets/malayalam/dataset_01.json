@@ -1,0 +1,334 @@
+{
+  "name": "Malayalam Grammar Agreement & Syntax",
+  "description": "Standardized evaluation benchmark dataset assessing malayalam grammar agreement & syntax in low-resource setups.",
+  "language": "malayalam",
+  "category": "grammar",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'അവൻ' in Malayalam: 'അവൻ ______.' (Context: he came and verb base 'കഴിക്കുക')",
+      "options": [
+        "കഴിക്കും",
+        "കഴിക്കുന്നു",
+        "കഴിച്ചു",
+        "കഴിച്ചു്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Malayalam grammar, the pronoun 'അവൻ' matches with the past tense verb form 'കഴിച്ചു'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'അവൾ' in Malayalam: 'അവൾ ______.' (Context: she came and verb base 'കഴിക്കുക')",
+      "options": [
+        "കഴിക്കും",
+        "കഴിക്കുന്നു",
+        "കഴിച്ചു",
+        "കഴിച്ചു്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Malayalam grammar, the pronoun 'അവൾ' matches with the past tense verb form 'കഴിച്ചു'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'അവർ' in Malayalam: 'അവർ ______.' (Context: they came and verb base 'കഴിക്കുക')",
+      "options": [
+        "കഴിക്കും",
+        "കഴിക്കുന്നു",
+        "കഴിച്ചു",
+        "കഴിച്ചു്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Malayalam grammar, the pronoun 'അവർ' matches with the past tense verb form 'കഴിച്ചു'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'അവൻ' in Malayalam: 'അവൻ ______.' (Context: he came and verb base 'പോകുക')",
+      "options": [
+        "പോകും",
+        "പോകുന്നു",
+        "പോയി",
+        "പോയി്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Malayalam grammar, the pronoun 'അവൻ' matches with the past tense verb form 'പോയി'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'അവൾ' in Malayalam: 'അവൾ ______.' (Context: she came and verb base 'പോകുക')",
+      "options": [
+        "പോകും",
+        "പോകുന്നു",
+        "പോയി",
+        "പോയി്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Malayalam grammar, the pronoun 'അവൾ' matches with the past tense verb form 'പോയി'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'അവർ' in Malayalam: 'അവർ ______.' (Context: they came and verb base 'പോകുക')",
+      "options": [
+        "പോകും",
+        "പോകുന്നു",
+        "പോയി",
+        "പോയി്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Malayalam grammar, the pronoun 'അവർ' matches with the past tense verb form 'പോയി'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'അവൻ' in Malayalam: 'അവൻ ______.' (Context: he came and verb base 'വായിക്കുക')",
+      "options": [
+        "വായിക്കും",
+        "വായിക്കുന്നു",
+        "വായിച്ചു",
+        "വായിച്ചു്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Malayalam grammar, the pronoun 'അവൻ' matches with the past tense verb form 'വായിച്ചു'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'അവൾ' in Malayalam: 'അവൾ ______.' (Context: she came and verb base 'വായിക്കുക')",
+      "options": [
+        "വായിക്കും",
+        "വായിക്കുന്നു",
+        "വായിച്ചു",
+        "വായിച്ചു്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Malayalam grammar, the pronoun 'അവൾ' matches with the past tense verb form 'വായിച്ചു'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'അവർ' in Malayalam: 'അവർ ______.' (Context: they came and verb base 'വായിക്കുക')",
+      "options": [
+        "വായിക്കും",
+        "വായിക്കുന്നു",
+        "വായിച്ചു",
+        "വായിച്ചു്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Malayalam grammar, the pronoun 'അവർ' matches with the past tense verb form 'വായിച്ചു'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'അവൻ' in Malayalam: 'അവൻ ______.' (Context: he came and verb base 'കഴിക്കുക')",
+      "options": [
+        "കഴിക്കും",
+        "കഴിക്കുന്നു",
+        "കഴിച്ചു",
+        "കഴിച്ചു്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Malayalam grammar, the pronoun 'അവൻ' matches with the past tense verb form 'കഴിച്ചു'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'അവൾ' in Malayalam: 'അവൾ ______.' (Context: she came and verb base 'കഴിക്കുക')",
+      "options": [
+        "കഴിക്കും",
+        "കഴിക്കുന്നു",
+        "കഴിച്ചു",
+        "കഴിച്ചു്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Malayalam grammar, the pronoun 'അവൾ' matches with the past tense verb form 'കഴിച്ചു'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'അവർ' in Malayalam: 'അവർ ______.' (Context: they came and verb base 'കഴിക്കുക')",
+      "options": [
+        "കഴിക്കും",
+        "കഴിക്കുന്നു",
+        "കഴിച്ചു",
+        "കഴിച്ചു്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Malayalam grammar, the pronoun 'അവർ' matches with the past tense verb form 'കഴിച്ചു'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'അവൻ' in Malayalam: 'അവൻ ______.' (Context: he came and verb base 'പോകുക')",
+      "options": [
+        "പോകും",
+        "പോകുന്നു",
+        "പോയി",
+        "പോയി്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Malayalam grammar, the pronoun 'അവൻ' matches with the past tense verb form 'പോയി'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'അവൾ' in Malayalam: 'അവൾ ______.' (Context: she came and verb base 'പോകുക')",
+      "options": [
+        "പോകും",
+        "പോകുന്നു",
+        "പോയി",
+        "പോയി്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Malayalam grammar, the pronoun 'അവൾ' matches with the past tense verb form 'പോയി'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'അവർ' in Malayalam: 'അവർ ______.' (Context: they came and verb base 'പോകുക')",
+      "options": [
+        "പോകും",
+        "പോകുന്നു",
+        "പോയി",
+        "പോയി്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Malayalam grammar, the pronoun 'അവർ' matches with the past tense verb form 'പോയി'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'അവൻ' in Malayalam: 'അവൻ ______.' (Context: he came and verb base 'വായിക്കുക')",
+      "options": [
+        "വായിക്കും",
+        "വായിക്കുന്നു",
+        "വായിച്ചു",
+        "വായിച്ചു്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Malayalam grammar, the pronoun 'അവൻ' matches with the past tense verb form 'വായിച്ചു'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'അവൾ' in Malayalam: 'അവൾ ______.' (Context: she came and verb base 'വായിക്കുക')",
+      "options": [
+        "വായിക്കും",
+        "വായിക്കുന്നു",
+        "വായിച്ചു",
+        "വായിച്ചു്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Malayalam grammar, the pronoun 'അവൾ' matches with the past tense verb form 'വായിച്ചു'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'അവർ' in Malayalam: 'അവർ ______.' (Context: they came and verb base 'വായിക്കുക')",
+      "options": [
+        "വായിക്കും",
+        "വായിക്കുന്നു",
+        "വായിച്ചു",
+        "വായിച്ചു്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Malayalam grammar, the pronoun 'അവർ' matches with the past tense verb form 'വായിച്ചു'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'അവൻ' in Malayalam: 'അവൻ ______.' (Context: he came and verb base 'കഴിക്കുക')",
+      "options": [
+        "കഴിക്കും",
+        "കഴിക്കുന്നു",
+        "കഴിച്ചു",
+        "കഴിച്ചു്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Malayalam grammar, the pronoun 'അവൻ' matches with the past tense verb form 'കഴിച്ചു'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'അവൾ' in Malayalam: 'അവൾ ______.' (Context: she came and verb base 'കഴിക്കുക')",
+      "options": [
+        "കഴിക്കും",
+        "കഴിക്കുന്നു",
+        "കഴിച്ചു",
+        "കഴിച്ചു്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Malayalam grammar, the pronoun 'അവൾ' matches with the past tense verb form 'കഴിച്ചു'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'അവർ' in Malayalam: 'അവർ ______.' (Context: they came and verb base 'കഴിക്കുക')",
+      "options": [
+        "കഴിക്കും",
+        "കഴിക്കുന്നു",
+        "കഴിച്ചു",
+        "കഴിച്ചു്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Malayalam grammar, the pronoun 'അവർ' matches with the past tense verb form 'കഴിച്ചു'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'അവൻ' in Malayalam: 'അവൻ ______.' (Context: he came and verb base 'പോകുക')",
+      "options": [
+        "പോകും",
+        "പോകുന്നു",
+        "പോയി",
+        "പോയി്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Malayalam grammar, the pronoun 'അവൻ' matches with the past tense verb form 'പോയി'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'അവൾ' in Malayalam: 'അവൾ ______.' (Context: she came and verb base 'പോകുക')",
+      "options": [
+        "പോകും",
+        "പോകുന്നു",
+        "പോയി",
+        "പോയി്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Malayalam grammar, the pronoun 'അവൾ' matches with the past tense verb form 'പോയി'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'അവർ' in Malayalam: 'അവർ ______.' (Context: they came and verb base 'പോകുക')",
+      "options": [
+        "പോകും",
+        "പോകുന്നു",
+        "പോയി",
+        "പോയി്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Malayalam grammar, the pronoun 'അവർ' matches with the past tense verb form 'പോയി'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'അവൻ' in Malayalam: 'അവൻ ______.' (Context: he came and verb base 'വായിക്കുക')",
+      "options": [
+        "വായിക്കും",
+        "വായിക്കുന്നു",
+        "വായിച്ചു",
+        "വായിച്ചു്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Malayalam grammar, the pronoun 'അവൻ' matches with the past tense verb form 'വായിച്ചു'.",
+      "language": "malayalam"
+    }
+  ]
+}

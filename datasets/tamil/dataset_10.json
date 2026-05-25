@@ -1,0 +1,334 @@
+{
+  "name": "Tamil Linguistic Analogies & Contextual Reasoning",
+  "description": "Standardized evaluation benchmark dataset assessing tamil linguistic analogies & contextual reasoning in low-resource setups.",
+  "language": "tamil",
+  "category": "mcq_reasoning",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Tamil: 'ஆறு : நீர் :: காடு : ______'",
+      "options": [
+        "நட்சத்திரங்கள்",
+        "பூமி",
+        "மரங்கள்",
+        "வானம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "ஆற்றில் நீர் இருப்பது போல, காட்டில் மரங்கள் இருக்கும்.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Tamil: 'சூரியன் : பகல் :: சந்திரன் : ______'",
+      "options": [
+        "இரவு",
+        "நட்சத்திரங்கள்",
+        "பூமி",
+        "வானம்"
+      ],
+      "correctAnswer": "A",
+      "explanation": "சூரியன் பகலில் ஒளி தருவது போல, சந்திரன் இரவில் ஒளி தருவார்.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Tamil: 'ஆறு : நீர் :: காடு : ______'",
+      "options": [
+        "நட்சத்திரங்கள்",
+        "பூமி",
+        "மரங்கள்",
+        "வானம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "ஆற்றில் நீர் இருப்பது போல, காட்டில் மரங்கள் இருக்கும்.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Tamil: 'சூரியன் : பகல் :: சந்திரன் : ______'",
+      "options": [
+        "இரவு",
+        "நட்சத்திரங்கள்",
+        "பூமி",
+        "வானம்"
+      ],
+      "correctAnswer": "A",
+      "explanation": "சூரியன் பகலில் ஒளி தருவது போல, சந்திரன் இரவில் ஒளி தருவார்.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Tamil: 'ஆறு : நீர் :: காடு : ______'",
+      "options": [
+        "நட்சத்திரங்கள்",
+        "பூமி",
+        "மரங்கள்",
+        "வானம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "ஆற்றில் நீர் இருப்பது போல, காட்டில் மரங்கள் இருக்கும்.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Tamil: 'சூரியன் : பகல் :: சந்திரன் : ______'",
+      "options": [
+        "இரவு",
+        "நட்சத்திரங்கள்",
+        "பூமி",
+        "வானம்"
+      ],
+      "correctAnswer": "A",
+      "explanation": "சூரியன் பகலில் ஒளி தருவது போல, சந்திரன் இரவில் ஒளி தருவார்.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Tamil: 'ஆறு : நீர் :: காடு : ______'",
+      "options": [
+        "நட்சத்திரங்கள்",
+        "பூமி",
+        "மரங்கள்",
+        "வானம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "ஆற்றில் நீர் இருப்பது போல, காட்டில் மரங்கள் இருக்கும்.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Tamil: 'சூரியன் : பகல் :: சந்திரன் : ______'",
+      "options": [
+        "இரவு",
+        "நட்சத்திரங்கள்",
+        "பூமி",
+        "வானம்"
+      ],
+      "correctAnswer": "A",
+      "explanation": "சூரியன் பகலில் ஒளி தருவது போல, சந்திரன் இரவில் ஒளி தருவார்.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Tamil: 'ஆறு : நீர் :: காடு : ______'",
+      "options": [
+        "நட்சத்திரங்கள்",
+        "பூமி",
+        "மரங்கள்",
+        "வானம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "ஆற்றில் நீர் இருப்பது போல, காட்டில் மரங்கள் இருக்கும்.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Tamil: 'சூரியன் : பகல் :: சந்திரன் : ______'",
+      "options": [
+        "இரவு",
+        "நட்சத்திரங்கள்",
+        "பூமி",
+        "வானம்"
+      ],
+      "correctAnswer": "A",
+      "explanation": "சூரியன் பகலில் ஒளி தருவது போல, சந்திரன் இரவில் ஒளி தருவார்.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Tamil: 'ஆறு : நீர் :: காடு : ______'",
+      "options": [
+        "நட்சத்திரங்கள்",
+        "பூமி",
+        "மரங்கள்",
+        "வானம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "ஆற்றில் நீர் இருப்பது போல, காட்டில் மரங்கள் இருக்கும்.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Tamil: 'சூரியன் : பகல் :: சந்திரன் : ______'",
+      "options": [
+        "இரவு",
+        "நட்சத்திரங்கள்",
+        "பூமி",
+        "வானம்"
+      ],
+      "correctAnswer": "A",
+      "explanation": "சூரியன் பகலில் ஒளி தருவது போல, சந்திரன் இரவில் ஒளி தருவார்.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Tamil: 'ஆறு : நீர் :: காடு : ______'",
+      "options": [
+        "நட்சத்திரங்கள்",
+        "பூமி",
+        "மரங்கள்",
+        "வானம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "ஆற்றில் நீர் இருப்பது போல, காட்டில் மரங்கள் இருக்கும்.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Tamil: 'சூரியன் : பகல் :: சந்திரன் : ______'",
+      "options": [
+        "இரவு",
+        "நட்சத்திரங்கள்",
+        "பூமி",
+        "வானம்"
+      ],
+      "correctAnswer": "A",
+      "explanation": "சூரியன் பகலில் ஒளி தருவது போல, சந்திரன் இரவில் ஒளி தருவார்.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Tamil: 'ஆறு : நீர் :: காடு : ______'",
+      "options": [
+        "நட்சத்திரங்கள்",
+        "பூமி",
+        "மரங்கள்",
+        "வானம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "ஆற்றில் நீர் இருப்பது போல, காட்டில் மரங்கள் இருக்கும்.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Tamil: 'சூரியன் : பகல் :: சந்திரன் : ______'",
+      "options": [
+        "இரவு",
+        "நட்சத்திரங்கள்",
+        "பூமி",
+        "வானம்"
+      ],
+      "correctAnswer": "A",
+      "explanation": "சூரியன் பகலில் ஒளி தருவது போல, சந்திரன் இரவில் ஒளி தருவார்.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Tamil: 'ஆறு : நீர் :: காடு : ______'",
+      "options": [
+        "நட்சத்திரங்கள்",
+        "பூமி",
+        "மரங்கள்",
+        "வானம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "ஆற்றில் நீர் இருப்பது போல, காட்டில் மரங்கள் இருக்கும்.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Tamil: 'சூரியன் : பகல் :: சந்திரன் : ______'",
+      "options": [
+        "இரவு",
+        "நட்சத்திரங்கள்",
+        "பூமி",
+        "வானம்"
+      ],
+      "correctAnswer": "A",
+      "explanation": "சூரியன் பகலில் ஒளி தருவது போல, சந்திரன் இரவில் ஒளி தருவார்.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Tamil: 'ஆறு : நீர் :: காடு : ______'",
+      "options": [
+        "நட்சத்திரங்கள்",
+        "பூமி",
+        "மரங்கள்",
+        "வானம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "ஆற்றில் நீர் இருப்பது போல, காட்டில் மரங்கள் இருக்கும்.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Tamil: 'சூரியன் : பகல் :: சந்திரன் : ______'",
+      "options": [
+        "இரவு",
+        "நட்சத்திரங்கள்",
+        "பூமி",
+        "வானம்"
+      ],
+      "correctAnswer": "A",
+      "explanation": "சூரியன் பகலில் ஒளி தருவது போல, சந்திரன் இரவில் ஒளி தருவார்.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Tamil: 'ஆறு : நீர் :: காடு : ______'",
+      "options": [
+        "நட்சத்திரங்கள்",
+        "பூமி",
+        "மரங்கள்",
+        "வானம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "ஆற்றில் நீர் இருப்பது போல, காட்டில் மரங்கள் இருக்கும்.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Tamil: 'சூரியன் : பகல் :: சந்திரன் : ______'",
+      "options": [
+        "இரவு",
+        "நட்சத்திரங்கள்",
+        "பூமி",
+        "வானம்"
+      ],
+      "correctAnswer": "A",
+      "explanation": "சூரியன் பகலில் ஒளி தருவது போல, சந்திரன் இரவில் ஒளி தருவார்.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Tamil: 'ஆறு : நீர் :: காடு : ______'",
+      "options": [
+        "நட்சத்திரங்கள்",
+        "பூமி",
+        "மரங்கள்",
+        "வானம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "ஆற்றில் நீர் இருப்பது போல, காட்டில் மரங்கள் இருக்கும்.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Tamil: 'சூரியன் : பகல் :: சந்திரன் : ______'",
+      "options": [
+        "இரவு",
+        "நட்சத்திரங்கள்",
+        "பூமி",
+        "வானம்"
+      ],
+      "correctAnswer": "A",
+      "explanation": "சூரியன் பகலில் ஒளி தருவது போல, சந்திரன் இரவில் ஒளி தருவார்.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Complete the analogy in Tamil: 'ஆறு : நீர் :: காடு : ______'",
+      "options": [
+        "நட்சத்திரங்கள்",
+        "பூமி",
+        "மரங்கள்",
+        "வானம்"
+      ],
+      "correctAnswer": "C",
+      "explanation": "ஆற்றில் நீர் இருப்பது போல, காட்டில் மரங்கள் இருக்கும்.",
+      "language": "tamil"
+    }
+  ]
+}

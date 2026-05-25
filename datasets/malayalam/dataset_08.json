@@ -1,0 +1,334 @@
+{
+  "name": "Malayalam Respectful Verb Conjugations & Honorifics",
+  "description": "Standardized evaluation benchmark dataset assessing malayalam respectful verb conjugations & honorifics in low-resource setups.",
+  "language": "malayalam",
+  "category": "grammar",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'അവർ' (Context verb: 'കഴിക്കുക'):",
+      "options": [
+        "കഴിക്കും",
+        "കഴിക്കുന്നു",
+        "കഴിച്ചു",
+        "കഴിച്ചുു"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'അവർ' (Context verb: 'പോകുക'):",
+      "options": [
+        "പോകും",
+        "പോകുന്നു",
+        "പോയി",
+        "പോയിു"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'അവർ' (Context verb: 'വായിക്കുക'):",
+      "options": [
+        "വായിക്കും",
+        "വായിക്കുന്നു",
+        "വായിച്ചു",
+        "വായിച്ചുു"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'അവർ' (Context verb: 'കഴിക്കുക'):",
+      "options": [
+        "കഴിക്കും",
+        "കഴിക്കുന്നു",
+        "കഴിച്ചു",
+        "കഴിച്ചുു"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'അവർ' (Context verb: 'പോകുക'):",
+      "options": [
+        "പോകും",
+        "പോകുന്നു",
+        "പോയി",
+        "പോയിു"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'അവർ' (Context verb: 'വായിക്കുക'):",
+      "options": [
+        "വായിക്കും",
+        "വായിക്കുന്നു",
+        "വായിച്ചു",
+        "വായിച്ചുു"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'അവർ' (Context verb: 'കഴിക്കുക'):",
+      "options": [
+        "കഴിക്കും",
+        "കഴിക്കുന്നു",
+        "കഴിച്ചു",
+        "കഴിച്ചുു"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'അവർ' (Context verb: 'പോകുക'):",
+      "options": [
+        "പോകും",
+        "പോകുന്നു",
+        "പോയി",
+        "പോയിു"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'അവർ' (Context verb: 'വായിക്കുക'):",
+      "options": [
+        "വായിക്കും",
+        "വായിക്കുന്നു",
+        "വായിച്ചു",
+        "വായിച്ചുു"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'അവർ' (Context verb: 'കഴിക്കുക'):",
+      "options": [
+        "കഴിക്കും",
+        "കഴിക്കുന്നു",
+        "കഴിച്ചു",
+        "കഴിച്ചുു"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'അവർ' (Context verb: 'പോകുക'):",
+      "options": [
+        "പോകും",
+        "പോകുന്നു",
+        "പോയി",
+        "പോയിു"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'അവർ' (Context verb: 'വായിക്കുക'):",
+      "options": [
+        "വായിക്കും",
+        "വായിക്കുന്നു",
+        "വായിച്ചു",
+        "വായിച്ചുു"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'അവർ' (Context verb: 'കഴിക്കുക'):",
+      "options": [
+        "കഴിക്കും",
+        "കഴിക്കുന്നു",
+        "കഴിച്ചു",
+        "കഴിച്ചുു"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'അവർ' (Context verb: 'പോകുക'):",
+      "options": [
+        "പോകും",
+        "പോകുന്നു",
+        "പോയി",
+        "പോയിു"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'അവർ' (Context verb: 'വായിക്കുക'):",
+      "options": [
+        "വായിക്കും",
+        "വായിക്കുന്നു",
+        "വായിച്ചു",
+        "വായിച്ചുു"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'അവർ' (Context verb: 'കഴിക്കുക'):",
+      "options": [
+        "കഴിക്കും",
+        "കഴിക്കുന്നു",
+        "കഴിച്ചു",
+        "കഴിച്ചുു"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'അവർ' (Context verb: 'പോകുക'):",
+      "options": [
+        "പോകും",
+        "പോകുന്നു",
+        "പോയി",
+        "പോയിു"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'അവർ' (Context verb: 'വായിക്കുക'):",
+      "options": [
+        "വായിക്കും",
+        "വായിക്കുന്നു",
+        "വായിച്ചു",
+        "വായിച്ചുു"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'അവർ' (Context verb: 'കഴിക്കുക'):",
+      "options": [
+        "കഴിക്കും",
+        "കഴിക്കുന്നു",
+        "കഴിച്ചു",
+        "കഴിച്ചുു"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'അവർ' (Context verb: 'പോകുക'):",
+      "options": [
+        "പോകും",
+        "പോകുന്നു",
+        "പോയി",
+        "പോയിു"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'അവർ' (Context verb: 'വായിക്കുക'):",
+      "options": [
+        "വായിക്കും",
+        "വായിക്കുന്നു",
+        "വായിച്ചു",
+        "വായിച്ചുു"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'അവർ' (Context verb: 'കഴിക്കുക'):",
+      "options": [
+        "കഴിക്കും",
+        "കഴിക്കുന്നു",
+        "കഴിച്ചു",
+        "കഴിച്ചുു"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'അവർ' (Context verb: 'പോകുക'):",
+      "options": [
+        "പോകും",
+        "പോകുന്നു",
+        "പോയി",
+        "പോയിു"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'അവർ' (Context verb: 'വായിക്കുക'):",
+      "options": [
+        "വായിക്കും",
+        "വായിക്കുന്നു",
+        "വായിച്ചു",
+        "വായിച്ചുു"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'അവർ' (Context verb: 'കഴിക്കുക'):",
+      "options": [
+        "കഴിക്കും",
+        "കഴിക്കുന്നു",
+        "കഴിച്ചു",
+        "കഴിച്ചുു"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "malayalam"
+    }
+  ]
+}

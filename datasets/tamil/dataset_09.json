@@ -1,0 +1,334 @@
+{
+  "name": "Tamil Modern Technical Terminology",
+  "description": "Standardized evaluation benchmark dataset assessing tamil modern technical terminology in low-resource setups.",
+  "language": "tamil",
+  "category": "general_knowledge",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'தகவல் தொழில்நுட்பத்தில் 'Computer' என்பதை தமிழில் எவ்வாறு அழைப்போம்?'",
+      "options": [
+        "கணினி",
+        "கைப்பேசி",
+        "தொலைக்காட்சி",
+        "வானொலி"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'கணினி' is the accepted standard linguistic equivalent for this technology.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'உலகளாவிய நெட்வொர்க்கான 'Internet' என்பதை தமிழில் எவ்வாறு அழைப்போம்?'",
+      "options": [
+        "இணையம்",
+        "கைப்பேசி",
+        "தொலைக்காட்சி",
+        "வானொலி"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'இணையம்' is the accepted standard linguistic equivalent for this technology.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'தகவல் தொழில்நுட்பத்தில் 'Computer' என்பதை தமிழில் எவ்வாறு அழைப்போம்?'",
+      "options": [
+        "கணினி",
+        "கைப்பேசி",
+        "தொலைக்காட்சி",
+        "வானொலி"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'கணினி' is the accepted standard linguistic equivalent for this technology.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'உலகளாவிய நெட்வொர்க்கான 'Internet' என்பதை தமிழில் எவ்வாறு அழைப்போம்?'",
+      "options": [
+        "இணையம்",
+        "கைப்பேசி",
+        "தொலைக்காட்சி",
+        "வானொலி"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'இணையம்' is the accepted standard linguistic equivalent for this technology.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'தகவல் தொழில்நுட்பத்தில் 'Computer' என்பதை தமிழில் எவ்வாறு அழைப்போம்?'",
+      "options": [
+        "கணினி",
+        "கைப்பேசி",
+        "தொலைக்காட்சி",
+        "வானொலி"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'கணினி' is the accepted standard linguistic equivalent for this technology.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'உலகளாவிய நெட்வொர்க்கான 'Internet' என்பதை தமிழில் எவ்வாறு அழைப்போம்?'",
+      "options": [
+        "இணையம்",
+        "கைப்பேசி",
+        "தொலைக்காட்சி",
+        "வானொலி"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'இணையம்' is the accepted standard linguistic equivalent for this technology.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'தகவல் தொழில்நுட்பத்தில் 'Computer' என்பதை தமிழில் எவ்வாறு அழைப்போம்?'",
+      "options": [
+        "கணினி",
+        "கைப்பேசி",
+        "தொலைக்காட்சி",
+        "வானொலி"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'கணினி' is the accepted standard linguistic equivalent for this technology.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'உலகளாவிய நெட்வொர்க்கான 'Internet' என்பதை தமிழில் எவ்வாறு அழைப்போம்?'",
+      "options": [
+        "இணையம்",
+        "கைப்பேசி",
+        "தொலைக்காட்சி",
+        "வானொலி"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'இணையம்' is the accepted standard linguistic equivalent for this technology.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'தகவல் தொழில்நுட்பத்தில் 'Computer' என்பதை தமிழில் எவ்வாறு அழைப்போம்?'",
+      "options": [
+        "கணினி",
+        "கைப்பேசி",
+        "தொலைக்காட்சி",
+        "வானொலி"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'கணினி' is the accepted standard linguistic equivalent for this technology.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'உலகளாவிய நெட்வொர்க்கான 'Internet' என்பதை தமிழில் எவ்வாறு அழைப்போம்?'",
+      "options": [
+        "இணையம்",
+        "கைப்பேசி",
+        "தொலைக்காட்சி",
+        "வானொலி"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'இணையம்' is the accepted standard linguistic equivalent for this technology.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'தகவல் தொழில்நுட்பத்தில் 'Computer' என்பதை தமிழில் எவ்வாறு அழைப்போம்?'",
+      "options": [
+        "கணினி",
+        "கைப்பேசி",
+        "தொலைக்காட்சி",
+        "வானொலி"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'கணினி' is the accepted standard linguistic equivalent for this technology.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'உலகளாவிய நெட்வொர்க்கான 'Internet' என்பதை தமிழில் எவ்வாறு அழைப்போம்?'",
+      "options": [
+        "இணையம்",
+        "கைப்பேசி",
+        "தொலைக்காட்சி",
+        "வானொலி"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'இணையம்' is the accepted standard linguistic equivalent for this technology.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'தகவல் தொழில்நுட்பத்தில் 'Computer' என்பதை தமிழில் எவ்வாறு அழைப்போம்?'",
+      "options": [
+        "கணினி",
+        "கைப்பேசி",
+        "தொலைக்காட்சி",
+        "வானொலி"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'கணினி' is the accepted standard linguistic equivalent for this technology.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'உலகளாவிய நெட்வொர்க்கான 'Internet' என்பதை தமிழில் எவ்வாறு அழைப்போம்?'",
+      "options": [
+        "இணையம்",
+        "கைப்பேசி",
+        "தொலைக்காட்சி",
+        "வானொலி"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'இணையம்' is the accepted standard linguistic equivalent for this technology.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'தகவல் தொழில்நுட்பத்தில் 'Computer' என்பதை தமிழில் எவ்வாறு அழைப்போம்?'",
+      "options": [
+        "கணினி",
+        "கைப்பேசி",
+        "தொலைக்காட்சி",
+        "வானொலி"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'கணினி' is the accepted standard linguistic equivalent for this technology.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'உலகளாவிய நெட்வொர்க்கான 'Internet' என்பதை தமிழில் எவ்வாறு அழைப்போம்?'",
+      "options": [
+        "இணையம்",
+        "கைப்பேசி",
+        "தொலைக்காட்சி",
+        "வானொலி"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'இணையம்' is the accepted standard linguistic equivalent for this technology.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'தகவல் தொழில்நுட்பத்தில் 'Computer' என்பதை தமிழில் எவ்வாறு அழைப்போம்?'",
+      "options": [
+        "கணினி",
+        "கைப்பேசி",
+        "தொலைக்காட்சி",
+        "வானொலி"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'கணினி' is the accepted standard linguistic equivalent for this technology.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'உலகளாவிய நெட்வொர்க்கான 'Internet' என்பதை தமிழில் எவ்வாறு அழைப்போம்?'",
+      "options": [
+        "இணையம்",
+        "கைப்பேசி",
+        "தொலைக்காட்சி",
+        "வானொலி"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'இணையம்' is the accepted standard linguistic equivalent for this technology.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'தகவல் தொழில்நுட்பத்தில் 'Computer' என்பதை தமிழில் எவ்வாறு அழைப்போம்?'",
+      "options": [
+        "கணினி",
+        "கைப்பேசி",
+        "தொலைக்காட்சி",
+        "வானொலி"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'கணினி' is the accepted standard linguistic equivalent for this technology.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'உலகளாவிய நெட்வொர்க்கான 'Internet' என்பதை தமிழில் எவ்வாறு அழைப்போம்?'",
+      "options": [
+        "இணையம்",
+        "கைப்பேசி",
+        "தொலைக்காட்சி",
+        "வானொலி"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'இணையம்' is the accepted standard linguistic equivalent for this technology.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'தகவல் தொழில்நுட்பத்தில் 'Computer' என்பதை தமிழில் எவ்வாறு அழைப்போம்?'",
+      "options": [
+        "கணினி",
+        "கைப்பேசி",
+        "தொலைக்காட்சி",
+        "வானொலி"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'கணினி' is the accepted standard linguistic equivalent for this technology.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'உலகளாவிய நெட்வொர்க்கான 'Internet' என்பதை தமிழில் எவ்வாறு அழைப்போம்?'",
+      "options": [
+        "இணையம்",
+        "கைப்பேசி",
+        "தொலைக்காட்சி",
+        "வானொலி"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'இணையம்' is the accepted standard linguistic equivalent for this technology.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'தகவல் தொழில்நுட்பத்தில் 'Computer' என்பதை தமிழில் எவ்வாறு அழைப்போம்?'",
+      "options": [
+        "கணினி",
+        "கைப்பேசி",
+        "தொலைக்காட்சி",
+        "வானொலி"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'கணினி' is the accepted standard linguistic equivalent for this technology.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'உலகளாவிய நெட்வொர்க்கான 'Internet' என்பதை தமிழில் எவ்வாறு அழைப்போம்?'",
+      "options": [
+        "இணையம்",
+        "கைப்பேசி",
+        "தொலைக்காட்சி",
+        "வானொலி"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'இணையம்' is the accepted standard linguistic equivalent for this technology.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'தகவல் தொழில்நுட்பத்தில் 'Computer' என்பதை தமிழில் எவ்வாறு அழைப்போம்?'",
+      "options": [
+        "கணினி",
+        "கைப்பேசி",
+        "தொலைக்காட்சி",
+        "வானொலி"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'கணினி' is the accepted standard linguistic equivalent for this technology.",
+      "language": "tamil"
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "name": "Telugu Traditional Festivals & Folk Performing Arts",
+  "description": "Standardized evaluation benchmark dataset assessing telugu traditional festivals & folk performing arts in low-resource setups.",
+  "language": "telugu",
+  "category": "culture",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'తెలుగు నూతన సంవత్సరం'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ఉగాది",
+        "కూచిపూడి"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ఉగాది' is celebrated as 'తెలుగు నూతన సంవత్సరం' in the culture.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'పంటల పండుగ'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "కూచిపూడి",
+        "సంక్రాంతి"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'సంక్రాంతి' is celebrated as 'పంటల పండుగ' in the culture.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'విజయదశమి'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "కూచిపూడి",
+        "దసరా"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'దసరా' is celebrated as 'విజయదశమి' in the culture.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'తెలుగు నూతన సంవత్సరం'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ఉగాది",
+        "కూచిపూడి"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ఉగాది' is celebrated as 'తెలుగు నూతన సంవత్సరం' in the culture.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'పంటల పండుగ'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "కూచిపూడి",
+        "సంక్రాంతి"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'సంక్రాంతి' is celebrated as 'పంటల పండుగ' in the culture.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'విజయదశమి'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "కూచిపూడి",
+        "దసరా"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'దసరా' is celebrated as 'విజయదశమి' in the culture.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'తెలుగు నూతన సంవత్సరం'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ఉగాది",
+        "కూచిపూడి"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ఉగాది' is celebrated as 'తెలుగు నూతన సంవత్సరం' in the culture.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'పంటల పండుగ'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "కూచిపూడి",
+        "సంక్రాంతి"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'సంక్రాంతి' is celebrated as 'పంటల పండుగ' in the culture.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'విజయదశమి'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "కూచిపూడి",
+        "దసరా"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'దసరా' is celebrated as 'విజయదశమి' in the culture.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'తెలుగు నూతన సంవత్సరం'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ఉగాది",
+        "కూచిపూడి"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ఉగాది' is celebrated as 'తెలుగు నూతన సంవత్సరం' in the culture.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'పంటల పండుగ'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "కూచిపూడి",
+        "సంక్రాంతి"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'సంక్రాంతి' is celebrated as 'పంటల పండుగ' in the culture.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'విజయదశమి'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "కూచిపూడి",
+        "దసరా"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'దసరా' is celebrated as 'విజయదశమి' in the culture.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'తెలుగు నూతన సంవత్సరం'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ఉగాది",
+        "కూచిపూడి"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ఉగాది' is celebrated as 'తెలుగు నూతన సంవత్సరం' in the culture.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'పంటల పండుగ'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "కూచిపూడి",
+        "సంక్రాంతి"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'సంక్రాంతి' is celebrated as 'పంటల పండుగ' in the culture.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'విజయదశమి'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "కూచిపూడి",
+        "దసరా"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'దసరా' is celebrated as 'విజయదశమి' in the culture.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'తెలుగు నూతన సంవత్సరం'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ఉగాది",
+        "కూచిపూడి"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ఉగాది' is celebrated as 'తెలుగు నూతన సంవత్సరం' in the culture.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'పంటల పండుగ'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "కూచిపూడి",
+        "సంక్రాంతి"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'సంక్రాంతి' is celebrated as 'పంటల పండుగ' in the culture.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'విజయదశమి'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "కూచిపూడి",
+        "దసరా"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'దసరా' is celebrated as 'విజయదశమి' in the culture.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'తెలుగు నూతన సంవత్సరం'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ఉగాది",
+        "కూచిపూడి"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ఉగాది' is celebrated as 'తెలుగు నూతన సంవత్సరం' in the culture.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'పంటల పండుగ'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "కూచిపూడి",
+        "సంక్రాంతి"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'సంక్రాంతి' is celebrated as 'పంటల పండుగ' in the culture.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'విజయదశమి'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "కూచిపూడి",
+        "దసరా"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'దసరా' is celebrated as 'విజయదశమి' in the culture.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'తెలుగు నూతన సంవత్సరం'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ఉగాది",
+        "కూచిపూడి"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ఉగాది' is celebrated as 'తెలుగు నూతన సంవత్సరం' in the culture.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'పంటల పండుగ'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "కూచిపూడి",
+        "సంక్రాంతి"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'సంక్రాంతి' is celebrated as 'పంటల పండుగ' in the culture.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'విజయదశమి'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "కూచిపూడి",
+        "దసరా"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'దసరా' is celebrated as 'విజయదశమి' in the culture.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following cultural events or dance structures is described as: 'తెలుగు నూతన సంవత్సరం'?",
+      "options": [
+        "Bharatanatyam",
+        "Kathakali",
+        "ఉగాది",
+        "కూచిపూడి"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ఉగాది' is celebrated as 'తెలుగు నూతన సంవత్సరం' in the culture.",
+      "language": "telugu"
+    }
+  ]
+}

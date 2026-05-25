@@ -1,0 +1,334 @@
+{
+  "name": "Kannada Geography & Regional Landmarks",
+  "description": "Standardized evaluation benchmark dataset assessing kannada geography & regional landmarks in low-resource setups.",
+  "language": "kannada",
+  "category": "general_knowledge",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'ಕಾವೇರಿ' or historical kingdoms like 'ಕೃಷ್ಣದೇವರಾಯ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "ಕಾವೇರಿ",
+        "ಕೃಷ್ಣದೇವರಾಯ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ಕಾವೇರಿ' is a major natural element associated with the geography of the Kannada speaking region.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'ಕೃಷ್ಣಾ' or historical kingdoms like 'ಮಯೂರಶರ್ಮ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "ಕೃಷ್ಣಾ",
+        "ಮಯೂರಶರ್ಮ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ಕೃಷ್ಣಾ' is a major natural element associated with the geography of the Kannada speaking region.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'ಶರಾವತಿ' or historical kingdoms like 'ಕೃಷ್ಣದೇವರಾಯ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "ಕೃಷ್ಣದೇವರಾಯ",
+        "ಶರಾವತಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'ಶರಾವತಿ' is a major natural element associated with the geography of the Kannada speaking region.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'ಕಾವೇರಿ' or historical kingdoms like 'ಮಯೂರಶರ್ಮ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "ಕಾವೇರಿ",
+        "ಮಯೂರಶರ್ಮ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ಕಾವೇರಿ' is a major natural element associated with the geography of the Kannada speaking region.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'ಕೃಷ್ಣಾ' or historical kingdoms like 'ಕೃಷ್ಣದೇವರಾಯ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "ಕೃಷ್ಣದೇವರಾಯ",
+        "ಕೃಷ್ಣಾ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'ಕೃಷ್ಣಾ' is a major natural element associated with the geography of the Kannada speaking region.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'ಶರಾವತಿ' or historical kingdoms like 'ಮಯೂರಶರ್ಮ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "ಮಯೂರಶರ್ಮ",
+        "ಶರಾವತಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'ಶರಾವತಿ' is a major natural element associated with the geography of the Kannada speaking region.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'ಕಾವೇರಿ' or historical kingdoms like 'ಕೃಷ್ಣದೇವರಾಯ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "ಕಾವೇರಿ",
+        "ಕೃಷ್ಣದೇವರಾಯ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ಕಾವೇರಿ' is a major natural element associated with the geography of the Kannada speaking region.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'ಕೃಷ್ಣಾ' or historical kingdoms like 'ಮಯೂರಶರ್ಮ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "ಕೃಷ್ಣಾ",
+        "ಮಯೂರಶರ್ಮ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ಕೃಷ್ಣಾ' is a major natural element associated with the geography of the Kannada speaking region.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'ಶರಾವತಿ' or historical kingdoms like 'ಕೃಷ್ಣದೇವರಾಯ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "ಕೃಷ್ಣದೇವರಾಯ",
+        "ಶರಾವತಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'ಶರಾವತಿ' is a major natural element associated with the geography of the Kannada speaking region.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'ಕಾವೇರಿ' or historical kingdoms like 'ಮಯೂರಶರ್ಮ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "ಕಾವೇರಿ",
+        "ಮಯೂರಶರ್ಮ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ಕಾವೇರಿ' is a major natural element associated with the geography of the Kannada speaking region.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'ಕೃಷ್ಣಾ' or historical kingdoms like 'ಕೃಷ್ಣದೇವರಾಯ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "ಕೃಷ್ಣದೇವರಾಯ",
+        "ಕೃಷ್ಣಾ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'ಕೃಷ್ಣಾ' is a major natural element associated with the geography of the Kannada speaking region.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'ಶರಾವತಿ' or historical kingdoms like 'ಮಯೂರಶರ್ಮ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "ಮಯೂರಶರ್ಮ",
+        "ಶರಾವತಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'ಶರಾವತಿ' is a major natural element associated with the geography of the Kannada speaking region.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'ಕಾವೇರಿ' or historical kingdoms like 'ಕೃಷ್ಣದೇವರಾಯ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "ಕಾವೇರಿ",
+        "ಕೃಷ್ಣದೇವರಾಯ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ಕಾವೇರಿ' is a major natural element associated with the geography of the Kannada speaking region.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'ಕೃಷ್ಣಾ' or historical kingdoms like 'ಮಯೂರಶರ್ಮ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "ಕೃಷ್ಣಾ",
+        "ಮಯೂರಶರ್ಮ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ಕೃಷ್ಣಾ' is a major natural element associated with the geography of the Kannada speaking region.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'ಶರಾವತಿ' or historical kingdoms like 'ಕೃಷ್ಣದೇವರಾಯ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "ಕೃಷ್ಣದೇವರಾಯ",
+        "ಶರಾವತಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'ಶರಾವತಿ' is a major natural element associated with the geography of the Kannada speaking region.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'ಕಾವೇರಿ' or historical kingdoms like 'ಮಯೂರಶರ್ಮ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "ಕಾವೇರಿ",
+        "ಮಯೂರಶರ್ಮ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ಕಾವೇರಿ' is a major natural element associated with the geography of the Kannada speaking region.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'ಕೃಷ್ಣಾ' or historical kingdoms like 'ಕೃಷ್ಣದೇವರಾಯ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "ಕೃಷ್ಣದೇವರಾಯ",
+        "ಕೃಷ್ಣಾ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'ಕೃಷ್ಣಾ' is a major natural element associated with the geography of the Kannada speaking region.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'ಶರಾವತಿ' or historical kingdoms like 'ಮಯೂರಶರ್ಮ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "ಮಯೂರಶರ್ಮ",
+        "ಶರಾವತಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'ಶರಾವತಿ' is a major natural element associated with the geography of the Kannada speaking region.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'ಕಾವೇರಿ' or historical kingdoms like 'ಕೃಷ್ಣದೇವರಾಯ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "ಕಾವೇರಿ",
+        "ಕೃಷ್ಣದೇವರಾಯ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ಕಾವೇರಿ' is a major natural element associated with the geography of the Kannada speaking region.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'ಕೃಷ್ಣಾ' or historical kingdoms like 'ಮಯೂರಶರ್ಮ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "ಕೃಷ್ಣಾ",
+        "ಮಯೂರಶರ್ಮ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ಕೃಷ್ಣಾ' is a major natural element associated with the geography of the Kannada speaking region.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'ಶರಾವತಿ' or historical kingdoms like 'ಕೃಷ್ಣದೇವರಾಯ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "ಕೃಷ್ಣದೇವರಾಯ",
+        "ಶರಾವತಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'ಶರಾವತಿ' is a major natural element associated with the geography of the Kannada speaking region.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'ಕಾವೇರಿ' or historical kingdoms like 'ಮಯೂರಶರ್ಮ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "ಕಾವೇರಿ",
+        "ಮಯೂರಶರ್ಮ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ಕಾವೇರಿ' is a major natural element associated with the geography of the Kannada speaking region.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'ಕೃಷ್ಣಾ' or historical kingdoms like 'ಕೃಷ್ಣದೇವರಾಯ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "ಕೃಷ್ಣದೇವರಾಯ",
+        "ಕೃಷ್ಣಾ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'ಕೃಷ್ಣಾ' is a major natural element associated with the geography of the Kannada speaking region.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'ಶರಾವತಿ' or historical kingdoms like 'ಮಯೂರಶರ್ಮ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "ಮಯೂರಶರ್ಮ",
+        "ಶರಾವತಿ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'ಶರಾವತಿ' is a major natural element associated with the geography of the Kannada speaking region.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'ಕಾವೇರಿ' or historical kingdoms like 'ಕೃಷ್ಣದೇವರಾಯ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "ಕಾವೇರಿ",
+        "ಕೃಷ್ಣದೇವರಾಯ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ಕಾವೇರಿ' is a major natural element associated with the geography of the Kannada speaking region.",
+      "language": "kannada"
+    }
+  ]
+}

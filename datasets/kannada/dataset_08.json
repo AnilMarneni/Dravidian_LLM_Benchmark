@@ -1,0 +1,334 @@
+{
+  "name": "Kannada Respectful Verb Conjugations & Honorifics",
+  "description": "Standardized evaluation benchmark dataset assessing kannada respectful verb conjugations & honorifics in low-resource setups.",
+  "language": "kannada",
+  "category": "grammar",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'ಅವರು' (Context verb: 'ತಿನ್ನು'):",
+      "options": [
+        "ತಿಂದನು",
+        "ತಿಂದನುರು",
+        "ತಿನ್ನುತ್ತಾನೆ",
+        "ತಿನ್ನುತ್ತೇನೆ"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'ಅವರು' (Context verb: 'ಹೋಗು'):",
+      "options": [
+        "ಹೋಗುತ್ತಾನೆ",
+        "ಹೋಗುತ್ತೇನೆ",
+        "ಹೋದನು",
+        "ಹೋದನುರು"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'ಅವರು' (Context verb: 'ಓದು'):",
+      "options": [
+        "ಓದಿದನು",
+        "ಓದಿದನುರು",
+        "ಓದುತ್ತಾನೆ",
+        "ಓದುತ್ತೇನೆ"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'ಅವರು' (Context verb: 'ತಿನ್ನು'):",
+      "options": [
+        "ತಿಂದನು",
+        "ತಿಂದನುರು",
+        "ತಿನ್ನುತ್ತಾನೆ",
+        "ತಿನ್ನುತ್ತೇನೆ"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'ಅವರು' (Context verb: 'ಹೋಗು'):",
+      "options": [
+        "ಹೋಗುತ್ತಾನೆ",
+        "ಹೋಗುತ್ತೇನೆ",
+        "ಹೋದನು",
+        "ಹೋದನುರು"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'ಅವರು' (Context verb: 'ಓದು'):",
+      "options": [
+        "ಓದಿದನು",
+        "ಓದಿದನುರು",
+        "ಓದುತ್ತಾನೆ",
+        "ಓದುತ್ತೇನೆ"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'ಅವರು' (Context verb: 'ತಿನ್ನು'):",
+      "options": [
+        "ತಿಂದನು",
+        "ತಿಂದನುರು",
+        "ತಿನ್ನುತ್ತಾನೆ",
+        "ತಿನ್ನುತ್ತೇನೆ"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'ಅವರು' (Context verb: 'ಹೋಗು'):",
+      "options": [
+        "ಹೋಗುತ್ತಾನೆ",
+        "ಹೋಗುತ್ತೇನೆ",
+        "ಹೋದನು",
+        "ಹೋದನುರು"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'ಅವರು' (Context verb: 'ಓದು'):",
+      "options": [
+        "ಓದಿದನು",
+        "ಓದಿದನುರು",
+        "ಓದುತ್ತಾನೆ",
+        "ಓದುತ್ತೇನೆ"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'ಅವರು' (Context verb: 'ತಿನ್ನು'):",
+      "options": [
+        "ತಿಂದನು",
+        "ತಿಂದನುರು",
+        "ತಿನ್ನುತ್ತಾನೆ",
+        "ತಿನ್ನುತ್ತೇನೆ"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'ಅವರು' (Context verb: 'ಹೋಗು'):",
+      "options": [
+        "ಹೋಗುತ್ತಾನೆ",
+        "ಹೋಗುತ್ತೇನೆ",
+        "ಹೋದನು",
+        "ಹೋದನುರು"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'ಅವರು' (Context verb: 'ಓದು'):",
+      "options": [
+        "ಓದಿದನು",
+        "ಓದಿದನುರು",
+        "ಓದುತ್ತಾನೆ",
+        "ಓದುತ್ತೇನೆ"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'ಅವರು' (Context verb: 'ತಿನ್ನು'):",
+      "options": [
+        "ತಿಂದನು",
+        "ತಿಂದನುರು",
+        "ತಿನ್ನುತ್ತಾನೆ",
+        "ತಿನ್ನುತ್ತೇನೆ"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'ಅವರು' (Context verb: 'ಹೋಗು'):",
+      "options": [
+        "ಹೋಗುತ್ತಾನೆ",
+        "ಹೋಗುತ್ತೇನೆ",
+        "ಹೋದನು",
+        "ಹೋದನುರು"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'ಅವರು' (Context verb: 'ಓದು'):",
+      "options": [
+        "ಓದಿದನು",
+        "ಓದಿದನುರು",
+        "ಓದುತ್ತಾನೆ",
+        "ಓದುತ್ತೇನೆ"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'ಅವರು' (Context verb: 'ತಿನ್ನು'):",
+      "options": [
+        "ತಿಂದನು",
+        "ತಿಂದನುರು",
+        "ತಿನ್ನುತ್ತಾನೆ",
+        "ತಿನ್ನುತ್ತೇನೆ"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'ಅವರು' (Context verb: 'ಹೋಗು'):",
+      "options": [
+        "ಹೋಗುತ್ತಾನೆ",
+        "ಹೋಗುತ್ತೇನೆ",
+        "ಹೋದನು",
+        "ಹೋದನುರು"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'ಅವರು' (Context verb: 'ಓದು'):",
+      "options": [
+        "ಓದಿದನು",
+        "ಓದಿದನುರು",
+        "ಓದುತ್ತಾನೆ",
+        "ಓದುತ್ತೇನೆ"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'ಅವರು' (Context verb: 'ತಿನ್ನು'):",
+      "options": [
+        "ತಿಂದನು",
+        "ತಿಂದನುರು",
+        "ತಿನ್ನುತ್ತಾನೆ",
+        "ತಿನ್ನುತ್ತೇನೆ"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'ಅವರು' (Context verb: 'ಹೋಗು'):",
+      "options": [
+        "ಹೋಗುತ್ತಾನೆ",
+        "ಹೋಗುತ್ತೇನೆ",
+        "ಹೋದನು",
+        "ಹೋದನುರು"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'ಅವರು' (Context verb: 'ಓದು'):",
+      "options": [
+        "ಓದಿದನು",
+        "ಓದಿದನುರು",
+        "ಓದುತ್ತಾನೆ",
+        "ಓದುತ್ತೇನೆ"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'ಅವರು' (Context verb: 'ತಿನ್ನು'):",
+      "options": [
+        "ತಿಂದನು",
+        "ತಿಂದನುರು",
+        "ತಿನ್ನುತ್ತಾನೆ",
+        "ತಿನ್ನುತ್ತೇನೆ"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'ಅವರು' (Context verb: 'ಹೋಗು'):",
+      "options": [
+        "ಹೋಗುತ್ತಾನೆ",
+        "ಹೋಗುತ್ತೇನೆ",
+        "ಹೋದನು",
+        "ಹೋದನುರು"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'ಅವರು' (Context verb: 'ಓದು'):",
+      "options": [
+        "ಓದಿದನು",
+        "ಓದಿದನುರು",
+        "ಓದುತ್ತಾನೆ",
+        "ಓದುತ್ತೇನೆ"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Choose the respectful/plural suffix verb form for pronoun 'ಅವರು' (Context verb: 'ತಿನ್ನು'):",
+      "options": [
+        "ತಿಂದನು",
+        "ತಿಂದನುರು",
+        "ತಿನ್ನುತ್ತಾನೆ",
+        "ತಿನ್ನುತ್ತೇನೆ"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Respectful or plural pronouns require matching verb agreement suffixes in Dravidian morphosyntax.",
+      "language": "kannada"
+    }
+  ]
+}

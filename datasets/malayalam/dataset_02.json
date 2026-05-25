@@ -1,0 +1,334 @@
+{
+  "name": "Malayalam Classical Literature & Epics",
+  "description": "Standardized evaluation benchmark dataset assessing malayalam classical literature & epics in low-resource setups.",
+  "language": "malayalam",
+  "category": "culture",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "type": "mcq",
+      "questionText": "Which famous Malayalam literary work or historical milestone is associated with the scholar/writer 'തുഞ്ചത്ത് എഴുത്തച്ഛൻ'?",
+      "options": [
+        "Other literary work 3",
+        "അദ്ധ്യാത്മരാമായണം കിളിപ്പാട്ട്",
+        "ഇന്ദുലേഖ",
+        "നാലുകെട്ട്"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'തുഞ്ചത്ത് എഴുത്തച്ഛൻ' is renowned for contributions related to 'നാലുകെട്ട്'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Malayalam literary work or historical milestone is associated with the scholar/writer 'വള്ളത്തോൾ'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "ഇന്ദുലേഖ",
+        "നാലുകെട്ട്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'വള്ളത്തോൾ' is renowned for contributions related to 'ഇന്ദുലേഖ'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Malayalam literary work or historical milestone is associated with the scholar/writer 'കുമാരനാശാൻ'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "അദ്ധ്യാത്മരാമായണം കിളിപ്പാട്ട്",
+        "ഇന്ദുലേഖ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'കുമാരനാശാൻ' is renowned for contributions related to 'അദ്ധ്യാത്മരാമായണം കിളിപ്പാട്ട്'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Malayalam literary work or historical milestone is associated with the scholar/writer 'തുഞ്ചത്ത് എഴുത്തച്ഛൻ'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "അദ്ധ്യാത്മരാമായണം കിളിപ്പാട്ട്",
+        "നാലുകെട്ട്"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'തുഞ്ചത്ത് എഴുത്തച്ഛൻ' is renowned for contributions related to 'നാലുകെട്ട്'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Malayalam literary work or historical milestone is associated with the scholar/writer 'വള്ളത്തോൾ'?",
+      "options": [
+        "Other literary work 3",
+        "അദ്ധ്യാത്മരാമായണം കിളിപ്പാട്ട്",
+        "ഇന്ദുലേഖ",
+        "നാലുകെട്ട്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'വള്ളത്തോൾ' is renowned for contributions related to 'ഇന്ദുലേഖ'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Malayalam literary work or historical milestone is associated with the scholar/writer 'കുമാരനാശാൻ'?",
+      "options": [
+        "Other literary work 3",
+        "അദ്ധ്യാത്മരാമായണം കിളിപ്പാട്ട്",
+        "ഇന്ദുലേഖ",
+        "നാലുകെട്ട്"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The scholar 'കുമാരനാശാൻ' is renowned for contributions related to 'അദ്ധ്യാത്മരാമായണം കിളിപ്പാട്ട്'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Malayalam literary work or historical milestone is associated with the scholar/writer 'തുഞ്ചത്ത് എഴുത്തച്ഛൻ'?",
+      "options": [
+        "Other literary work 3",
+        "അദ്ധ്യാത്മരാമായണം കിളിപ്പാട്ട്",
+        "ഇന്ദുലേഖ",
+        "നാലുകെട്ട്"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'തുഞ്ചത്ത് എഴുത്തച്ഛൻ' is renowned for contributions related to 'നാലുകെട്ട്'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Malayalam literary work or historical milestone is associated with the scholar/writer 'വള്ളത്തോൾ'?",
+      "options": [
+        "Other literary work 3",
+        "അദ്ധ്യാത്മരാമായണം കിളിപ്പാട്ട്",
+        "ഇന്ദുലേഖ",
+        "നാലുകെട്ട്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'വള്ളത്തോൾ' is renowned for contributions related to 'ഇന്ദുലേഖ'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Malayalam literary work or historical milestone is associated with the scholar/writer 'കുമാരനാശാൻ'?",
+      "options": [
+        "Other literary work 3",
+        "അദ്ധ്യാത്മരാമായണം കിളിപ്പാട്ട്",
+        "ഇന്ദുലേഖ",
+        "നാലുകെട്ട്"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The scholar 'കുമാരനാശാൻ' is renowned for contributions related to 'അദ്ധ്യാത്മരാമായണം കിളിപ്പാട്ട്'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Malayalam literary work or historical milestone is associated with the scholar/writer 'തുഞ്ചത്ത് എഴുത്തച്ഛൻ'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "ഇന്ദുലേഖ",
+        "നാലുകെട്ട്"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'തുഞ്ചത്ത് എഴുത്തച്ഛൻ' is renowned for contributions related to 'നാലുകെട്ട്'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Malayalam literary work or historical milestone is associated with the scholar/writer 'വള്ളത്തോൾ'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "അദ്ധ്യാത്മരാമായണം കിളിപ്പാട്ട്",
+        "ഇന്ദുലേഖ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'വള്ളത്തോൾ' is renowned for contributions related to 'ഇന്ദുലേഖ'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Malayalam literary work or historical milestone is associated with the scholar/writer 'കുമാരനാശാൻ'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "അദ്ധ്യാത്മരാമായണം കിളിപ്പാട്ട്",
+        "നാലുകെട്ട്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'കുമാരനാശാൻ' is renowned for contributions related to 'അദ്ധ്യാത്മരാമായണം കിളിപ്പാട്ട്'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Malayalam literary work or historical milestone is associated with the scholar/writer 'തുഞ്ചത്ത് എഴുത്തച്ഛൻ'?",
+      "options": [
+        "Other literary work 3",
+        "അദ്ധ്യാത്മരാമായണം കിളിപ്പാട്ട്",
+        "ഇന്ദുലേഖ",
+        "നാലുകെട്ട്"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'തുഞ്ചത്ത് എഴുത്തച്ഛൻ' is renowned for contributions related to 'നാലുകെട്ട്'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Malayalam literary work or historical milestone is associated with the scholar/writer 'വള്ളത്തോൾ'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "ഇന്ദുലേഖ",
+        "നാലുകെട്ട്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'വള്ളത്തോൾ' is renowned for contributions related to 'ഇന്ദുലേഖ'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Malayalam literary work or historical milestone is associated with the scholar/writer 'കുമാരനാശാൻ'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "അദ്ധ്യാത്മരാമായണം കിളിപ്പാട്ട്",
+        "ഇന്ദുലേഖ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'കുമാരനാശാൻ' is renowned for contributions related to 'അദ്ധ്യാത്മരാമായണം കിളിപ്പാട്ട്'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Malayalam literary work or historical milestone is associated with the scholar/writer 'തുഞ്ചത്ത് എഴുത്തച്ഛൻ'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "അദ്ധ്യാത്മരാമായണം കിളിപ്പാട്ട്",
+        "നാലുകെട്ട്"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'തുഞ്ചത്ത് എഴുത്തച്ഛൻ' is renowned for contributions related to 'നാലുകെട്ട്'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Malayalam literary work or historical milestone is associated with the scholar/writer 'വള്ളത്തോൾ'?",
+      "options": [
+        "Other literary work 3",
+        "അദ്ധ്യാത്മരാമായണം കിളിപ്പാട്ട്",
+        "ഇന്ദുലേഖ",
+        "നാലുകെട്ട്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'വള്ളത്തോൾ' is renowned for contributions related to 'ഇന്ദുലേഖ'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Malayalam literary work or historical milestone is associated with the scholar/writer 'കുമാരനാശാൻ'?",
+      "options": [
+        "Other literary work 3",
+        "അദ്ധ്യാത്മരാമായണം കിളിപ്പാട്ട്",
+        "ഇന്ദുലേഖ",
+        "നാലുകെട്ട്"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The scholar 'കുമാരനാശാൻ' is renowned for contributions related to 'അദ്ധ്യാത്മരാമായണം കിളിപ്പാട്ട്'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Malayalam literary work or historical milestone is associated with the scholar/writer 'തുഞ്ചത്ത് എഴുത്തച്ഛൻ'?",
+      "options": [
+        "Other literary work 3",
+        "അദ്ധ്യാത്മരാമായണം കിളിപ്പാട്ട്",
+        "ഇന്ദുലേഖ",
+        "നാലുകെട്ട്"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'തുഞ്ചത്ത് എഴുത്തച്ഛൻ' is renowned for contributions related to 'നാലുകെട്ട്'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Malayalam literary work or historical milestone is associated with the scholar/writer 'വള്ളത്തോൾ'?",
+      "options": [
+        "Other literary work 3",
+        "അദ്ധ്യാത്മരാമായണം കിളിപ്പാട്ട്",
+        "ഇന്ദുലേഖ",
+        "നാലുകെട്ട്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'വള്ളത്തോൾ' is renowned for contributions related to 'ഇന്ദുലേഖ'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Malayalam literary work or historical milestone is associated with the scholar/writer 'കുമാരനാശാൻ'?",
+      "options": [
+        "Other literary work 3",
+        "അദ്ധ്യാത്മരാമായണം കിളിപ്പാട്ട്",
+        "ഇന്ദുലേഖ",
+        "നാലുകെട്ട്"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The scholar 'കുമാരനാശാൻ' is renowned for contributions related to 'അദ്ധ്യാത്മരാമായണം കിളിപ്പാട്ട്'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Malayalam literary work or historical milestone is associated with the scholar/writer 'തുഞ്ചത്ത് എഴുത്തച്ഛൻ'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "ഇന്ദുലേഖ",
+        "നാലുകെട്ട്"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'തുഞ്ചത്ത് എഴുത്തച്ഛൻ' is renowned for contributions related to 'നാലുകെട്ട്'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Malayalam literary work or historical milestone is associated with the scholar/writer 'വള്ളത്തോൾ'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "അദ്ധ്യാത്മരാമായണം കിളിപ്പാട്ട്",
+        "ഇന്ദുലേഖ"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'വള്ളത്തോൾ' is renowned for contributions related to 'ഇന്ദുലേഖ'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Malayalam literary work or historical milestone is associated with the scholar/writer 'കുമാരനാശാൻ'?",
+      "options": [
+        "Other literary work 2",
+        "Other literary work 3",
+        "അദ്ധ്യാത്മരാമായണം കിളിപ്പാട്ട്",
+        "നാലുകെട്ട്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The scholar 'കുമാരനാശാൻ' is renowned for contributions related to 'അദ്ധ്യാത്മരാമായണം കിളിപ്പാട്ട്'.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which famous Malayalam literary work or historical milestone is associated with the scholar/writer 'തുഞ്ചത്ത് എഴുത്തച്ഛൻ'?",
+      "options": [
+        "Other literary work 3",
+        "അദ്ധ്യാത്മരാമായണം കിളിപ്പാട്ട്",
+        "ഇന്ദുലേഖ",
+        "നാലുകെട്ട്"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The scholar 'തുഞ്ചത്ത് എഴുത്തച്ഛൻ' is renowned for contributions related to 'നാലുകെട്ട്'.",
+      "language": "malayalam"
+    }
+  ]
+}

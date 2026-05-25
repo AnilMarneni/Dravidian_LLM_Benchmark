@@ -1,0 +1,334 @@
+{
+  "name": "Malayalam Geography & Regional Landmarks",
+  "description": "Standardized evaluation benchmark dataset assessing malayalam geography & regional landmarks in low-resource setups.",
+  "language": "malayalam",
+  "category": "general_knowledge",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'പെരിയാർ' or historical kingdoms like 'മാർത്താണ്ഡവർമ്മ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "പെരിയാർ",
+        "മാർത്താണ്ഡവർമ്മ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'പെരിയാർ' is a major natural element associated with the geography of the Malayalam speaking region.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'ഭാരതപ്പുഴ' or historical kingdoms like 'സാമൂതിരി'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "ഭാരതപ്പുഴ",
+        "സാമൂതിരി"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ഭാരതപ്പുഴ' is a major natural element associated with the geography of the Malayalam speaking region.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'പമ്പ' or historical kingdoms like 'മാർത്താണ്ഡവർമ്മ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "പമ്പ",
+        "മാർത്താണ്ഡവർമ്മ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'പമ്പ' is a major natural element associated with the geography of the Malayalam speaking region.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'പെരിയാർ' or historical kingdoms like 'സാമൂതിരി'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "പെരിയാർ",
+        "സാമൂതിരി"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'പെരിയാർ' is a major natural element associated with the geography of the Malayalam speaking region.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'ഭാരതപ്പുഴ' or historical kingdoms like 'മാർത്താണ്ഡവർമ്മ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "ഭാരതപ്പുഴ",
+        "മാർത്താണ്ഡവർമ്മ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ഭാരതപ്പുഴ' is a major natural element associated with the geography of the Malayalam speaking region.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'പമ്പ' or historical kingdoms like 'സാമൂതിരി'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "പമ്പ",
+        "സാമൂതിരി"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'പമ്പ' is a major natural element associated with the geography of the Malayalam speaking region.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'പെരിയാർ' or historical kingdoms like 'മാർത്താണ്ഡവർമ്മ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "പെരിയാർ",
+        "മാർത്താണ്ഡവർമ്മ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'പെരിയാർ' is a major natural element associated with the geography of the Malayalam speaking region.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'ഭാരതപ്പുഴ' or historical kingdoms like 'സാമൂതിരി'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "ഭാരതപ്പുഴ",
+        "സാമൂതിരി"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ഭാരതപ്പുഴ' is a major natural element associated with the geography of the Malayalam speaking region.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'പമ്പ' or historical kingdoms like 'മാർത്താണ്ഡവർമ്മ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "പമ്പ",
+        "മാർത്താണ്ഡവർമ്മ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'പമ്പ' is a major natural element associated with the geography of the Malayalam speaking region.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'പെരിയാർ' or historical kingdoms like 'സാമൂതിരി'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "പെരിയാർ",
+        "സാമൂതിരി"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'പെരിയാർ' is a major natural element associated with the geography of the Malayalam speaking region.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'ഭാരതപ്പുഴ' or historical kingdoms like 'മാർത്താണ്ഡവർമ്മ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "ഭാരതപ്പുഴ",
+        "മാർത്താണ്ഡവർമ്മ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ഭാരതപ്പുഴ' is a major natural element associated with the geography of the Malayalam speaking region.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'പമ്പ' or historical kingdoms like 'സാമൂതിരി'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "പമ്പ",
+        "സാമൂതിരി"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'പമ്പ' is a major natural element associated with the geography of the Malayalam speaking region.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'പെരിയാർ' or historical kingdoms like 'മാർത്താണ്ഡവർമ്മ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "പെരിയാർ",
+        "മാർത്താണ്ഡവർമ്മ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'പെരിയാർ' is a major natural element associated with the geography of the Malayalam speaking region.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'ഭാരതപ്പുഴ' or historical kingdoms like 'സാമൂതിരി'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "ഭാരതപ്പുഴ",
+        "സാമൂതിരി"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ഭാരതപ്പുഴ' is a major natural element associated with the geography of the Malayalam speaking region.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'പമ്പ' or historical kingdoms like 'മാർത്താണ്ഡവർമ്മ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "പമ്പ",
+        "മാർത്താണ്ഡവർമ്മ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'പമ്പ' is a major natural element associated with the geography of the Malayalam speaking region.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'പെരിയാർ' or historical kingdoms like 'സാമൂതിരി'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "പെരിയാർ",
+        "സാമൂതിരി"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'പെരിയാർ' is a major natural element associated with the geography of the Malayalam speaking region.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'ഭാരതപ്പുഴ' or historical kingdoms like 'മാർത്താണ്ഡവർമ്മ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "ഭാരതപ്പുഴ",
+        "മാർത്താണ്ഡവർമ്മ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ഭാരതപ്പുഴ' is a major natural element associated with the geography of the Malayalam speaking region.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'പമ്പ' or historical kingdoms like 'സാമൂതിരി'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "പമ്പ",
+        "സാമൂതിരി"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'പമ്പ' is a major natural element associated with the geography of the Malayalam speaking region.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'പെരിയാർ' or historical kingdoms like 'മാർത്താണ്ഡവർമ്മ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "പെരിയാർ",
+        "മാർത്താണ്ഡവർമ്മ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'പെരിയാർ' is a major natural element associated with the geography of the Malayalam speaking region.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'ഭാരതപ്പുഴ' or historical kingdoms like 'സാമൂതിരി'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "ഭാരതപ്പുഴ",
+        "സാമൂതിരി"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ഭാരതപ്പുഴ' is a major natural element associated with the geography of the Malayalam speaking region.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'പമ്പ' or historical kingdoms like 'മാർത്താണ്ഡവർമ്മ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "പമ്പ",
+        "മാർത്താണ്ഡവർമ്മ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'പമ്പ' is a major natural element associated with the geography of the Malayalam speaking region.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'പെരിയാർ' or historical kingdoms like 'സാമൂതിരി'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "പെരിയാർ",
+        "സാമൂതിരി"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'പെരിയാർ' is a major natural element associated with the geography of the Malayalam speaking region.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'ഭാരതപ്പുഴ' or historical kingdoms like 'മാർത്താണ്ഡവർമ്മ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "ഭാരതപ്പുഴ",
+        "മാർത്താണ്ഡവർമ്മ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'ഭാരതപ്പുഴ' is a major natural element associated with the geography of the Malayalam speaking region.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'പമ്പ' or historical kingdoms like 'സാമൂതിരി'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "പമ്പ",
+        "സാമൂതിരി"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'പമ്പ' is a major natural element associated with the geography of the Malayalam speaking region.",
+      "language": "malayalam"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'പെരിയാർ' or historical kingdoms like 'മാർത്താണ്ഡവർമ്മ'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "പെരിയാർ",
+        "മാർത്താണ്ഡവർമ്മ"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'പെരിയാർ' is a major natural element associated with the geography of the Malayalam speaking region.",
+      "language": "malayalam"
+    }
+  ]
+}

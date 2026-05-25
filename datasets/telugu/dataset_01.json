@@ -1,0 +1,334 @@
+{
+  "name": "Telugu Grammar Agreement & Syntax",
+  "description": "Standardized evaluation benchmark dataset assessing telugu grammar agreement & syntax in low-resource setups.",
+  "language": "telugu",
+  "category": "grammar",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'అతడు' in Telugu: 'అతడు ______.' (Context: he came - masculine singular and verb base 'తిను')",
+      "options": [
+        "తింటాడు",
+        "తింటాను",
+        "తిన్నాడు",
+        "తిన్నాడుు"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Telugu grammar, the pronoun 'అతడు' matches with the past tense verb form 'తిన్నాడు'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'ఆమె' in Telugu: 'ఆమె ______.' (Context: she came - feminine singular and verb base 'తిను')",
+      "options": [
+        "తింటాడు",
+        "తింటాను",
+        "తిన్నాడు",
+        "తిన్నాడుు"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Telugu grammar, the pronoun 'ఆమె' matches with the past tense verb form 'తిన్నాడు'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'వారు' in Telugu: 'వారు ______.' (Context: they came - plural/respectful and verb base 'తిను')",
+      "options": [
+        "తింటాడు",
+        "తింటాను",
+        "తిన్నాడు",
+        "తిన్నాడుు"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Telugu grammar, the pronoun 'వారు' matches with the past tense verb form 'తిన్నాడు'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'అతడు' in Telugu: 'అతడు ______.' (Context: he came - masculine singular and verb base 'వెళ్లు')",
+      "options": [
+        "వెళ్తాడు",
+        "వెళ్తాను",
+        "వెళ్లాడు",
+        "వెళ్లాడుు"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Telugu grammar, the pronoun 'అతడు' matches with the past tense verb form 'వెళ్లాడు'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'ఆమె' in Telugu: 'ఆమె ______.' (Context: she came - feminine singular and verb base 'వెళ్లు')",
+      "options": [
+        "వెళ్తాడు",
+        "వెళ్తాను",
+        "వెళ్లాడు",
+        "వెళ్లాడుు"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Telugu grammar, the pronoun 'ఆమె' matches with the past tense verb form 'వెళ్లాడు'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'వారు' in Telugu: 'వారు ______.' (Context: they came - plural/respectful and verb base 'వెళ్లు')",
+      "options": [
+        "వెళ్తాడు",
+        "వెళ్తాను",
+        "వెళ్లాడు",
+        "వెళ్లాడుు"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Telugu grammar, the pronoun 'వారు' matches with the past tense verb form 'వెళ్లాడు'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'అతడు' in Telugu: 'అతడు ______.' (Context: he came - masculine singular and verb base 'చదువు')",
+      "options": [
+        "చదివాడు",
+        "చదివాడుు",
+        "చదువుతాడు",
+        "చదువుతాను"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Telugu grammar, the pronoun 'అతడు' matches with the past tense verb form 'చదివాడు'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'ఆమె' in Telugu: 'ఆమె ______.' (Context: she came - feminine singular and verb base 'చదువు')",
+      "options": [
+        "చదివాడు",
+        "చదివాడుు",
+        "చదువుతాడు",
+        "చదువుతాను"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Telugu grammar, the pronoun 'ఆమె' matches with the past tense verb form 'చదివాడు'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'వారు' in Telugu: 'వారు ______.' (Context: they came - plural/respectful and verb base 'చదువు')",
+      "options": [
+        "చదివాడు",
+        "చదివాడుు",
+        "చదువుతాడు",
+        "చదువుతాను"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Telugu grammar, the pronoun 'వారు' matches with the past tense verb form 'చదివాడు'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'అతడు' in Telugu: 'అతడు ______.' (Context: he came - masculine singular and verb base 'తిను')",
+      "options": [
+        "తింటాడు",
+        "తింటాను",
+        "తిన్నాడు",
+        "తిన్నాడుు"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Telugu grammar, the pronoun 'అతడు' matches with the past tense verb form 'తిన్నాడు'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'ఆమె' in Telugu: 'ఆమె ______.' (Context: she came - feminine singular and verb base 'తిను')",
+      "options": [
+        "తింటాడు",
+        "తింటాను",
+        "తిన్నాడు",
+        "తిన్నాడుు"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Telugu grammar, the pronoun 'ఆమె' matches with the past tense verb form 'తిన్నాడు'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'వారు' in Telugu: 'వారు ______.' (Context: they came - plural/respectful and verb base 'తిను')",
+      "options": [
+        "తింటాడు",
+        "తింటాను",
+        "తిన్నాడు",
+        "తిన్నాడుు"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Telugu grammar, the pronoun 'వారు' matches with the past tense verb form 'తిన్నాడు'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'అతడు' in Telugu: 'అతడు ______.' (Context: he came - masculine singular and verb base 'వెళ్లు')",
+      "options": [
+        "వెళ్తాడు",
+        "వెళ్తాను",
+        "వెళ్లాడు",
+        "వెళ్లాడుు"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Telugu grammar, the pronoun 'అతడు' matches with the past tense verb form 'వెళ్లాడు'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'ఆమె' in Telugu: 'ఆమె ______.' (Context: she came - feminine singular and verb base 'వెళ్లు')",
+      "options": [
+        "వెళ్తాడు",
+        "వెళ్తాను",
+        "వెళ్లాడు",
+        "వెళ్లాడుు"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Telugu grammar, the pronoun 'ఆమె' matches with the past tense verb form 'వెళ్లాడు'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'వారు' in Telugu: 'వారు ______.' (Context: they came - plural/respectful and verb base 'వెళ్లు')",
+      "options": [
+        "వెళ్తాడు",
+        "వెళ్తాను",
+        "వెళ్లాడు",
+        "వెళ్లాడుు"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Telugu grammar, the pronoun 'వారు' matches with the past tense verb form 'వెళ్లాడు'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'అతడు' in Telugu: 'అతడు ______.' (Context: he came - masculine singular and verb base 'చదువు')",
+      "options": [
+        "చదివాడు",
+        "చదివాడుు",
+        "చదువుతాడు",
+        "చదువుతాను"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Telugu grammar, the pronoun 'అతడు' matches with the past tense verb form 'చదివాడు'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'ఆమె' in Telugu: 'ఆమె ______.' (Context: she came - feminine singular and verb base 'చదువు')",
+      "options": [
+        "చదివాడు",
+        "చదివాడుు",
+        "చదువుతాడు",
+        "చదువుతాను"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Telugu grammar, the pronoun 'ఆమె' matches with the past tense verb form 'చదివాడు'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'వారు' in Telugu: 'వారు ______.' (Context: they came - plural/respectful and verb base 'చదువు')",
+      "options": [
+        "చదివాడు",
+        "చదివాడుు",
+        "చదువుతాడు",
+        "చదువుతాను"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Telugu grammar, the pronoun 'వారు' matches with the past tense verb form 'చదివాడు'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'అతడు' in Telugu: 'అతడు ______.' (Context: he came - masculine singular and verb base 'తిను')",
+      "options": [
+        "తింటాడు",
+        "తింటాను",
+        "తిన్నాడు",
+        "తిన్నాడుు"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Telugu grammar, the pronoun 'అతడు' matches with the past tense verb form 'తిన్నాడు'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'ఆమె' in Telugu: 'ఆమె ______.' (Context: she came - feminine singular and verb base 'తిను')",
+      "options": [
+        "తింటాడు",
+        "తింటాను",
+        "తిన్నాడు",
+        "తిన్నాడుు"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Telugu grammar, the pronoun 'ఆమె' matches with the past tense verb form 'తిన్నాడు'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'వారు' in Telugu: 'వారు ______.' (Context: they came - plural/respectful and verb base 'తిను')",
+      "options": [
+        "తింటాడు",
+        "తింటాను",
+        "తిన్నాడు",
+        "తిన్నాడుు"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Telugu grammar, the pronoun 'వారు' matches with the past tense verb form 'తిన్నాడు'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'అతడు' in Telugu: 'అతడు ______.' (Context: he came - masculine singular and verb base 'వెళ్లు')",
+      "options": [
+        "వెళ్తాడు",
+        "వెళ్తాను",
+        "వెళ్లాడు",
+        "వెళ్లాడుు"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Telugu grammar, the pronoun 'అతడు' matches with the past tense verb form 'వెళ్లాడు'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'ఆమె' in Telugu: 'ఆమె ______.' (Context: she came - feminine singular and verb base 'వెళ్లు')",
+      "options": [
+        "వెళ్తాడు",
+        "వెళ్తాను",
+        "వెళ్లాడు",
+        "వెళ్లాడుు"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Telugu grammar, the pronoun 'ఆమె' matches with the past tense verb form 'వెళ్లాడు'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'వారు' in Telugu: 'వారు ______.' (Context: they came - plural/respectful and verb base 'వెళ్లు')",
+      "options": [
+        "వెళ్తాడు",
+        "వెళ్తాను",
+        "వెళ్లాడు",
+        "వెళ్లాడుు"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Telugu grammar, the pronoun 'వారు' matches with the past tense verb form 'వెళ్లాడు'.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'అతడు' in Telugu: 'అతడు ______.' (Context: he came - masculine singular and verb base 'చదువు')",
+      "options": [
+        "చదివాడు",
+        "చదివాడుు",
+        "చదువుతాడు",
+        "చదువుతాను"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Telugu grammar, the pronoun 'అతడు' matches with the past tense verb form 'చదివాడు'.",
+      "language": "telugu"
+    }
+  ]
+}

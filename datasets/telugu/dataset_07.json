@@ -1,0 +1,334 @@
+{
+  "name": "Telugu Vocabulary Infill & Semantic Coherence",
+  "description": "Standardized evaluation benchmark dataset assessing telugu vocabulary infill & semantic coherence in low-resource setups.",
+  "language": "telugu",
+  "category": "grammar",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'కష్టాల్లో ఉన్న వారికి ______ చేయాలి.'",
+      "options": [
+        "కోపం",
+        "వేగం",
+        "సహాయం",
+        "సుఖం"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Based on semantic context, the word 'సహాయం' completes the phrase correctly.",
+      "language": "telugu"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'నిరంతర సాధన వల్లనే ______ లభిస్తుంది.'",
+      "options": [
+        "కోపం",
+        "విజయం",
+        "వేగం",
+        "సుఖం"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'విజయం' completes the phrase correctly.",
+      "language": "telugu"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'పుస్తకాలు చదవడం వల్ల ______ పెరుగుతుంది.'",
+      "options": [
+        "కోపం",
+        "జ్ఞానం",
+        "వేగం",
+        "సుఖం"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'జ్ఞానం' completes the phrase correctly.",
+      "language": "telugu"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'కష్టాల్లో ఉన్న వారికి ______ చేయాలి.'",
+      "options": [
+        "కోపం",
+        "వేగం",
+        "సహాయం",
+        "సుఖం"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Based on semantic context, the word 'సహాయం' completes the phrase correctly.",
+      "language": "telugu"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'నిరంతర సాధన వల్లనే ______ లభిస్తుంది.'",
+      "options": [
+        "కోపం",
+        "విజయం",
+        "వేగం",
+        "సుఖం"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'విజయం' completes the phrase correctly.",
+      "language": "telugu"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'పుస్తకాలు చదవడం వల్ల ______ పెరుగుతుంది.'",
+      "options": [
+        "కోపం",
+        "జ్ఞానం",
+        "వేగం",
+        "సుఖం"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'జ్ఞానం' completes the phrase correctly.",
+      "language": "telugu"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'కష్టాల్లో ఉన్న వారికి ______ చేయాలి.'",
+      "options": [
+        "కోపం",
+        "వేగం",
+        "సహాయం",
+        "సుఖం"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Based on semantic context, the word 'సహాయం' completes the phrase correctly.",
+      "language": "telugu"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'నిరంతర సాధన వల్లనే ______ లభిస్తుంది.'",
+      "options": [
+        "కోపం",
+        "విజయం",
+        "వేగం",
+        "సుఖం"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'విజయం' completes the phrase correctly.",
+      "language": "telugu"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'పుస్తకాలు చదవడం వల్ల ______ పెరుగుతుంది.'",
+      "options": [
+        "కోపం",
+        "జ్ఞానం",
+        "వేగం",
+        "సుఖం"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'జ్ఞానం' completes the phrase correctly.",
+      "language": "telugu"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'కష్టాల్లో ఉన్న వారికి ______ చేయాలి.'",
+      "options": [
+        "కోపం",
+        "వేగం",
+        "సహాయం",
+        "సుఖం"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Based on semantic context, the word 'సహాయం' completes the phrase correctly.",
+      "language": "telugu"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'నిరంతర సాధన వల్లనే ______ లభిస్తుంది.'",
+      "options": [
+        "కోపం",
+        "విజయం",
+        "వేగం",
+        "సుఖం"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'విజయం' completes the phrase correctly.",
+      "language": "telugu"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'పుస్తకాలు చదవడం వల్ల ______ పెరుగుతుంది.'",
+      "options": [
+        "కోపం",
+        "జ్ఞానం",
+        "వేగం",
+        "సుఖం"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'జ్ఞానం' completes the phrase correctly.",
+      "language": "telugu"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'కష్టాల్లో ఉన్న వారికి ______ చేయాలి.'",
+      "options": [
+        "కోపం",
+        "వేగం",
+        "సహాయం",
+        "సుఖం"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Based on semantic context, the word 'సహాయం' completes the phrase correctly.",
+      "language": "telugu"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'నిరంతర సాధన వల్లనే ______ లభిస్తుంది.'",
+      "options": [
+        "కోపం",
+        "విజయం",
+        "వేగం",
+        "సుఖం"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'విజయం' completes the phrase correctly.",
+      "language": "telugu"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'పుస్తకాలు చదవడం వల్ల ______ పెరుగుతుంది.'",
+      "options": [
+        "కోపం",
+        "జ్ఞానం",
+        "వేగం",
+        "సుఖం"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'జ్ఞానం' completes the phrase correctly.",
+      "language": "telugu"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'కష్టాల్లో ఉన్న వారికి ______ చేయాలి.'",
+      "options": [
+        "కోపం",
+        "వేగం",
+        "సహాయం",
+        "సుఖం"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Based on semantic context, the word 'సహాయం' completes the phrase correctly.",
+      "language": "telugu"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'నిరంతర సాధన వల్లనే ______ లభిస్తుంది.'",
+      "options": [
+        "కోపం",
+        "విజయం",
+        "వేగం",
+        "సుఖం"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'విజయం' completes the phrase correctly.",
+      "language": "telugu"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'పుస్తకాలు చదవడం వల్ల ______ పెరుగుతుంది.'",
+      "options": [
+        "కోపం",
+        "జ్ఞానం",
+        "వేగం",
+        "సుఖం"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'జ్ఞానం' completes the phrase correctly.",
+      "language": "telugu"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'కష్టాల్లో ఉన్న వారికి ______ చేయాలి.'",
+      "options": [
+        "కోపం",
+        "వేగం",
+        "సహాయం",
+        "సుఖం"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Based on semantic context, the word 'సహాయం' completes the phrase correctly.",
+      "language": "telugu"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'నిరంతర సాధన వల్లనే ______ లభిస్తుంది.'",
+      "options": [
+        "కోపం",
+        "విజయం",
+        "వేగం",
+        "సుఖం"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'విజయం' completes the phrase correctly.",
+      "language": "telugu"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'పుస్తకాలు చదవడం వల్ల ______ పెరుగుతుంది.'",
+      "options": [
+        "కోపం",
+        "జ్ఞానం",
+        "వేగం",
+        "సుఖం"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'జ్ఞానం' completes the phrase correctly.",
+      "language": "telugu"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'కష్టాల్లో ఉన్న వారికి ______ చేయాలి.'",
+      "options": [
+        "కోపం",
+        "వేగం",
+        "సహాయం",
+        "సుఖం"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Based on semantic context, the word 'సహాయం' completes the phrase correctly.",
+      "language": "telugu"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'నిరంతర సాధన వల్లనే ______ లభిస్తుంది.'",
+      "options": [
+        "కోపం",
+        "విజయం",
+        "వేగం",
+        "సుఖం"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'విజయం' completes the phrase correctly.",
+      "language": "telugu"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'పుస్తకాలు చదవడం వల్ల ______ పెరుగుతుంది.'",
+      "options": [
+        "కోపం",
+        "జ్ఞానం",
+        "వేగం",
+        "సుఖం"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Based on semantic context, the word 'జ్ఞానం' completes the phrase correctly.",
+      "language": "telugu"
+    },
+    {
+      "type": "fill_blanks",
+      "questionText": "Fill in the blank with the correct word: 'కష్టాల్లో ఉన్న వారికి ______ చేయాలి.'",
+      "options": [
+        "కోపం",
+        "వేగం",
+        "సహాయం",
+        "సుఖం"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Based on semantic context, the word 'సహాయం' completes the phrase correctly.",
+      "language": "telugu"
+    }
+  ]
+}

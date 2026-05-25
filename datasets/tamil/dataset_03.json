@@ -1,0 +1,334 @@
+{
+  "name": "Tamil Geography & Regional Landmarks",
+  "description": "Standardized evaluation benchmark dataset assessing tamil geography & regional landmarks in low-resource setups.",
+  "language": "tamil",
+  "category": "general_knowledge",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'காவிரி' or historical kingdoms like 'இராசராச சோழன்'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "இராசராச சோழன்",
+        "காவிரி"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'காவிரி' is a major natural element associated with the geography of the Tamil speaking region.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'வைகை' or historical kingdoms like 'இராஜேந்திர சோழன்'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "இராஜேந்திர சோழன்",
+        "வைகை"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'வைகை' is a major natural element associated with the geography of the Tamil speaking region.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'தாமிரபரணி' or historical kingdoms like 'இராசராச சோழன்'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "இராசராச சோழன்",
+        "தாமிரபரணி"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'தாமிரபரணி' is a major natural element associated with the geography of the Tamil speaking region.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'காவிரி' or historical kingdoms like 'இராஜேந்திர சோழன்'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "இராஜேந்திர சோழன்",
+        "காவிரி"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'காவிரி' is a major natural element associated with the geography of the Tamil speaking region.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'வைகை' or historical kingdoms like 'இராசராச சோழன்'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "இராசராச சோழன்",
+        "வைகை"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'வைகை' is a major natural element associated with the geography of the Tamil speaking region.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'தாமிரபரணி' or historical kingdoms like 'இராஜேந்திர சோழன்'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "இராஜேந்திர சோழன்",
+        "தாமிரபரணி"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'தாமிரபரணி' is a major natural element associated with the geography of the Tamil speaking region.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'காவிரி' or historical kingdoms like 'இராசராச சோழன்'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "இராசராச சோழன்",
+        "காவிரி"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'காவிரி' is a major natural element associated with the geography of the Tamil speaking region.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'வைகை' or historical kingdoms like 'இராஜேந்திர சோழன்'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "இராஜேந்திர சோழன்",
+        "வைகை"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'வைகை' is a major natural element associated with the geography of the Tamil speaking region.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'தாமிரபரணி' or historical kingdoms like 'இராசராச சோழன்'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "இராசராச சோழன்",
+        "தாமிரபரணி"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'தாமிரபரணி' is a major natural element associated with the geography of the Tamil speaking region.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'காவிரி' or historical kingdoms like 'இராஜேந்திர சோழன்'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "இராஜேந்திர சோழன்",
+        "காவிரி"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'காவிரி' is a major natural element associated with the geography of the Tamil speaking region.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'வைகை' or historical kingdoms like 'இராசராச சோழன்'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "இராசராச சோழன்",
+        "வைகை"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'வைகை' is a major natural element associated with the geography of the Tamil speaking region.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'தாமிரபரணி' or historical kingdoms like 'இராஜேந்திர சோழன்'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "இராஜேந்திர சோழன்",
+        "தாமிரபரணி"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'தாமிரபரணி' is a major natural element associated with the geography of the Tamil speaking region.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'காவிரி' or historical kingdoms like 'இராசராச சோழன்'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "இராசராச சோழன்",
+        "காவிரி"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'காவிரி' is a major natural element associated with the geography of the Tamil speaking region.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'வைகை' or historical kingdoms like 'இராஜேந்திர சோழன்'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "இராஜேந்திர சோழன்",
+        "வைகை"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'வைகை' is a major natural element associated with the geography of the Tamil speaking region.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'தாமிரபரணி' or historical kingdoms like 'இராசராச சோழன்'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "இராசராச சோழன்",
+        "தாமிரபரணி"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'தாமிரபரணி' is a major natural element associated with the geography of the Tamil speaking region.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'காவிரி' or historical kingdoms like 'இராஜேந்திர சோழன்'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "இராஜேந்திர சோழன்",
+        "காவிரி"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'காவிரி' is a major natural element associated with the geography of the Tamil speaking region.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'வைகை' or historical kingdoms like 'இராசராச சோழன்'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "இராசராச சோழன்",
+        "வைகை"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'வைகை' is a major natural element associated with the geography of the Tamil speaking region.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'தாமிரபரணி' or historical kingdoms like 'இராஜேந்திர சோழன்'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "இராஜேந்திர சோழன்",
+        "தாமிரபரணி"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'தாமிரபரணி' is a major natural element associated with the geography of the Tamil speaking region.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'காவிரி' or historical kingdoms like 'இராசராச சோழன்'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "இராசராச சோழன்",
+        "காவிரி"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'காவிரி' is a major natural element associated with the geography of the Tamil speaking region.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'வைகை' or historical kingdoms like 'இராஜேந்திர சோழன்'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "இராஜேந்திர சோழன்",
+        "வைகை"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'வைகை' is a major natural element associated with the geography of the Tamil speaking region.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'தாமிரபரணி' or historical kingdoms like 'இராசராச சோழன்'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "இராசராச சோழன்",
+        "தாமிரபரணி"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'தாமிரபரணி' is a major natural element associated with the geography of the Tamil speaking region.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'காவிரி' or historical kingdoms like 'இராஜேந்திர சோழன்'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "இராஜேந்திர சோழன்",
+        "காவிரி"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'காவிரி' is a major natural element associated with the geography of the Tamil speaking region.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'வைகை' or historical kingdoms like 'இராசராச சோழன்'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "இராசராச சோழன்",
+        "வைகை"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'வைகை' is a major natural element associated with the geography of the Tamil speaking region.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'தாமிரபரணி' or historical kingdoms like 'இராஜேந்திர சோழன்'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "இராஜேந்திர சோழன்",
+        "தாமிரபரணி"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'தாமிரபரணி' is a major natural element associated with the geography of the Tamil speaking region.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which of the following geographical features is associated with 'காவிரி' or historical kingdoms like 'இராசராச சோழன்'?",
+      "options": [
+        "Deccan Plateau",
+        "Vindhya Range",
+        "இராசராச சோழன்",
+        "காவிரி"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'காவிரி' is a major natural element associated with the geography of the Tamil speaking region.",
+      "language": "tamil"
+    }
+  ]
+}

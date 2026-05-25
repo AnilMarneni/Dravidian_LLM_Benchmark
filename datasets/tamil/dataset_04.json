@@ -1,0 +1,334 @@
+{
+  "name": "Tamil Code-Mixed Conversational Understanding",
+  "description": "Standardized evaluation benchmark dataset assessing tamil code-mixed conversational understanding in low-resource setups.",
+  "language": "tamil",
+  "category": "understanding",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'work' in the sentence: 'இன்னைக்கு office-ல ரொம்ப work இருக்கு, லேட்டா தான் போவேன்.'",
+      "options": [
+        "திரைப்படம் (Movie)",
+        "பள்ளி (School)",
+        "வேலை",
+        "வேலை (Work)"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The code-mixed English word 'work' corresponds to the native term 'வேலை'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'exam' in the sentence: 'நாளைக்கு exam இருக்கு, அதனால இன்னைக்கு night நல்லா படிக்கணும்.'",
+      "options": [
+        "திரைப்படம் (Movie)",
+        "தேர்வு",
+        "பள்ளி (School)",
+        "வேலை (Work)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'exam' corresponds to the native term 'தேர்வு'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'movie' in the sentence: 'அந்த movie ரொம்ப அருமையா இருந்தது, நீ கண்டிப்பா பார்க்கணும்.'",
+      "options": [
+        "திரைப்படம்",
+        "திரைப்படம் (Movie)",
+        "பள்ளி (School)",
+        "வேலை (Work)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The code-mixed English word 'movie' corresponds to the native term 'திரைப்படம்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'station' in the sentence: 'ரயில்வே station-ல வெயிட் பண்ணிட்டு இருக்கேன், சீக்கிரம் வா.'",
+      "options": [
+        "திரைப்படம் (Movie)",
+        "நிலையம்",
+        "பள்ளி (School)",
+        "வேலை (Work)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'station' corresponds to the native term 'நிலையம்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'work' in the sentence: 'இன்னைக்கு office-ல ரொம்ப work இருக்கு, லேட்டா தான் போவேன்.'",
+      "options": [
+        "திரைப்படம் (Movie)",
+        "பள்ளி (School)",
+        "வேலை",
+        "வேலை (Work)"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The code-mixed English word 'work' corresponds to the native term 'வேலை'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'exam' in the sentence: 'நாளைக்கு exam இருக்கு, அதனால இன்னைக்கு night நல்லா படிக்கணும்.'",
+      "options": [
+        "திரைப்படம் (Movie)",
+        "தேர்வு",
+        "பள்ளி (School)",
+        "வேலை (Work)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'exam' corresponds to the native term 'தேர்வு'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'movie' in the sentence: 'அந்த movie ரொம்ப அருமையா இருந்தது, நீ கண்டிப்பா பார்க்கணும்.'",
+      "options": [
+        "திரைப்படம்",
+        "திரைப்படம் (Movie)",
+        "பள்ளி (School)",
+        "வேலை (Work)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The code-mixed English word 'movie' corresponds to the native term 'திரைப்படம்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'station' in the sentence: 'ரயில்வே station-ல வெயிட் பண்ணிட்டு இருக்கேன், சீக்கிரம் வா.'",
+      "options": [
+        "திரைப்படம் (Movie)",
+        "நிலையம்",
+        "பள்ளி (School)",
+        "வேலை (Work)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'station' corresponds to the native term 'நிலையம்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'work' in the sentence: 'இன்னைக்கு office-ல ரொம்ப work இருக்கு, லேட்டா தான் போவேன்.'",
+      "options": [
+        "திரைப்படம் (Movie)",
+        "பள்ளி (School)",
+        "வேலை",
+        "வேலை (Work)"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The code-mixed English word 'work' corresponds to the native term 'வேலை'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'exam' in the sentence: 'நாளைக்கு exam இருக்கு, அதனால இன்னைக்கு night நல்லா படிக்கணும்.'",
+      "options": [
+        "திரைப்படம் (Movie)",
+        "தேர்வு",
+        "பள்ளி (School)",
+        "வேலை (Work)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'exam' corresponds to the native term 'தேர்வு'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'movie' in the sentence: 'அந்த movie ரொம்ப அருமையா இருந்தது, நீ கண்டிப்பா பார்க்கணும்.'",
+      "options": [
+        "திரைப்படம்",
+        "திரைப்படம் (Movie)",
+        "பள்ளி (School)",
+        "வேலை (Work)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The code-mixed English word 'movie' corresponds to the native term 'திரைப்படம்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'station' in the sentence: 'ரயில்வே station-ல வெயிட் பண்ணிட்டு இருக்கேன், சீக்கிரம் வா.'",
+      "options": [
+        "திரைப்படம் (Movie)",
+        "நிலையம்",
+        "பள்ளி (School)",
+        "வேலை (Work)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'station' corresponds to the native term 'நிலையம்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'work' in the sentence: 'இன்னைக்கு office-ல ரொம்ப work இருக்கு, லேட்டா தான் போவேன்.'",
+      "options": [
+        "திரைப்படம் (Movie)",
+        "பள்ளி (School)",
+        "வேலை",
+        "வேலை (Work)"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The code-mixed English word 'work' corresponds to the native term 'வேலை'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'exam' in the sentence: 'நாளைக்கு exam இருக்கு, அதனால இன்னைக்கு night நல்லா படிக்கணும்.'",
+      "options": [
+        "திரைப்படம் (Movie)",
+        "தேர்வு",
+        "பள்ளி (School)",
+        "வேலை (Work)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'exam' corresponds to the native term 'தேர்வு'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'movie' in the sentence: 'அந்த movie ரொம்ப அருமையா இருந்தது, நீ கண்டிப்பா பார்க்கணும்.'",
+      "options": [
+        "திரைப்படம்",
+        "திரைப்படம் (Movie)",
+        "பள்ளி (School)",
+        "வேலை (Work)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The code-mixed English word 'movie' corresponds to the native term 'திரைப்படம்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'station' in the sentence: 'ரயில்வே station-ல வெயிட் பண்ணிட்டு இருக்கேன், சீக்கிரம் வா.'",
+      "options": [
+        "திரைப்படம் (Movie)",
+        "நிலையம்",
+        "பள்ளி (School)",
+        "வேலை (Work)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'station' corresponds to the native term 'நிலையம்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'work' in the sentence: 'இன்னைக்கு office-ல ரொம்ப work இருக்கு, லேட்டா தான் போவேன்.'",
+      "options": [
+        "திரைப்படம் (Movie)",
+        "பள்ளி (School)",
+        "வேலை",
+        "வேலை (Work)"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The code-mixed English word 'work' corresponds to the native term 'வேலை'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'exam' in the sentence: 'நாளைக்கு exam இருக்கு, அதனால இன்னைக்கு night நல்லா படிக்கணும்.'",
+      "options": [
+        "திரைப்படம் (Movie)",
+        "தேர்வு",
+        "பள்ளி (School)",
+        "வேலை (Work)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'exam' corresponds to the native term 'தேர்வு'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'movie' in the sentence: 'அந்த movie ரொம்ப அருமையா இருந்தது, நீ கண்டிப்பா பார்க்கணும்.'",
+      "options": [
+        "திரைப்படம்",
+        "திரைப்படம் (Movie)",
+        "பள்ளி (School)",
+        "வேலை (Work)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The code-mixed English word 'movie' corresponds to the native term 'திரைப்படம்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'station' in the sentence: 'ரயில்வே station-ல வெயிட் பண்ணிட்டு இருக்கேன், சீக்கிரம் வா.'",
+      "options": [
+        "திரைப்படம் (Movie)",
+        "நிலையம்",
+        "பள்ளி (School)",
+        "வேலை (Work)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'station' corresponds to the native term 'நிலையம்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'work' in the sentence: 'இன்னைக்கு office-ல ரொம்ப work இருக்கு, லேட்டா தான் போவேன்.'",
+      "options": [
+        "திரைப்படம் (Movie)",
+        "பள்ளி (School)",
+        "வேலை",
+        "வேலை (Work)"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The code-mixed English word 'work' corresponds to the native term 'வேலை'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'exam' in the sentence: 'நாளைக்கு exam இருக்கு, அதனால இன்னைக்கு night நல்லா படிக்கணும்.'",
+      "options": [
+        "திரைப்படம் (Movie)",
+        "தேர்வு",
+        "பள்ளி (School)",
+        "வேலை (Work)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'exam' corresponds to the native term 'தேர்வு'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'movie' in the sentence: 'அந்த movie ரொம்ப அருமையா இருந்தது, நீ கண்டிப்பா பார்க்கணும்.'",
+      "options": [
+        "திரைப்படம்",
+        "திரைப்படம் (Movie)",
+        "பள்ளி (School)",
+        "வேலை (Work)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The code-mixed English word 'movie' corresponds to the native term 'திரைப்படம்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'station' in the sentence: 'ரயில்வே station-ல வெயிட் பண்ணிட்டு இருக்கேன், சீக்கிரம் வா.'",
+      "options": [
+        "திரைப்படம் (Movie)",
+        "நிலையம்",
+        "பள்ளி (School)",
+        "வேலை (Work)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The code-mixed English word 'station' corresponds to the native term 'நிலையம்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the meaning of the English code-mixed word 'work' in the sentence: 'இன்னைக்கு office-ல ரொம்ப work இருக்கு, லேட்டா தான் போவேன்.'",
+      "options": [
+        "திரைப்படம் (Movie)",
+        "பள்ளி (School)",
+        "வேலை",
+        "வேலை (Work)"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The code-mixed English word 'work' corresponds to the native term 'வேலை'.",
+      "language": "tamil"
+    }
+  ]
+}

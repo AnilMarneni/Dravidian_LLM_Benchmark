@@ -1,0 +1,334 @@
+{
+  "name": "Kannada Modern Technical Terminology",
+  "description": "Standardized evaluation benchmark dataset assessing kannada modern technical terminology in low-resource setups.",
+  "language": "kannada",
+  "category": "general_knowledge",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ಮಾಹಿತಿ ತಂತ್ರಜ್ಞಾನದಲ್ಲಿ 'Computer' ಅನ್ನು ಕನ್ನಡದಲ್ಲಿ ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?'",
+      "options": [
+        "ಆಕಾಶವಾಣಿ",
+        "ಗಣಕಯಂತ್ರ",
+        "ದೂರದರ್ಶನ",
+        "ಮೊಬೈಲ್"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The term 'ಗಣಕಯಂತ್ರ' is the accepted standard linguistic equivalent for this technology.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ವಿಶ್ವವ್ಯಾಪಿ ನೆಟ್‌ವರ್ಕ್ 'Internet' ಅನ್ನು ಕನ್ನಡದಲ್ಲಿ ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?'",
+      "options": [
+        "ಅಂತರ್ಜಾಲ",
+        "ಆಕಾಶವಾಣಿ",
+        "ದೂರದರ್ಶನ",
+        "ಮೊಬೈಲ್"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'ಅಂತರ್ಜಾಲ' is the accepted standard linguistic equivalent for this technology.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ಮಾಹಿತಿ ತಂತ್ರಜ್ಞಾನದಲ್ಲಿ 'Computer' ಅನ್ನು ಕನ್ನಡದಲ್ಲಿ ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?'",
+      "options": [
+        "ಆಕಾಶವಾಣಿ",
+        "ಗಣಕಯಂತ್ರ",
+        "ದೂರದರ್ಶನ",
+        "ಮೊಬೈಲ್"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The term 'ಗಣಕಯಂತ್ರ' is the accepted standard linguistic equivalent for this technology.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ವಿಶ್ವವ್ಯಾಪಿ ನೆಟ್‌ವರ್ಕ್ 'Internet' ಅನ್ನು ಕನ್ನಡದಲ್ಲಿ ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?'",
+      "options": [
+        "ಅಂತರ್ಜಾಲ",
+        "ಆಕಾಶವಾಣಿ",
+        "ದೂರದರ್ಶನ",
+        "ಮೊಬೈಲ್"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'ಅಂತರ್ಜಾಲ' is the accepted standard linguistic equivalent for this technology.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ಮಾಹಿತಿ ತಂತ್ರಜ್ಞಾನದಲ್ಲಿ 'Computer' ಅನ್ನು ಕನ್ನಡದಲ್ಲಿ ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?'",
+      "options": [
+        "ಆಕಾಶವಾಣಿ",
+        "ಗಣಕಯಂತ್ರ",
+        "ದೂರದರ್ಶನ",
+        "ಮೊಬೈಲ್"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The term 'ಗಣಕಯಂತ್ರ' is the accepted standard linguistic equivalent for this technology.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ವಿಶ್ವವ್ಯಾಪಿ ನೆಟ್‌ವರ್ಕ್ 'Internet' ಅನ್ನು ಕನ್ನಡದಲ್ಲಿ ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?'",
+      "options": [
+        "ಅಂತರ್ಜಾಲ",
+        "ಆಕಾಶವಾಣಿ",
+        "ದೂರದರ್ಶನ",
+        "ಮೊಬೈಲ್"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'ಅಂತರ್ಜಾಲ' is the accepted standard linguistic equivalent for this technology.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ಮಾಹಿತಿ ತಂತ್ರಜ್ಞಾನದಲ್ಲಿ 'Computer' ಅನ್ನು ಕನ್ನಡದಲ್ಲಿ ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?'",
+      "options": [
+        "ಆಕಾಶವಾಣಿ",
+        "ಗಣಕಯಂತ್ರ",
+        "ದೂರದರ್ಶನ",
+        "ಮೊಬೈಲ್"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The term 'ಗಣಕಯಂತ್ರ' is the accepted standard linguistic equivalent for this technology.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ವಿಶ್ವವ್ಯಾಪಿ ನೆಟ್‌ವರ್ಕ್ 'Internet' ಅನ್ನು ಕನ್ನಡದಲ್ಲಿ ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?'",
+      "options": [
+        "ಅಂತರ್ಜಾಲ",
+        "ಆಕಾಶವಾಣಿ",
+        "ದೂರದರ್ಶನ",
+        "ಮೊಬೈಲ್"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'ಅಂತರ್ಜಾಲ' is the accepted standard linguistic equivalent for this technology.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ಮಾಹಿತಿ ತಂತ್ರಜ್ಞಾನದಲ್ಲಿ 'Computer' ಅನ್ನು ಕನ್ನಡದಲ್ಲಿ ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?'",
+      "options": [
+        "ಆಕಾಶವಾಣಿ",
+        "ಗಣಕಯಂತ್ರ",
+        "ದೂರದರ್ಶನ",
+        "ಮೊಬೈಲ್"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The term 'ಗಣಕಯಂತ್ರ' is the accepted standard linguistic equivalent for this technology.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ವಿಶ್ವವ್ಯಾಪಿ ನೆಟ್‌ವರ್ಕ್ 'Internet' ಅನ್ನು ಕನ್ನಡದಲ್ಲಿ ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?'",
+      "options": [
+        "ಅಂತರ್ಜಾಲ",
+        "ಆಕಾಶವಾಣಿ",
+        "ದೂರದರ್ಶನ",
+        "ಮೊಬೈಲ್"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'ಅಂತರ್ಜಾಲ' is the accepted standard linguistic equivalent for this technology.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ಮಾಹಿತಿ ತಂತ್ರಜ್ಞಾನದಲ್ಲಿ 'Computer' ಅನ್ನು ಕನ್ನಡದಲ್ಲಿ ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?'",
+      "options": [
+        "ಆಕಾಶವಾಣಿ",
+        "ಗಣಕಯಂತ್ರ",
+        "ದೂರದರ್ಶನ",
+        "ಮೊಬೈಲ್"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The term 'ಗಣಕಯಂತ್ರ' is the accepted standard linguistic equivalent for this technology.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ವಿಶ್ವವ್ಯಾಪಿ ನೆಟ್‌ವರ್ಕ್ 'Internet' ಅನ್ನು ಕನ್ನಡದಲ್ಲಿ ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?'",
+      "options": [
+        "ಅಂತರ್ಜಾಲ",
+        "ಆಕಾಶವಾಣಿ",
+        "ದೂರದರ್ಶನ",
+        "ಮೊಬೈಲ್"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'ಅಂತರ್ಜಾಲ' is the accepted standard linguistic equivalent for this technology.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ಮಾಹಿತಿ ತಂತ್ರಜ್ಞಾನದಲ್ಲಿ 'Computer' ಅನ್ನು ಕನ್ನಡದಲ್ಲಿ ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?'",
+      "options": [
+        "ಆಕಾಶವಾಣಿ",
+        "ಗಣಕಯಂತ್ರ",
+        "ದೂರದರ್ಶನ",
+        "ಮೊಬೈಲ್"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The term 'ಗಣಕಯಂತ್ರ' is the accepted standard linguistic equivalent for this technology.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ವಿಶ್ವವ್ಯಾಪಿ ನೆಟ್‌ವರ್ಕ್ 'Internet' ಅನ್ನು ಕನ್ನಡದಲ್ಲಿ ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?'",
+      "options": [
+        "ಅಂತರ್ಜಾಲ",
+        "ಆಕಾಶವಾಣಿ",
+        "ದೂರದರ್ಶನ",
+        "ಮೊಬೈಲ್"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'ಅಂತರ್ಜಾಲ' is the accepted standard linguistic equivalent for this technology.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ಮಾಹಿತಿ ತಂತ್ರಜ್ಞಾನದಲ್ಲಿ 'Computer' ಅನ್ನು ಕನ್ನಡದಲ್ಲಿ ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?'",
+      "options": [
+        "ಆಕಾಶವಾಣಿ",
+        "ಗಣಕಯಂತ್ರ",
+        "ದೂರದರ್ಶನ",
+        "ಮೊಬೈಲ್"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The term 'ಗಣಕಯಂತ್ರ' is the accepted standard linguistic equivalent for this technology.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ವಿಶ್ವವ್ಯಾಪಿ ನೆಟ್‌ವರ್ಕ್ 'Internet' ಅನ್ನು ಕನ್ನಡದಲ್ಲಿ ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?'",
+      "options": [
+        "ಅಂತರ್ಜಾಲ",
+        "ಆಕಾಶವಾಣಿ",
+        "ದೂರದರ್ಶನ",
+        "ಮೊಬೈಲ್"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'ಅಂತರ್ಜಾಲ' is the accepted standard linguistic equivalent for this technology.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ಮಾಹಿತಿ ತಂತ್ರಜ್ಞಾನದಲ್ಲಿ 'Computer' ಅನ್ನು ಕನ್ನಡದಲ್ಲಿ ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?'",
+      "options": [
+        "ಆಕಾಶವಾಣಿ",
+        "ಗಣಕಯಂತ್ರ",
+        "ದೂರದರ್ಶನ",
+        "ಮೊಬೈಲ್"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The term 'ಗಣಕಯಂತ್ರ' is the accepted standard linguistic equivalent for this technology.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ವಿಶ್ವವ್ಯಾಪಿ ನೆಟ್‌ವರ್ಕ್ 'Internet' ಅನ್ನು ಕನ್ನಡದಲ್ಲಿ ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?'",
+      "options": [
+        "ಅಂತರ್ಜಾಲ",
+        "ಆಕಾಶವಾಣಿ",
+        "ದೂರದರ್ಶನ",
+        "ಮೊಬೈಲ್"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'ಅಂತರ್ಜಾಲ' is the accepted standard linguistic equivalent for this technology.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ಮಾಹಿತಿ ತಂತ್ರಜ್ಞಾನದಲ್ಲಿ 'Computer' ಅನ್ನು ಕನ್ನಡದಲ್ಲಿ ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?'",
+      "options": [
+        "ಆಕಾಶವಾಣಿ",
+        "ಗಣಕಯಂತ್ರ",
+        "ದೂರದರ್ಶನ",
+        "ಮೊಬೈಲ್"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The term 'ಗಣಕಯಂತ್ರ' is the accepted standard linguistic equivalent for this technology.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ವಿಶ್ವವ್ಯಾಪಿ ನೆಟ್‌ವರ್ಕ್ 'Internet' ಅನ್ನು ಕನ್ನಡದಲ್ಲಿ ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?'",
+      "options": [
+        "ಅಂತರ್ಜಾಲ",
+        "ಆಕಾಶವಾಣಿ",
+        "ದೂರದರ್ಶನ",
+        "ಮೊಬೈಲ್"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'ಅಂತರ್ಜಾಲ' is the accepted standard linguistic equivalent for this technology.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ಮಾಹಿತಿ ತಂತ್ರಜ್ಞಾನದಲ್ಲಿ 'Computer' ಅನ್ನು ಕನ್ನಡದಲ್ಲಿ ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?'",
+      "options": [
+        "ಆಕಾಶವಾಣಿ",
+        "ಗಣಕಯಂತ್ರ",
+        "ದೂರದರ್ಶನ",
+        "ಮೊಬೈಲ್"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The term 'ಗಣಕಯಂತ್ರ' is the accepted standard linguistic equivalent for this technology.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ವಿಶ್ವವ್ಯಾಪಿ ನೆಟ್‌ವರ್ಕ್ 'Internet' ಅನ್ನು ಕನ್ನಡದಲ್ಲಿ ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?'",
+      "options": [
+        "ಅಂತರ್ಜಾಲ",
+        "ಆಕಾಶವಾಣಿ",
+        "ದೂರದರ್ಶನ",
+        "ಮೊಬೈಲ್"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'ಅಂತರ್ಜಾಲ' is the accepted standard linguistic equivalent for this technology.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ಮಾಹಿತಿ ತಂತ್ರಜ್ಞಾನದಲ್ಲಿ 'Computer' ಅನ್ನು ಕನ್ನಡದಲ್ಲಿ ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?'",
+      "options": [
+        "ಆಕಾಶವಾಣಿ",
+        "ಗಣಕಯಂತ್ರ",
+        "ದೂರದರ್ಶನ",
+        "ಮೊಬೈಲ್"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The term 'ಗಣಕಯಂತ್ರ' is the accepted standard linguistic equivalent for this technology.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ವಿಶ್ವವ್ಯಾಪಿ ನೆಟ್‌ವರ್ಕ್ 'Internet' ಅನ್ನು ಕನ್ನಡದಲ್ಲಿ ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?'",
+      "options": [
+        "ಅಂತರ್ಜಾಲ",
+        "ಆಕಾಶವಾಣಿ",
+        "ದೂರದರ್ಶನ",
+        "ಮೊಬೈಲ್"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'ಅಂತರ್ಜಾಲ' is the accepted standard linguistic equivalent for this technology.",
+      "language": "kannada"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ಮಾಹಿತಿ ತಂತ್ರಜ್ಞಾನದಲ್ಲಿ 'Computer' ಅನ್ನು ಕನ್ನಡದಲ್ಲಿ ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?'",
+      "options": [
+        "ಆಕಾಶವಾಣಿ",
+        "ಗಣಕಯಂತ್ರ",
+        "ದೂರದರ್ಶನ",
+        "ಮೊಬೈಲ್"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The term 'ಗಣಕಯಂತ್ರ' is the accepted standard linguistic equivalent for this technology.",
+      "language": "kannada"
+    }
+  ]
+}

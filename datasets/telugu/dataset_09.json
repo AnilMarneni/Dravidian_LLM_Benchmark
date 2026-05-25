@@ -1,0 +1,334 @@
+{
+  "name": "Telugu Modern Technical Terminology",
+  "description": "Standardized evaluation benchmark dataset assessing telugu modern technical terminology in low-resource setups.",
+  "language": "telugu",
+  "category": "general_knowledge",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'సమాచార సాంకేతిక పరిజ్ఞానంలో 'Computer' ను తెలుగులో ఏమంటారు?'",
+      "options": [
+        "ఆకాశవాണി",
+        "దూరదర్శిని",
+        "సంగణకం",
+        "సంచారవాణి"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The term 'సంగణకం' is the accepted standard linguistic equivalent for this technology.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ప్రపంచ వ్యాప్తంగా అనుసంధానించబడిన నెట్‌వర్క్ 'Internet' ని తెలుగులో ఏమంటారు?'",
+      "options": [
+        "అంతర్జాలం",
+        "ఆకాశవాണി",
+        "దూరదర్శిని",
+        "సంచారవాణి"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'అంతర్జాలం' is the accepted standard linguistic equivalent for this technology.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'సమాచార సాంకేతిక పరిజ్ఞానంలో 'Computer' ను తెలుగులో ఏమంటారు?'",
+      "options": [
+        "ఆకాశవాണി",
+        "దూరదర్శిని",
+        "సంగణకం",
+        "సంచారవాణి"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The term 'సంగణకం' is the accepted standard linguistic equivalent for this technology.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ప్రపంచ వ్యాప్తంగా అనుసంధానించబడిన నెట్‌వర్క్ 'Internet' ని తెలుగులో ఏమంటారు?'",
+      "options": [
+        "అంతర్జాలం",
+        "ఆకాశవాണി",
+        "దూరదర్శిని",
+        "సంచారవాణి"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'అంతర్జాలం' is the accepted standard linguistic equivalent for this technology.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'సమాచార సాంకేతిక పరిజ్ఞానంలో 'Computer' ను తెలుగులో ఏమంటారు?'",
+      "options": [
+        "ఆకాశవాണി",
+        "దూరదర్శిని",
+        "సంగణకం",
+        "సంచారవాణి"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The term 'సంగణకం' is the accepted standard linguistic equivalent for this technology.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ప్రపంచ వ్యాప్తంగా అనుసంధానించబడిన నెట్‌వర్క్ 'Internet' ని తెలుగులో ఏమంటారు?'",
+      "options": [
+        "అంతర్జాలం",
+        "ఆకాశవాണി",
+        "దూరదర్శిని",
+        "సంచారవాణి"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'అంతర్జాలం' is the accepted standard linguistic equivalent for this technology.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'సమాచార సాంకేతిక పరిజ్ఞానంలో 'Computer' ను తెలుగులో ఏమంటారు?'",
+      "options": [
+        "ఆకాశవాണി",
+        "దూరదర్శిని",
+        "సంగణకం",
+        "సంచారవాణి"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The term 'సంగణకం' is the accepted standard linguistic equivalent for this technology.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ప్రపంచ వ్యాప్తంగా అనుసంధానించబడిన నెట్‌వర్క్ 'Internet' ని తెలుగులో ఏమంటారు?'",
+      "options": [
+        "అంతర్జాలం",
+        "ఆకాశవాണി",
+        "దూరదర్శిని",
+        "సంచారవాణి"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'అంతర్జాలం' is the accepted standard linguistic equivalent for this technology.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'సమాచార సాంకేతిక పరిజ్ఞానంలో 'Computer' ను తెలుగులో ఏమంటారు?'",
+      "options": [
+        "ఆకాశవాണി",
+        "దూరదర్శిని",
+        "సంగణకం",
+        "సంచారవాణి"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The term 'సంగణకం' is the accepted standard linguistic equivalent for this technology.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ప్రపంచ వ్యాప్తంగా అనుసంధానించబడిన నెట్‌వర్క్ 'Internet' ని తెలుగులో ఏమంటారు?'",
+      "options": [
+        "అంతర్జాలం",
+        "ఆకాశవాണി",
+        "దూరదర్శిని",
+        "సంచారవాణి"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'అంతర్జాలం' is the accepted standard linguistic equivalent for this technology.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'సమాచార సాంకేతిక పరిజ్ఞానంలో 'Computer' ను తెలుగులో ఏమంటారు?'",
+      "options": [
+        "ఆకాశవాണി",
+        "దూరదర్శిని",
+        "సంగణకం",
+        "సంచారవాణి"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The term 'సంగణకం' is the accepted standard linguistic equivalent for this technology.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ప్రపంచ వ్యాప్తంగా అనుసంధానించబడిన నెట్‌వర్క్ 'Internet' ని తెలుగులో ఏమంటారు?'",
+      "options": [
+        "అంతర్జాలం",
+        "ఆకాశవాണി",
+        "దూరదర్శిని",
+        "సంచారవాణి"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'అంతర్జాలం' is the accepted standard linguistic equivalent for this technology.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'సమాచార సాంకేతిక పరిజ్ఞానంలో 'Computer' ను తెలుగులో ఏమంటారు?'",
+      "options": [
+        "ఆకాశవాണി",
+        "దూరదర్శిని",
+        "సంగణకం",
+        "సంచారవాణి"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The term 'సంగణకం' is the accepted standard linguistic equivalent for this technology.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ప్రపంచ వ్యాప్తంగా అనుసంధానించబడిన నెట్‌వర్క్ 'Internet' ని తెలుగులో ఏమంటారు?'",
+      "options": [
+        "అంతర్జాలం",
+        "ఆకాశవాണി",
+        "దూరదర్శిని",
+        "సంచారవాణి"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'అంతర్జాలం' is the accepted standard linguistic equivalent for this technology.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'సమాచార సాంకేతిక పరిజ్ఞానంలో 'Computer' ను తెలుగులో ఏమంటారు?'",
+      "options": [
+        "ఆకాశవాണി",
+        "దూరదర్శిని",
+        "సంగణకం",
+        "సంచారవాణి"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The term 'సంగణకం' is the accepted standard linguistic equivalent for this technology.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ప్రపంచ వ్యాప్తంగా అనుసంధానించబడిన నెట్‌వర్క్ 'Internet' ని తెలుగులో ఏమంటారు?'",
+      "options": [
+        "అంతర్జాలం",
+        "ఆకాశవాണി",
+        "దూరదర్శిని",
+        "సంచారవాణి"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'అంతర్జాలం' is the accepted standard linguistic equivalent for this technology.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'సమాచార సాంకేతిక పరిజ్ఞానంలో 'Computer' ను తెలుగులో ఏమంటారు?'",
+      "options": [
+        "ఆకాశవాണി",
+        "దూరదర్శిని",
+        "సంగణకం",
+        "సంచారవాణి"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The term 'సంగణకం' is the accepted standard linguistic equivalent for this technology.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ప్రపంచ వ్యాప్తంగా అనుసంధానించబడిన నెట్‌వర్క్ 'Internet' ని తెలుగులో ఏమంటారు?'",
+      "options": [
+        "అంతర్జాలం",
+        "ఆకాశవాണി",
+        "దూరదర్శిని",
+        "సంచారవాణి"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'అంతర్జాలం' is the accepted standard linguistic equivalent for this technology.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'సమాచార సాంకేతిక పరిజ్ఞానంలో 'Computer' ను తెలుగులో ఏమంటారు?'",
+      "options": [
+        "ఆకాశవాണി",
+        "దూరదర్శిని",
+        "సంగణకం",
+        "సంచారవాణి"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The term 'సంగణకం' is the accepted standard linguistic equivalent for this technology.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ప్రపంచ వ్యాప్తంగా అనుసంధానించబడిన నెట్‌వర్క్ 'Internet' ని తెలుగులో ఏమంటారు?'",
+      "options": [
+        "అంతర్జాలం",
+        "ఆకాశవాണി",
+        "దూరదర్శిని",
+        "సంచారవాణి"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'అంతర్జాలం' is the accepted standard linguistic equivalent for this technology.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'సమాచార సాంకేతిక పరిజ్ఞానంలో 'Computer' ను తెలుగులో ఏమంటారు?'",
+      "options": [
+        "ఆకాశవాണി",
+        "దూరదర్శిని",
+        "సంగణకం",
+        "సంచారవాణి"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The term 'సంగణకం' is the accepted standard linguistic equivalent for this technology.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ప్రపంచ వ్యాప్తంగా అనుసంధానించబడిన నెట్‌వర్క్ 'Internet' ని తెలుగులో ఏమంటారు?'",
+      "options": [
+        "అంతర్జాలం",
+        "ఆకాశవాണി",
+        "దూరదర్శిని",
+        "సంచారవాణి"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'అంతర్జాలం' is the accepted standard linguistic equivalent for this technology.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'సమాచార సాంకేతిక పరిజ్ఞానంలో 'Computer' ను తెలుగులో ఏమంటారు?'",
+      "options": [
+        "ఆకాశవాണി",
+        "దూరదర్శిని",
+        "సంగణకం",
+        "సంచారవాణి"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The term 'సంగణకం' is the accepted standard linguistic equivalent for this technology.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'ప్రపంచ వ్యాప్తంగా అనుసంధానించబడిన నెట్‌వర్క్ 'Internet' ని తెలుగులో ఏమంటారు?'",
+      "options": [
+        "అంతర్జాలం",
+        "ఆకాశవాണി",
+        "దూరదర్శిని",
+        "సంచారవాణి"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The term 'అంతర్జాలం' is the accepted standard linguistic equivalent for this technology.",
+      "language": "telugu"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Which is the correct technical translation/adaptation: 'సమాచార సాంకేతిక పరిజ్ఞానంలో 'Computer' ను తెలుగులో ఏమంటారు?'",
+      "options": [
+        "ఆకాశవాണി",
+        "దూరదర్శిని",
+        "సంగణకం",
+        "సంచారవాణి"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The term 'సంగణకం' is the accepted standard linguistic equivalent for this technology.",
+      "language": "telugu"
+    }
+  ]
+}

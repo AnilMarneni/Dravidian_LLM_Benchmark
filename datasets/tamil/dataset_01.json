@@ -1,0 +1,334 @@
+{
+  "name": "Tamil Grammar Agreement & Syntax",
+  "description": "Standardized evaluation benchmark dataset assessing tamil grammar agreement & syntax in low-resource setups.",
+  "language": "tamil",
+  "category": "grammar",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'அவன்' in Tamil: 'அவன் ______.' (Context: he came - masculine singular and verb base 'சாப்பிடு')",
+      "options": [
+        "சாப்பிடுவான்",
+        "சாப்பிடுவேன்",
+        "சாப்பிட்டான்",
+        "சாப்பிட்டான்്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Tamil grammar, the pronoun 'அவன்' matches with the past tense verb form 'சாப்பிட்டான்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'அவள்' in Tamil: 'அவள் ______.' (Context: she came - feminine singular and verb base 'சாப்பிடு')",
+      "options": [
+        "சாப்பிடுவான்",
+        "சாப்பிடுவேன்",
+        "சாப்பிட்டான்",
+        "சாப்பிட்டான்്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Tamil grammar, the pronoun 'அவள்' matches with the past tense verb form 'சாப்பிட்டான்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'அவர்கள்' in Tamil: 'அவர்கள் ______.' (Context: they came - plural/respectful and verb base 'சாப்பிடு')",
+      "options": [
+        "சாப்பிடுவான்",
+        "சாப்பிடுவேன்",
+        "சாப்பிட்டான்",
+        "சாப்பிட்டான்്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Tamil grammar, the pronoun 'அவர்கள்' matches with the past tense verb form 'சாப்பிட்டான்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'அவன்' in Tamil: 'அவன் ______.' (Context: he came - masculine singular and verb base 'செல்')",
+      "options": [
+        "சென்றான்",
+        "சென்றான்്",
+        "செல்வான்",
+        "செல்வேன்"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Tamil grammar, the pronoun 'அவன்' matches with the past tense verb form 'சென்றான்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'அவள்' in Tamil: 'அவள் ______.' (Context: she came - feminine singular and verb base 'செல்')",
+      "options": [
+        "சென்றான்",
+        "சென்றான்്",
+        "செல்வான்",
+        "செல்வேன்"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Tamil grammar, the pronoun 'அவள்' matches with the past tense verb form 'சென்றான்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'அவர்கள்' in Tamil: 'அவர்கள் ______.' (Context: they came - plural/respectful and verb base 'செல்')",
+      "options": [
+        "சென்றான்",
+        "சென்றான்്",
+        "செல்வான்",
+        "செல்வேன்"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Tamil grammar, the pronoun 'அவர்கள்' matches with the past tense verb form 'சென்றான்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'அவன்' in Tamil: 'அவன் ______.' (Context: he came - masculine singular and verb base 'படி')",
+      "options": [
+        "படித்தான்",
+        "படித்தான்്",
+        "படிப்பான்",
+        "படிப்பேன்"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Tamil grammar, the pronoun 'அவன்' matches with the past tense verb form 'படித்தான்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'அவள்' in Tamil: 'அவள் ______.' (Context: she came - feminine singular and verb base 'படி')",
+      "options": [
+        "படித்தான்",
+        "படித்தான்്",
+        "படிப்பான்",
+        "படிப்பேன்"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Tamil grammar, the pronoun 'அவள்' matches with the past tense verb form 'படித்தான்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'அவர்கள்' in Tamil: 'அவர்கள் ______.' (Context: they came - plural/respectful and verb base 'படி')",
+      "options": [
+        "படித்தான்",
+        "படித்தான்്",
+        "படிப்பான்",
+        "படிப்பேன்"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Tamil grammar, the pronoun 'அவர்கள்' matches with the past tense verb form 'படித்தான்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'அவன்' in Tamil: 'அவன் ______.' (Context: he came - masculine singular and verb base 'சாப்பிடு')",
+      "options": [
+        "சாப்பிடுவான்",
+        "சாப்பிடுவேன்",
+        "சாப்பிட்டான்",
+        "சாப்பிட்டான்്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Tamil grammar, the pronoun 'அவன்' matches with the past tense verb form 'சாப்பிட்டான்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'அவள்' in Tamil: 'அவள் ______.' (Context: she came - feminine singular and verb base 'சாப்பிடு')",
+      "options": [
+        "சாப்பிடுவான்",
+        "சாப்பிடுவேன்",
+        "சாப்பிட்டான்",
+        "சாப்பிட்டான்്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Tamil grammar, the pronoun 'அவள்' matches with the past tense verb form 'சாப்பிட்டான்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'அவர்கள்' in Tamil: 'அவர்கள் ______.' (Context: they came - plural/respectful and verb base 'சாப்பிடு')",
+      "options": [
+        "சாப்பிடுவான்",
+        "சாப்பிடுவேன்",
+        "சாப்பிட்டான்",
+        "சாப்பிட்டான்്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Tamil grammar, the pronoun 'அவர்கள்' matches with the past tense verb form 'சாப்பிட்டான்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'அவன்' in Tamil: 'அவன் ______.' (Context: he came - masculine singular and verb base 'செல்')",
+      "options": [
+        "சென்றான்",
+        "சென்றான்്",
+        "செல்வான்",
+        "செல்வேன்"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Tamil grammar, the pronoun 'அவன்' matches with the past tense verb form 'சென்றான்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'அவள்' in Tamil: 'அவள் ______.' (Context: she came - feminine singular and verb base 'செல்')",
+      "options": [
+        "சென்றான்",
+        "சென்றான்്",
+        "செல்வான்",
+        "செல்வேன்"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Tamil grammar, the pronoun 'அவள்' matches with the past tense verb form 'சென்றான்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'அவர்கள்' in Tamil: 'அவர்கள் ______.' (Context: they came - plural/respectful and verb base 'செல்')",
+      "options": [
+        "சென்றான்",
+        "சென்றான்്",
+        "செல்வான்",
+        "செல்வேன்"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Tamil grammar, the pronoun 'அவர்கள்' matches with the past tense verb form 'சென்றான்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'அவன்' in Tamil: 'அவன் ______.' (Context: he came - masculine singular and verb base 'படி')",
+      "options": [
+        "படித்தான்",
+        "படித்தான்്",
+        "படிப்பான்",
+        "படிப்பேன்"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Tamil grammar, the pronoun 'அவன்' matches with the past tense verb form 'படித்தான்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'அவள்' in Tamil: 'அவள் ______.' (Context: she came - feminine singular and verb base 'படி')",
+      "options": [
+        "படித்தான்",
+        "படித்தான்്",
+        "படிப்பான்",
+        "படிப்பேன்"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Tamil grammar, the pronoun 'அவள்' matches with the past tense verb form 'படித்தான்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'அவர்கள்' in Tamil: 'அவர்கள் ______.' (Context: they came - plural/respectful and verb base 'படி')",
+      "options": [
+        "படித்தான்",
+        "படித்தான்്",
+        "படிப்பான்",
+        "படிப்பேன்"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Tamil grammar, the pronoun 'அவர்கள்' matches with the past tense verb form 'படித்தான்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'அவன்' in Tamil: 'அவன் ______.' (Context: he came - masculine singular and verb base 'சாப்பிடு')",
+      "options": [
+        "சாப்பிடுவான்",
+        "சாப்பிடுவேன்",
+        "சாப்பிட்டான்",
+        "சாப்பிட்டான்്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Tamil grammar, the pronoun 'அவன்' matches with the past tense verb form 'சாப்பிட்டான்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'அவள்' in Tamil: 'அவள் ______.' (Context: she came - feminine singular and verb base 'சாப்பிடு')",
+      "options": [
+        "சாப்பிடுவான்",
+        "சாப்பிடுவேன்",
+        "சாப்பிட்டான்",
+        "சாப்பிட்டான்്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Tamil grammar, the pronoun 'அவள்' matches with the past tense verb form 'சாப்பிட்டான்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'அவர்கள்' in Tamil: 'அவர்கள் ______.' (Context: they came - plural/respectful and verb base 'சாப்பிடு')",
+      "options": [
+        "சாப்பிடுவான்",
+        "சாப்பிடுவேன்",
+        "சாப்பிட்டான்",
+        "சாப்பிட்டான்്"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In Tamil grammar, the pronoun 'அவர்கள்' matches with the past tense verb form 'சாப்பிட்டான்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'அவன்' in Tamil: 'அவன் ______.' (Context: he came - masculine singular and verb base 'செல்')",
+      "options": [
+        "சென்றான்",
+        "சென்றான்്",
+        "செல்வான்",
+        "செல்வேன்"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Tamil grammar, the pronoun 'அவன்' matches with the past tense verb form 'சென்றான்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'அவள்' in Tamil: 'அவள் ______.' (Context: she came - feminine singular and verb base 'செல்')",
+      "options": [
+        "சென்றான்",
+        "சென்றான்്",
+        "செல்வான்",
+        "செல்வேன்"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Tamil grammar, the pronoun 'அவள்' matches with the past tense verb form 'சென்றான்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'அவர்கள்' in Tamil: 'அவர்கள் ______.' (Context: they came - plural/respectful and verb base 'செல்')",
+      "options": [
+        "சென்றான்",
+        "சென்றான்്",
+        "செல்வான்",
+        "செல்வேன்"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Tamil grammar, the pronoun 'அவர்கள்' matches with the past tense verb form 'சென்றான்'.",
+      "language": "tamil"
+    },
+    {
+      "type": "mcq",
+      "questionText": "Identify the correct verb agreement for the pronoun 'அவன்' in Tamil: 'அவன் ______.' (Context: he came - masculine singular and verb base 'படி')",
+      "options": [
+        "படித்தான்",
+        "படித்தான்്",
+        "படிப்பான்",
+        "படிப்பேன்"
+      ],
+      "correctAnswer": "A",
+      "explanation": "In Tamil grammar, the pronoun 'அவன்' matches with the past tense verb form 'படித்தான்'.",
+      "language": "tamil"
+    }
+  ]
+}
