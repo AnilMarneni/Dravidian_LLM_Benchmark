@@ -50,92 +50,17 @@ IndicParam-Eval translates research methodologies into a scalable SaaS product. 
 
 ## 4. System Architecture Diagrams
 
-### 1. High-Level System Architecture
-```mermaid
-graph TD
-    Client["React Frontend SPA (Port 3000)"] -->|HTTP / JWT Auth| Express["Express.js API Gateway (Port 5000)"]
-    Express -->|Read/Write Metadata| Mongo[("MongoDB (Port 27019)")]
-    Express -->|Enqueue Job| Redis[("Redis Cache / Queue (Port 6379)")]
-    NodeWorker["BullMQ Worker (worker.js)"] -->|Poll Jobs| Redis
-    NodeWorker -->|Single Eval API Call| FastAPI["FastAPI AI Microservice (Port 8000)"]
-    FastAPI -->|Extract Pages & Text| PyPDF["pypdf Data Engine"]
-    FastAPI -->|LLM Inference APIs| LLM["Proprietary / Simulated Models"]
-    NodeWorker -->|Write Scoring Results| Mongo
-    
-    style Client fill:#090520,stroke:#8b5cf6,stroke-width:2px,color:#fff
-    style Express fill:#090520,stroke:#8b5cf6,stroke-width:2px,color:#fff
-    style Mongo fill:#030014,stroke:#10b981,stroke-width:2px,color:#fff
-    style Redis fill:#030014,stroke:#ec4899,stroke-width:2px,color:#fff
-    style NodeWorker fill:#090520,stroke:#8b5cf6,stroke-width:2px,color:#fff
-    style FastAPI fill:#090520,stroke:#ec4899,stroke-width:2px,color:#fff
-```
+### 1. High-Level Platform Architecture
+![High-Level Platform Architecture](./screenshots/architecture-overview.png)
 
-### 2. Async Benchmark Execution Lifecycle
-```mermaid
-sequenceDiagram
-    autonumber
-    actor User as QA Analyst
-    participant FE as React SPA
-    participant BE as Express Gateway
-    participant DB as MongoDB
-    participant RD as Redis/BullMQ
-    participant WK as Node Worker
-    participant AI as FastAPI Service
+### 2. Redis + BullMQ Async Queue Architecture
+![Redis/BullMQ Async Queue Architecture](./screenshots/redis-queue-architecture.png)
 
-    User->>FE: Trigger Benchmark Run
-    FE->>BE: POST /api/runs (datasetId, models)
-    BE->>DB: Create Run (status: "pending")
-    BE->>RD: Enqueue Evaluation Job (runId)
-    BE-->>FE: 201 Created (Immediate Response)
-    Note over FE,BE: Event Loop unblocked; Gateway responsive.
+### 3. OCR + AI Ingestion Pipeline
+![OCR + AI Ingestion Pipeline](./screenshots/ocr-pipeline.png)
 
-    RD->>WK: Pull "benchmark-run" Job
-    WK->>DB: Update Run status to "running"
-    loop Each Question & Model combination
-        WK->>AI: POST /api/evaluate/single
-        AI->>AI: Localize Prompt Template
-        AI->>AI: LLM Inference API Call
-        AI->>AI: Parse Answer via RegEx
-        AI-->>WK: Return results (isCorrect, latency, tokens)
-        WK->>DB: Write details log & update progress.completed
-        FE->>BE: Poll Progress (GET /api/runs/:id)
-        BE-->>FE: Return progress % & logs
-    end
-    WK->>DB: Compile average accuracy & status: "completed"
-```
-
-### 3. OCR Dataset Ingestion Pipeline
-```mermaid
-graph LR
-    User["QA Analyst"] -->|Upload PDF| FE["React SPA"]
-    FE -->|POST /api/ocr/parse-pdf| FastAPI["FastAPI Service"]
-    FastAPI -->|Read PDF Page Text| PyPDF["pypdf Reader"]
-    PyPDF -->|Messy Raw Indic Text| Gemini["Gemini 1.5 Flash (Structured Prompt)"]
-    Gemini -->|Strict JSON Schema validation| JSON["Validated MCQ Array"]
-    JSON -->|API Response| FE
-    FE -->|Manually Edit / Verify Card UI| User
-    User -->|POST /api/datasets/:id/questions/bulk| BE["Express Gateway"]
-    BE -->|Question.insertMany()| Mongo[("MongoDB")]
-    
-    style FE fill:#090520,stroke:#8b5cf6,stroke-width:1px,color:#fff
-    style BE fill:#090520,stroke:#8b5cf6,stroke-width:1px,color:#fff
-    style Mongo fill:#030014,stroke:#10b981,stroke-width:1px,color:#fff
-    style FastAPI fill:#090520,stroke:#ec4899,stroke-width:1px,color:#fff
-```
-
-### 4. Redis Queue Topology & Heartbeat
-```mermaid
-graph TD
-    BE["Express Controller"] -->|addEvaluationJob| JobProducer["evaluationQueue.js (BullMQ Queue)"]
-    JobProducer -->|Push JSON Job| Redis[("Redis Queue (Port 6379)")]
-    Redis -->|Attempts: 3 with Exp Backoff| JobConsumer["worker.js (BullMQ Worker)"]
-    JobConsumer -->|Lock renewal / heartbeat| Redis
-    JobConsumer -->|Process Single Question| FastAPI["FastAPI Service"]
-    
-    style Redis fill:#030014,stroke:#ec4899,stroke-width:2px,color:#fff
-    style JobProducer fill:#090520,stroke:#8b5cf6,stroke-width:1px,color:#fff
-    style JobConsumer fill:#090520,stroke:#8b5cf6,stroke-width:1px,color:#fff
-```
+### 4. Benchmark Execution & Evaluation Flow
+![Benchmark Execution & Evaluation Flow](./screenshots/benchmark-flow.png)
 
 ---
 
