@@ -34,7 +34,7 @@ services:
       - MONGODB_URI=mongodb://mongodb:27017/indicparam
       - REDIS_URL=redis://redis:6379
       - FASTAPI_SERVICE_URL=http://ai-service:8000
-      - JWT_SECRET=supersecretkeyreplaceinproduction_indicparam_2026
+      - JWT_SECRET=${JWT_SECRET:-changeme}
       - NODE_ENV=development
     depends_on:
       - mongodb
@@ -52,8 +52,8 @@ services:
       - "8000:8000"
     environment:
       - PORT=8000
-      - OPENAI_API_KEY=${OPENAI_API_KEY}
-      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-changeme}
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-changeme}
       - NODE_ENV=development
     networks:
       - indicparam-network
