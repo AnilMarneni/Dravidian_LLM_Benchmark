@@ -1,0 +1,432 @@
+{
+ "name": "Kannada MILU — Health & Medicine",
+ "description": "Real benchmark MCQ from AI4Bharat MILU-1.5 (Kannada, validation split), Health & Medicine domain. Original question/options/answer unmodified.",
+ "language": "kannada",
+ "category": "health-medicine",
+ "difficulty": "medium",
+ "source": "AI4Bharat MILU-1.5 (validation split)",
+ "sourceUrl": "https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+ "license": "CC-BY-4.0",
+ "questions": [
+  {
+   "type": "mcq",
+   "questionText": "ಕೆಳಗಿನ ನಾಲ್ಕು ಪದಗಳಲ್ಲಿ ಮೂರು ಒಂದೇ ರೀತಿಯವು ಮತ್ತು ಒಂದು ಗುಂಪನ್ನು ರಚಿಸುತ್ತವೆ. ಯಾವುದು ಆ ಗುಂಪಿಗೆ ಸೇರದು?",
+   "options": [
+    "ಚೀಸ್",
+    "ಹಾಲು",
+    "ಮೊಸರು",
+    "ತೊಳೆದೇನು"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "‘ಕಾರ್ಡಿಯಾಲಜಿಸ್ಟ್’ ‘ಹೃದಯ’ಕ್ಕೆ ಸಂಬಂಧಿಸಿದಂತೆ, ‘ಚಿರೋಪ್ರಾಕ್ಟರ್’ ‘________’ ಗೆ ಸಂಬಂಧಿಸಿದೆ.",
+   "options": [
+    "ಚರ್ಮ",
+    "ಮೇಲುಮಟ್ಟ",
+    "ಪಾದ",
+    "ಸಂಧಿಗಳು"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಮನೆ ಊಟವನ್ನು ತಿನ್ನುವುದು ಯಾವಾಗಲೂ ಉತ್ತಮ ಆಯ್ಕೆಯಾಗಿದೆ ಏಕೆಂದರೆ ಹೋಟೆಲ್ ಆಹಾರವು",
+   "options": [
+    "ತುಂಬಾ ದುಬಾರಿ",
+    "ಅನಾರೋಗ್ಯಕರ ಮತ್ತು ತುಂಬಾ ಕಾರವಾಗಿರುತ್ತದೆ",
+    "ರುಚಿಕರ ಮತ್ತು ಪೋಷಕಾಂಶಗಳಿಂದ ತುಂಬಿರುತ್ತದೆ",
+    "ಮೇಲಿನ ಎಲ್ಲವು"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಮುಖದ ಪಾರ್ಶ್ವಘಾತವನ್ನು ಇನ್ನೊಂದು ಹೆಸರಿನಿಂದ ಕರೆಯಲಾಗುತ್ತದೆ,",
+   "options": [
+    "ಎರ್ಬ್ ಪಾರ್ಶ್ವಘಾತ",
+    "ಕ್ಲಂಪ್ಕೆ ಪಾರ್ಶ್ವಘಾತ",
+    "ಬೆಲ್ ಪಾರ್ಶ್ವಘಾತ",
+    "ಬ್ರಾಕಿಯಲ್ ಪಾರ್ಶ್ವಘಾತ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಹೃದಯದ ಪೇಸ್ಮೇಕರ್ ಅನ್ನು ಯಾವುದು ಗುರುತಿಸುತ್ತದೆ?",
+   "options": [
+    "ಆರ್ಟಾದ ಬೊಟ್ಟು",
+    "ಬಂಡಲ್ ಆಫ್ ಹಿಸ್",
+    "ಎವಿ ನೋಡ್",
+    "ಎಸ್‌ಎ ನೋಡ್"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ವ್ಯಾಪಾರಿಕ ಶೀತಲಗೃಹದಲ್ಲಿ ಬೆಣ್ಣೆಯನ್ನು ಯಾವ ತಾಪಮಾನದಲ್ಲಿ ಸಂಗ್ರಹಿಸಲಾಗುತ್ತದೆ?",
+   "options": [
+    "0°C",
+    "-20°C",
+    "4°C",
+    "-4°C"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಕೆಳಗಿನ ಹೇಳಿಕೆಗಳಲ್ಲಿ ಯಾವುದು ಬೇಕಿಂಗ್ ಪೌಡರ್ ಕುರಿತು ಸರಿಯಲ್ಲ?",
+   "options": [
+    "ಇದು ಒಂದು ಮಿಶ್ರಣ",
+    "ಇದು ತೇವ ಮಿಶ್ರಣದಲ್ಲಿ ಬಬ್ಲ್ಸ್ ಅನ್ನು ರಚಿಸುತ್ತದೆ",
+    "ಇದು ಈಸ್ಟ್ ಬದಲು ಬಳಸಬಹುದು",
+    "ಇದು ಸೋಡಿಯಂ ಬೈಕಾರ್ಬೊನೇಟ್ ಅನ್ನು ಹೊಂದಿಲ್ಲ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಭಾರತದಲ್ಲಿ ಮಾರಾಟವಾಗುವ ಎಲ್ಲಾ ಸಂಸ್ಕರಿತ ಹಣ್ಣು ಉತ್ಪನ್ನಗಳ ಮೇಲೆ ಕಂಡುಬರುವ ಕಡ್ಡಾಯ ಗುರುತು ಯಾವುದು? ಉದಾಹರಣೆಗೆ ಪ್ಯಾಕೇಜ್ ಮಾಡಲಾದ ಹಣ್ಣು ಪಾನೀಯಗಳು, ಹಣ್ಣು-ಜಾಮ್‌ಗಳು, ಕ್ರಷ್‌ಗಳು ಮತ್ತು ಸ್ಕ್ವಾಶ್‌ಗಳು, ಉಪ್ಪಿನಕಾಯಿ, ಒಣಗಿಸಿದ ಹಣ್ಣು ಉತ್ಪನ್ನಗಳು, ಮತ್ತು ಹಣ್ಣು ಎಕ್ಸ್‌ಟ್ರಾಕ್ಟ್‌ಗಳು - 2006ರ ಆಹಾರ ಸುರಕ್ಷತೆ ಮತ್ತು ಮಾನದಂಡ ಕಾಯ್ದೆಯ ಪ್ರಕಾರ.",
+   "options": [
+    "ಎಫ್‌ಪಿಒ",
+    "ಬಿಇಇ ಸ್ಟಾರ್ ರೇಟಿಂಗ್",
+    "ಹಾಲ್‌ಮಾರ್ಕ್",
+    "ಐಎಸ್‌ಐ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಡಿಸೆಂಬರ್ 2019ರಲ್ಲಿ ಭಾರತೀಯ ಫಾರ್ಮಕೋಪಿಯಾ ಅನ್ನು ಗುರುತಿಸಿದ ಮೊದಲ ದೇಶ ಯಾವುದು?",
+   "options": [
+    "ರಷ್ಯಾ",
+    "ಬಾಂಗ್ಲಾದೇಶ",
+    "ಭೂತಾನ್",
+    "ಅಫ್ಘಾನಿಸ್ತಾನ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ರಕ್ತದಲ್ಲಿ ಕೆಳಗಿನ ಯಾವದಾದರೂ ಒಂದು ಅತಿಯಾದ ಪ್ರಮಾಣದಲ್ಲಿ ಇರುವುದರಿಂದ “ನೀಲಿ ಶಿಶು ಸಿಂಡ್ರೋಮ್” ರೋಗ ಉಂಟಾಗುತ್ತದೆ?",
+   "options": [
+    "ಐರನ್",
+    "ಸೀಸ",
+    "ಮೆಥೆಮೋಗ್ಲೋಬಿನ್",
+    "ನೈಟ್ರೇಟ್"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಲಚಾ ಮತ್ತು ಗುಚಿ ಯಾವ ಮಸಾಲೆಯ ರೂಪಗಳು, ಇದು ಕಾಶ್ಮೀರಿ ಪಾಕಶೈಲಿಯ ಪ್ರಮುಖ ಘಟಕವಾಗಿದೆ?",
+   "options": [
+    "ಏಲಕ್ಕಿ",
+    "ಕುಂಕುಮ",
+    "ದಾಲ್ಚಿನ್ನಿ",
+    "ಅರಿಶಿನ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಹೆಚ್ಚಿನ ತೈಲಗಳಿಂದ ವನಸ್ಪತಿ ತುಪ್ಪ ತಯಾರಿಕೆಯಲ್ಲಿ ಯಾವ ಅನಿಲವನ್ನು ಬಳಸಲಾಗುತ್ತದೆ?",
+   "options": [
+    "ಆಮ್ಲಜನಕ",
+    "ಹೈಡ್ರೋಜನ್",
+    "ನೈಟ್ರೋಜನ್",
+    "ಆರ್ಗಾನ್"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಕಣ್ಣು ದಾನದಲ್ಲಿ, ದಾನಿಯ ಕಣ್ಣಿನ ಯಾವ ಭಾಗವನ್ನು ಬಳಸಲಾಗುತ್ತದೆ?",
+   "options": [
+    "ಐರಿಸ್",
+    "ಲೆನ್ಸ್",
+    "ರೆಟಿನಾ",
+    "ಕಾರ್ನಿಯಾ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಇಂಡೋನೇಷ್ಯಾದಲ್ಲಿ ವ್ಯಾಪಕವಾಗಿ ಸೇವಿಸಲ್ಪಡುವ ಪರಂಪರಾಗತ ಫರ್ಮೆಂಟೆಡ್ ಆಹಾರವಾದ ಟೆಂಪೆಹ್ ಅನ್ನು ಸ್ಟಾರ್ಟರ್ ಕಲ್ಚರ್ ಆಗಿ ______ ಪ್ರಜಾತಿಯ ಬಳಸಿ ಫರ್ಮೆಂಟ್ ಮಾಡಲಾಗುತ್ತದೆ.",
+   "options": [
+    "ಲ್ಯಾಕ್ಟೋಬ್ಯಾಸಿಲಸ್",
+    "ಪೆನಿಸಿಲಿಯಮ್",
+    "ಅಸ್ಪರ್ಜಿಲ್ಲಸ್",
+    "ರೈಜೋಪಸ್"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಮೌಸಮಿ ಮತ್ತು ಅಸಂಕ್ರಾಮಕ ರೋಗಗಳ ಮೇಲ್ವಿಚಾರಣೆಗಾಗಿ ಹಾಗೂ ನಿರ್ದಿಷ್ಟ ಪ್ರದೇಶಗಳಲ್ಲಿ ಕಂಡುಬರುವ ರೋಗಗಳ ಪ್ರವೃತ್ತಿಗಳನ್ನು ಗಮನಿಸಲು ರಾಜಸ್ಥಾನ ಸರ್ಕಾರವು ಯಾವ ಸಾಫ್ಟ್‌ವೇರ್ ಅನ್ನು ಪ್ರಾರಂಭಿಸಿದೆ?",
+   "options": [
+    "ಉಪಚಾರ",
+    "ಕ್ಯೂರ್",
+    "ನಿದಾನ",
+    "ಸೇಹತ್"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಸ್ಕರ್ವಿ ಎಂಬ ರೋಗವು ತೀವ್ರ ಮತ್ತು ದೀರ್ಘಕಾಲದ ಕೊರತೆಯಿಂದ ಉಂಟಾಗುತ್ತದೆ:",
+   "options": [
+    "ವಿಟಮಿನ್ K",
+    "ವಿಟಮಿನ್ A",
+    "ವಿಟಮಿನ್ C",
+    "ವಿಟಮಿನ್ B"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಯಾವ ರಾಜ್ಯ ಸರ್ಕಾರವು ರಾಜ್ಯದಾದ್ಯಂತ ಎಲೆಕ್ಟ್ರಾನಿಕ್ ಸಿಗರೇಟುಗಳ ತಯಾರಿಕೆ ಮತ್ತು ಮಾರಾಟ-ಖರೀದಿಗೆ ಸಂಪೂರ್ಣ ನಿಷೇಧವನ್ನು ವಿಧಿಸಿದೆ?",
+   "options": [
+    "ಮಧ್ಯಪ್ರದೇಶ",
+    "ರಾಜಸ್ಥಾನ",
+    "ಉತ್ತರ ಪ್ರದೇಶ",
+    "ಬಿಹಾರ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "‘ಡೆಂಗ್ಯೂ’ ಜ್ವರದ ಸಮಯದಲ್ಲಿ ದೇಹದಲ್ಲಿ ಯಾವವು ಕೊರತೆಯಲ್ಲಿರುತ್ತವೆ?",
+   "options": [
+    "ಹೆಮೋಗ್ಲೋಬಿನ್",
+    "ಸಕ್ಕರೆ",
+    "ಪ್ಲೇಟ್‌ಲೆಟ್ಸ್",
+    "ನೀರು"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ನೆಫ್ರಾಲಜಿ ಅಧ್ಯಯನವು ಯಾವದನ್ನು ಹೊಂದಿದೆ?",
+   "options": [
+    "ಮೂಳೆ",
+    "ಮೂತ್ರಪಿಂಡ",
+    "ಕಲ್ಲು",
+    "ಹೃದಯ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಈ ರೋಗಗಳಲ್ಲಿ ಯಾವುದು ವೈರಸ್‌ನಿಂದ ಉಂಟಾಗುತ್ತದೆ?",
+   "options": [
+    "ಡಿಫ್ತೀರಿಯಾ",
+    "ಕ್ಷಯರೋಗ",
+    "ಟೈಫಾಯ್ಡ್",
+    "ಮೀಸಲ್ಸ್"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ತರಕಾರಿ ಎಣ್ಣೆಗಳಿಂದ ವನಸ್ಪತಿ ತುಪ್ಪವನ್ನು ತಯಾರಿಸುವಾಗ, ಕೆಳಗಿನ ಯಾವ ಅನಿಲವನ್ನು ಬಳಸಲಾಗುತ್ತದೆ?",
+   "options": [
+    "ನೈಟ್ರೋಜನ್",
+    "ಕಾರ್ಬನ್ ಡೈಆಕ್ಸೈಡ್",
+    "ಹೈಡ್ರೋಜನ್",
+    "ನಿಯೋನ್"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಕೆಳಗಿನ ಯಾವ ವಿಧಾನವು ಕಬ್ಬಿಣದ ಫ್ರೈಯಿಂಗ್ ಪ್ಯಾನ್‌ ಅನ್ನು ಕಂದಕವಾಗುವುದನ್ನು ತಡೆಯಲು ಸೂಕ್ತವಾಗಿದೆ?",
+   "options": [
+    "ಗ್ರೀಸ್ ಅನ್ನು ಹಚ್ಚುವುದು",
+    "ಬಣ್ಣವನ್ನು ಹಚ್ಚುವುದು",
+    "ಜಿಂಕ್ ಲೇಪನವನ್ನು ಹಚ್ಚುವುದು",
+    "ಮೇಲಿನ ಎಲ್ಲಾ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಬ್ಯಾಸಿಲಸ್ ಸೆರಿಯಸ್ ಆಹಾರ ವಿಷಬಾಧೆ ಸಾಮಾನ್ಯವಾಗಿ ಯಾವ ಆಹಾರ ಸೇವನೆಯೊಂದಿಗೆ ಸಂಬಂಧಿಸಿದೆ:",
+   "options": [
+    "ಫ್ರೈಡ್ ರೈಸ್",
+    "ಹಸಿರು ಬೀನ್ಸ್",
+    "ಬಾಟಲ್ ಹನಿ",
+    "ಬೇಕ್ಡ್ ಆಲೂಗಡ್ಡೆ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಕೆಳಗಿನ ಪ್ರಶ್ನೆಯಲ್ಲಿ, ನೀಡಿದ ಪರ್ಯಾಯಗಳಿಂದ ಸಂಬಂಧಿತ ಪದವನ್ನು ಆಯ್ಕೆಮಾಡಿ. ಈರುಳ್ಳಿ : ತರಕಾರಿ ∷ ಸೇಬು : ?",
+   "options": [
+    "ಹಣ್ಣು",
+    "ಕೆಂಪು",
+    "ಮೂಲ",
+    "ಗೋಳ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "(a) WHO ಪ್ರಕಾರ: ಆರೋಗ್ಯವು ಸಂಪೂರ್ಣ ದೈಹಿಕ, ಮಾನಸಿಕ ಮತ್ತು ಸಾಮಾಜಿಕ ಕ್ಷೇಮದ ಸ್ಥಿತಿ ಮತ್ತು ಕೇವಲ ರೋಗ ಅಥವಾ ದೌರ್ಬಲ್ಯದ ಅಸಮರ್ಪಕತೆಯಲ್ಲ. (b) ಮಹಾತ್ಮ ಗಾಂಧಿಯವರ ಪ್ರಕಾರ ದೈಹಿಕ ಸುಲಭತೆ ಆರೋಗ್ಯ. (c) ಪಾಲ್ ರಸೆಲ್ ಪ್ರಕಾರ, 'ಭೂಮಿಯ ಮೇಲೆ ರೋಗದಷ್ಟು ಅಂತರರಾಷ್ಟ್ರೀಯವಾದುದು ಮತ್ತಾವುದೂ ಇಲ್ಲ.' ಮೇಲ್ಕಂಡವುಗಳಲ್ಲಿ ಯಾವುದು/ಯಾವುವು ಸರಿಯಾಗಿವೆ?",
+   "options": [
+    "ಕೇವಲ (a)",
+    "ಕೇವಲ (c)",
+    "(a), (b) ಮತ್ತು (c)",
+    "ಮೇಲಿನವುಗಳಲ್ಲಿ ಯಾವುದೂ ಅಲ್ಲ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2020 ಜನವರಿಯಲ್ಲಿ ಹೂಡಿಕೆದಾರರನ್ನು ಆಕರ್ಷಿಸಲು ಮೊದಲ ಬಾರಿಗೆ ಆಹಾರ ಸಂಸ್ಕರಣೆ ಶೃಂಗಸಭೆಯನ್ನು ಆಯೋಜಿಸಿದ ರಾಜ್ಯ/ಕೇಂದ್ರಾಡಳಿತ ಪ್ರದೇಶ ಯಾವುದು?",
+   "options": [
+    "ಜಮ್ಮು ಮತ್ತು ಕಾಶ್ಮೀರ",
+    "ಗೋವಾ",
+    "ಲಡಾಖ್",
+    "ಸಿಕ್ಕಿಂ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಹಿಟ್ಟು ಬ್ರೆಡ್‌ಗೆ ಸಂಬಂಧಿಸಿದಂತೆ, ಮಣ್ಣು ಯಾವುದಕ್ಕೆ ಸಂಬಂಧಿಸಿದೆ:",
+   "options": [
+    "ಮಡಕೆ",
+    "ತೇವ",
+    "ಗೋಳಾಕಾರದ",
+    "ಕಂದು"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಹಾಲಿನ ಸಾಪೇಕ್ಷ ಸಾಂದ್ರತೆಯನ್ನು ಅಳೆಯುವ ಮೂಲಕ ಹಾಲಿನ ಶುದ್ಧತೆಯನ್ನು ಪರಿಶೀಲಿಸಲು ಕೆಳಗಿನ ಯಾವ ಸಾಧನವನ್ನು ಬಳಸಲಾಗುತ್ತದೆ?",
+   "options": [
+    "ಲ್ಯಾಕ್ಟೋಮೀಟರ್",
+    "ಓಡೋಮೀಟರ್",
+    "ಬ್ಯಾರೋಮೀಟರ್",
+    "ಸ್ಫಿಯರೋಮೀಟರ್"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಪ್ರಾಣಿಗಳಲ್ಲಿ ಮಸ್ತೈಟಿಸ್ ಉಂಟಾಗುವ ಕಾರಣವೇನು?",
+   "options": [
+    "ವೈರಸ್ ಮತ್ತು ಹುಳುಗಳು",
+    "ಹುಳುಗಳು",
+    "ಬ್ಯಾಕ್ಟೀರಿಯಾ ಮತ್ತು ವೈರಸ್",
+    "ಫಂಗಿ ಮತ್ತು ಒಣ ಕೈಯಿಂದ ಹಾಲು ಹಿಚ್ಚುವುದು"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ವಲ್ಸೆಲ್ಲಮ್ ಫೋರ್ಸೆಪ್ ಅನ್ನು _______ ಹಿಡಿಯಲು ಬಳಸಲಾಗುತ್ತದೆ.",
+   "options": [
+    "ಪೆರಿನಿಯಮ್",
+    "ಭ್ರೂಣದ ತಲೆ",
+    "ಗರ್ಭಾಶಯದ ಬಾಯಿ",
+    "ಲ್ಯಾಬಿಯಮ್"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Health & Medicine; subject=Health and Medicine"
+  }
+ ]
+}

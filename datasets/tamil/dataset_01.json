@@ -1,0 +1,432 @@
+{
+ "name": "Tamil MILU — Arts & Humanities",
+ "description": "Real benchmark MCQ from AI4Bharat MILU-1.5 (Tamil, validation split), Arts & Humanities domain. Original question/options/answer unmodified.",
+ "language": "tamil",
+ "category": "arts-humanities",
+ "difficulty": "medium",
+ "source": "AI4Bharat MILU-1.5 (validation split)",
+ "sourceUrl": "https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+ "license": "CC-BY-4.0",
+ "questions": [
+  {
+   "type": "mcq",
+   "questionText": "ஆஸ்கர் வைல்டின் 'தி மாடல் மில்லியனேர்' கதையில் ஆலன் டிரெவர் சில நிமிடங்களுக்கு ஸ்டுடியோவை ஏன் விட்டு சென்றார்?",
+   "options": [
+    "அவருக்கு மற்றொரு சந்திப்பு இருந்தது",
+    "அவர் தனது மகனை பார்க்க சென்றார்",
+    "அவர் ஒரு ஃப்ரேம் தயாரிப்பவரை பார்க்க சென்றார்",
+    "அவர் ஒரு வாடிக்கையாளரை பார்க்க சென்றார்"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Arts & Humanities; subject=Literature and Linguistics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "எந்த இசைக்கலைஞர் அக்டோபர் 2017 இல் தேசிய ஒருமைப்பாட்டிற்கான இந்திரா காந்தி விருதை வென்றார்?",
+   "options": [
+    "டி. எம். கிருஷ்ணா",
+    "எம். எஸ். சுப்புலட்சுமி",
+    "ஏ. ஆர். ரஹ்மான்",
+    "அனைத்து விருப்பங்களும் சரியானவை"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Arts & Humanities; subject=Music and Performing Arts"
+  },
+  {
+   "type": "mcq",
+   "questionText": "வகுப்பு A வகை கூரை கற்கள் நீர் உறிஞ்சும் அளவு என்ன?:",
+   "options": [
+    "14% - 19%",
+    "4% - 9%",
+    "20% - 24%",
+    "26% - 29%"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Arts & Humanities; subject=Architecture and Design"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ராமகதையின் சிறப்பான பணிக்காக அறியப்பட்ட கிறிஸ்தவ குரு யார்?",
+   "options": [
+    "பிதா ஜே. ஹோஃப்மேன்",
+    "பிதா கமில் புல்கே",
+    "பிதா எப். ஹான்",
+    "பிதா கான்ஸ்டன்ஸ் லீவியன்ஸ்"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Arts & Humanities; subject=Religion and Spirituality"
+  },
+  {
+   "type": "mcq",
+   "questionText": "கீழ்க்கண்டவற்றில் எது ஒரு நல்ல கூரை கல்லின் பண்புகளிலிருந்து அல்ல?",
+   "options": [
+    "மாறுபட்ட அமைப்பு",
+    "நீடித்த தன்மை",
+    "வளிமண்டலத்திற்கும் ஈரத்திற்கும் எதிர்ப்பு",
+    "நீர் உறிஞ்சுதல் (15% க்கும் குறைவாக)"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Arts & Humanities; subject=Architecture and Design"
+  },
+  {
+   "type": "mcq",
+   "questionText": "அதிக ஒளிர்வைத் தடுக்க, எந்த வகையான விளக்கு திட்டம் பயன்படுத்தப்படுகிறது?",
+   "options": [
+    "நேரடி",
+    "மறைமுக",
+    "பொது",
+    "உள்ளூர்"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Arts & Humanities; subject=Architecture and Design"
+  },
+  {
+   "type": "mcq",
+   "questionText": "இந்தியாவின் முதல் டெக்னிகலர் திரைப்படம் எது?",
+   "options": [
+    "ராஜா ஹரிஷ்சந்திரா",
+    "மிர்சா கலிப்",
+    "ஜான்சி கி ராணி",
+    "முகலே அசாம்"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Arts & Humanities; subject=Arts and Culture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "எஃஎம் ஒளிபரப்பில் முன்கூட்டிய உச்சரிப்பு செய்யப்படுவது _________.",
+   "options": [
+    "சிக்னல்-இடையூறு விகிதத்தை மேம்படுத்த.",
+    "ஒளிபரப்புக்கு தேவையான மின்சாரத்தை குறைக்க.",
+    "வெளிப்பரப்பு அகலத்தைச் சிறப்பாக பயன்படுத்த.",
+    "உயர்ந்த அதிர்வெண்களில் சிக்னல்களை மாற்றம் செய்ய."
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Arts & Humanities; subject=Media and Communication"
+  },
+  {
+   "type": "mcq",
+   "questionText": "பஹமனி இராச்சியத்தின் முதல் தலைநகரம் எது?",
+   "options": [
+    "மைசூர்",
+    "நாசிக்",
+    "பிதார்",
+    "குல்பர்கா"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Arts & Humanities; subject=History"
+  },
+  {
+   "type": "mcq",
+   "questionText": "கஜேந்திர சவுகான் எந்த நிறுவனத்துடன் தொடர்புடையவர்?",
+   "options": [
+    "திரைப்பட மற்றும் தொலைக்காட்சி நிறுவனம்",
+    "சென்சார் வாரியம்",
+    "இஸ்ரோ",
+    "சிபிஐ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Arts & Humanities; subject=Media and Communication"
+  },
+  {
+   "type": "mcq",
+   "questionText": "இந்தியாவின் 'இரும்பு மனிதர்' என்று அழைக்கப்படுபவர் யார்?",
+   "options": [
+    "ஜவஹர்லால் நேரு",
+    "பகவத் சிங்",
+    "சர்தார் வல்லபாய் பட்டேல்",
+    "மகாத்மா காந்தி"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Arts & Humanities; subject=History"
+  },
+  {
+   "type": "mcq",
+   "questionText": "சூரியன் கோவில் ________ இல் அமைந்துள்ளது.",
+   "options": [
+    "ஹரித்வார்",
+    "விரிந்தாவன்",
+    "கன்னியாகுமரி",
+    "கோணார்க்"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Arts & Humanities; subject=Architecture and Design"
+  },
+  {
+   "type": "mcq",
+   "questionText": "புத்த மடத்தின் அமைப்பில் பங்காக இல்லாதது எது?",
+   "options": [
+    "ஹர்ணிகா",
+    "யஷ்டி",
+    "அண்டா",
+    "கோபுரம்"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Arts & Humanities; subject=Religion and Spirituality"
+  },
+  {
+   "type": "mcq",
+   "questionText": "கீழ்க்கண்ட சத்தீஸ்கர் கிளர்ச்சிகளில் எது 'பஸ்தார் சுதந்திரப் போராட்டம்' என்றும் அழைக்கப்படுகிறது?",
+   "options": [
+    "கோல் கிளர்ச்சி",
+    "லிங்ககிரி கிளர்ச்சி",
+    "தாராபூர் கிளர்ச்சி",
+    "பரல்கோட் கிளர்ச்சி"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Arts & Humanities; subject=History"
+  },
+  {
+   "type": "mcq",
+   "questionText": "அகில இந்திய தொழில்நுட்ப கல்வி கவுன்சில் (AICTE) சட்டம் பாராளுமன்றத்தில் நிறைவேற்றப்பட்டது ____________.",
+   "options": [
+    "1985",
+    "1988",
+    "1986",
+    "1987"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Arts & Humanities; subject=Education"
+  },
+  {
+   "type": "mcq",
+   "questionText": "மகாத்மா காந்தியின் தாய் ______________.",
+   "options": [
+    "கமலாபாய்",
+    "ஹீராபாய்",
+    "புத்லிபாய்",
+    "கஸ்தூர்பாய்"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Arts & Humanities; subject=History"
+  },
+  {
+   "type": "mcq",
+   "questionText": "_________ ஆணையத்தின் அறிக்கை 'கல்வி மற்றும் தேசிய முன்னேற்றம்' என்ற தலைப்பில் வெளியிடப்பட்டது.",
+   "options": [
+    "கோத்தாரி",
+    "முதலியார்",
+    "ராதாகிருஷ்ணன்",
+    "சம்பித்ரோடா"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Arts & Humanities; subject=Education"
+  },
+  {
+   "type": "mcq",
+   "questionText": "பெங்களூரு கெம்பேகவுடா சர்வதேச விமான நிலையத்தின் டெர்மினல் 2 எந்த மையக் கருத்தின் அடிப்படையில் அமைக்கப்பட்டுள்ளது?",
+   "options": [
+    "உள்ளூர் கலாச்சாரத்தை கொண்டாடுதல்",
+    "இந்திய வரலாறு",
+    "ஒரு டெர்மினலில் τουரிசம்",
+    "தோட்டத்தில் ஒரு டெர்மினல்"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Arts & Humanities; subject=Architecture and Design"
+  },
+  {
+   "type": "mcq",
+   "questionText": "பசிமேற்கத்திய பண்பாட்டு கருத்துக்கள், நம்பிக்கைகள் மற்றும் மனப்பாங்குகள், குறிப்பாக இயற்கை, முன்னேற்றம் மற்றும் அறிவியல் மற்றும் தொழில்நுட்பம் தொடர்பானவை, நவீன ______ வளர்ச்சிக்கு முக்கியமானவை ஆகும்.",
+   "options": [
+    "தொழிற்துறை நாகரிகம்",
+    "மத்தியகால நாகரிகம்",
+    "நவீன நாகரிகம்",
+    "விவசாய நாகரிகம்"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Arts & Humanities; subject=Arts and Culture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "வழிமுறைகள்: கொடுக்கப்பட்ட வாக்கியத்திற்குச் சமீபமான அர்த்தம் கொண்ட விருப்பத்தைத் தேர்ந்தெடுக்கவும். டினா மனிதர்களின் பரிணாம வளர்ச்சி குறித்து விசித்திரமான எண்ணங்களை கொண்டிருந்தாள்.",
+   "options": [
+    "டினா மனிதர்களின் பரிணாம வளர்ச்சி குறித்து துல்லியமான எண்ணங்களை கொண்டிருந்தாள்.",
+    "டினா மனிதர்களின் பரிணாம வளர்ச்சி குறித்து மிகவும் விசித்திரமான எண்ணங்களை கொண்டிருந்தாள்.",
+    "டினா மனிதர்களின் பரிணாம வளர்ச்சி குறித்து குறிப்பிட்ட எண்ணங்களை கொண்டிருந்தாள்.",
+    "டினா மனிதர்களின் பரிணாம வளர்ச்சி குறித்து வேடிக்கையான எண்ணங்களை கொண்டிருந்தாள்."
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Arts & Humanities; subject=Language Studies"
+  },
+  {
+   "type": "mcq",
+   "questionText": "மொஹெஞ்சோதாரோ மற்றும் ஹரப்பாவின் இடிபாடுகள் இவை சிறந்த மற்றும் நன்கு திட்டமிடப்பட்ட ________ என்பதை காட்டுகின்றன.",
+   "options": [
+    "விவசாய நகரங்கள்",
+    "மத நகரங்கள்",
+    "வணிக நகரங்கள்",
+    "கடற்கரை நகரங்கள்"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Arts & Humanities; subject=History"
+  },
+  {
+   "type": "mcq",
+   "questionText": "கீழ்க்கண்ட மாஸ்ட்ரோ மற்றும் அவர்கள் வாசிக்கும் இசைக்கருவிகள் ஆகியவற்றில் எது தவறானது?",
+   "options": [
+    "சாகிர் ஹுசைன் - தப்லா",
+    "சிவ் குமார் சர்மா - சந்தூர்",
+    "பிஸ்மில்லா கான் - சிதார்",
+    "ஹரி பிரசாத் சௌராசியா - புல்லாங்குழல்"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Arts & Humanities; subject=Music and Performing Arts"
+  },
+  {
+   "type": "mcq",
+   "questionText": "கீழ்க்கண்ட எந்த மாநிலத்தில், ஐயப்பன் பகவானுக்கு அர்ப்பணிக்கப்பட்ட சபரிமலை ஸ்ரீ தாம் சாஷ்தா கோவில் அமைந்துள்ளது?",
+   "options": [
+    "மகாராஷ்டிரா",
+    "கர்நாடகா",
+    "மணிப்பூர்",
+    "கேரளா"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Arts & Humanities; subject=Religion and Spirituality"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2011 மக்கள் தொகை கணக்கெடுப்பின் படி ராஜஸ்தானின் மொத்த கல்வியறிவு சதவீதம் எவ்வளவு?",
+   "options": [
+    "66.11%",
+    "56.10%",
+    "74.10%",
+    "60.10%"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Arts & Humanities; subject=Education"
+  },
+  {
+   "type": "mcq",
+   "questionText": "கீழ்க்கண்டவர்களில் யார் இன்னும் வரவிருக்கும் எதிர்கால புத்தர்?",
+   "options": [
+    "லோகேஸ் வர்ணா",
+    "மைத்திரேயர்",
+    "சிரிக்கும் புத்தர்",
+    "சாணக்கியர்"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Arts & Humanities; subject=Religion and Spirituality"
+  },
+  {
+   "type": "mcq",
+   "questionText": "இந்தியாவின் மிகப்பெரிய உலக திறன் பூங்கா என்று கூறப்படும் திட்டத்தின் அடிக்கல் எங்கு வைக்கப்பட்டது?",
+   "options": [
+    "லக்னோ",
+    "பெங்களூரு",
+    "போபால்",
+    "ஜெய்ப்பூர்"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Arts & Humanities; subject=Education"
+  },
+  {
+   "type": "mcq",
+   "questionText": "எந்த கட்டுரை அடிப்படை கல்வி உரிமையைப் பற்றியது?",
+   "options": [
+    "கட்டுரை 31D",
+    "கட்டுரை 15",
+    "கட்டுரை 19A",
+    "கட்டுரை 21A"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Arts & Humanities; subject=Education"
+  },
+  {
+   "type": "mcq",
+   "questionText": "அடிமை வம்சம் எந்த ஆண்டில் நிறுவப்பட்டது?",
+   "options": [
+    "1210",
+    "1208",
+    "1204",
+    "1206"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Arts & Humanities; subject=History"
+  },
+  {
+   "type": "mcq",
+   "questionText": "பாண்ட் பாதர் நாடகம் இந்தியாவின் கீழ்க்கண்ட எந்த மாநிலங்கள்/கூட்டாட்சி பகுதிகளின் பாரம்பரியம் ஆகும்?",
+   "options": [
+    "கேரளா",
+    "தாத்ரா மற்றும் நகர் ஹவேலி",
+    "ஜம்மு மற்றும் காஷ்மீர்",
+    "கோவா"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Arts & Humanities; subject=Arts and Culture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "டிஜிட்டல் தொடர்பு அமைப்பின் பிட் வீதம் M kbps ஆகும். பயன்படுத்தப்படும் மாடுலேஷன் 16 QAM ஆகும். சீரான பரிமாற்றத்திற்குத் தேவையான குறைந்தபட்ச அலைவரிசை அகலம் _________ ஆகும்.",
+   "options": [
+    "M/2 kHz",
+    "M/16 kHz",
+    "M kHz",
+    "M/8 kHz"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Arts & Humanities; subject=Media and Communication"
+  }
+ ]
+}

@@ -1,0 +1,432 @@
+{
+ "name": "Tamil MILU — Social Sciences",
+ "description": "Real benchmark MCQ from AI4Bharat MILU-1.5 (Tamil, validation split), Social Sciences domain. Original question/options/answer unmodified.",
+ "language": "tamil",
+ "category": "social-sciences",
+ "difficulty": "medium",
+ "source": "AI4Bharat MILU-1.5 (validation split)",
+ "sourceUrl": "https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+ "license": "CC-BY-4.0",
+ "questions": [
+  {
+   "type": "mcq",
+   "questionText": "நவீன உளவியல் துறையின் நிறுவனர் யார்?",
+   "options": [
+    "சிக்முண்ட் ஃப்ராய்ட்",
+    "கிரால்ட் கல்பான்",
+    "எரிக்சன்",
+    "யூகோ கார்லெட்டி"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Social Sciences; subject=Psychology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "J, K, L, M மற்றும் N ஆகியோர் ஐந்து சகோதரங்கள். M, K-வின் வயதின் பாதியாக இருக்கிறார்: N, J-வின் வயதின் இரட்டிப்பாக இருக்கிறார். K, J-வின் வயதின் பாதியாக இருக்கிறார். M, L-வின் வயதின் பாதியாக இருக்கிறார். இவர்கள் அனைவரிலும் யார் இளையவர்?",
+   "options": [
+    "L",
+    "M",
+    "K",
+    "J"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Social Sciences; subject=Sociology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2018 ஆம் ஆண்டின் விழிப்புணர்வு வாரத்தின் தலைப்பு என்ன?",
+   "options": [
+    "ஊழலற்ற இந்தியா",
+    "ஊழலை ஒழித்து-புதிய இந்தியாவை கட்டமைக்க",
+    "விழிப்புணர்வான இந்தியா",
+    "சுதந்திர இந்தியா சுதந்திர ஊழல்"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Social Sciences; subject=Public Administration"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2018 ஆசிய விளையாட்டுப் போட்டிகளில் தங்கப் பதக்கம் வென்ற இந்திய குத்துச்சண்டையாளர் யார்?",
+   "options": [
+    "மனோஜ் குமார்",
+    "அமித் பங்கால்",
+    "கௌரவ் சோலங்கி",
+    "சிவா தாபா"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Social Sciences; subject=Sports and Recreation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "அமெரிக்க அதிபர் டொனால்ட் டிரம்ப் மற்றும் வட கொரியா தலைவர் கிம் ஜாங் 12 ஜூன், 2018 அன்று எந்த நாட்டில் சந்தித்தனர்?",
+   "options": [
+    "மலேசியா",
+    "இந்தோனேசியா",
+    "சிங்கப்பூர்",
+    "தாய்லாந்து"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Social Sciences; subject=International Relations"
+  },
+  {
+   "type": "mcq",
+   "questionText": "கீழ்கண்டவர்களில் யார் கேர்வார் இயக்கத்தின் தலைவராக இருந்தார்?",
+   "options": [
+    "சித்தோ மற்றும் கானு முர்மு",
+    "பாகீரத் மாஞ்சி",
+    "ஷேக் பிகாரி",
+    "பாண்டே கண்பத் ராய்"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Social Sciences; subject=Sociology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "A + B என்பது A, B-ன் தந்தை என்பதைக் குறிக்கிறது; A - B என்பது A, B-ன் சகோதரி என்பதைக் குறிக்கிறது; A / B என்பது A, B-ன் தாய் என்பதைக் குறிக்கிறது மற்றும் A * B என்பது A, B-ன் சகோதரன் என்பதைக் குறிக்கிறது, M, N-ன் தந்தையின் சகோதரன் என்பதை கீழ்கண்டவற்றில் எது காட்டுகிறது?",
+   "options": [
+    "M - P + Q * N",
+    "M * P + Q - N",
+    "N - P + M",
+    "N * P"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Social Sciences; subject=Sociology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2011 மக்கள் தொகை கணக்கெடுப்பின் படி, கீழ்க்கண்ட மாநிலங்களில் எது மிகக் குறைந்த மக்கள் தொகை கொண்ட மாநிலமாகும்?",
+   "options": [
+    "சிக்கிம்",
+    "மிசோரம்",
+    "மெகாலயா",
+    "அருணாசலப் பிரதேசம்"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Social Sciences; subject=Sociology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ஒரு குறிப்பிட்ட பகுதியின் மூத்த சிவில் அதிகாரியாக, தனியார் முறையில் நடத்தப்படும் முதியோர் இல்லத்தின் ஆண்டு விழாவில் விருந்தினராக வருமாறு உங்களை அழைக்கிறார்கள். அந்த இடத்திற்குச் செல்லும் போது, பழங்குடியினர் சிதைந்த குடிசைகளில் வசிக்கும் பல சிறிய குடியிருப்புகளை நீங்கள் சந்தித்தீர்கள், ஆனால் அந்த பகுதி காடுகள், நதிகள், ஊற்றுகள் மற்றும் நீர்நிலைகள் போன்ற இயற்கை வளங்களால் நிரம்பியுள்ளது. நீங்கள் விசாரித்தபோது, முதியோர் இல்லத்தின் மேம்பாட்டாளர்கள் அனைத்து வளங்களையும் கைப்பற்றியதால், அவர்கள் சிறிய பகுதிகளில் குடியேற வேண்டியதாக மக்கள் தெரிவித்தனர். மேலும், முதியோர் இல்லத்தை நடத்தும் மக்கள் மற்றும் அங்கு வசிக்கும் மக்கள் உயர்ந்த சாதியினரானதால், இவர்கள் நதிநீர் பயன்படுத்துவதற்கு, நதியில் குளிப்பதற்கு அல்லது மீன்பிடிப்பதற்கு, காட்டு விளைபொருட்களை பயன்படுத்துவதற்கு தடையாக இருக்கின்றனர் என்று கூறினர். உங்கள் முன்னுரிமை என்னவாக இருக்கும்:",
+   "options": [
+    "பகுதியின் மக்களை அதிகாரமளிக்க ஒரு திட்டத்தை உருவாக்கி, நகர்ப்புற பகுதிகளிலிருந்து மாணவர்களுக்கு மனிதநேய மற்றும் சமூகவியல் கோட்பாடுகளுடன் தொடர்புடைய நடைமுறை அனுபவங்களை வழங்குவதில் ஆர்வமுள்ள கல்லூரி ஆசிரியர்களின் உதவியுடன், நிறுவனங்களிடமிருந்து நிதி பெற்று செயல்படுத்துதல்.",
+    "நிலைமை குறித்து உங்கள் கவலையை வெளிப்படுத்தி, விழாவிற்கு செல்லும் உங்கள் பயணத்தை ரத்து செய்து, முதியோர் இல்ல அதிகாரிகளுக்கு இந்த மக்களுக்கு அவர்களின் உரிமைகளை வழங்க உத்தரவிட்டு, அந்த பகுதியின் வளங்களை அனுபவிக்க அனுமதித்தல்.",
+    "விழாவில் கலந்து கொண்டு, நிலைமை பற்றிய சரியான தகவல்களைப் பெற்று, உங்கள் உரையில் நட்புறவாக அமைப்பாளர்கள் மற்றும் அங்கு வசிக்கும் மக்களை வளங்களின் உண்மையான உரிமையாளர்களுக்கு சில கருணையைக் காட்டுமாறு சம்மதிக்கச் செய்தல்.",
+    "ஒவ்வொருவரும் தமது விதியுடன் வாழ வேண்டும் என்று நீங்கள் நம்புவதால் எந்த நடவடிக்கையும் எடுக்காதிருத்தல்."
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Social Sciences; subject=Sociology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "காட்டு விலங்குகள் மற்றும் தாவரங்களின் மாதிரிகளின் சர்வதேச வர்த்தகம் அவற்றின் உயிர்வாழ்வுக்கு அச்சுறுத்தலாக இல்லாதவாறு உறுதி செய்ய அரசாங்கங்களுக்கு இடையிலான சர்வதேச ஒப்பந்தம் எது?",
+   "options": [
+    "CITES",
+    "OPEC",
+    "BRICS",
+    "GATS"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Social Sciences; subject=International Relations"
+  },
+  {
+   "type": "mcq",
+   "questionText": "வருவாய் தவிர்ந்த விவகாரங்களுக்கு பஞ்சாயத்து மட்டத்தில் பொது கேள்வி அதிகாரியாக ராஜஸ்தான் அரசு அறிவித்தது யார்?",
+   "options": [
+    "கிராம ஊழியர்",
+    "பட்வாரி",
+    "சர்பஞ்ச்",
+    "வார்டு பஞ்ச்"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Social Sciences; subject=Public Administration"
+  },
+  {
+   "type": "mcq",
+   "questionText": "இந்தியாவின் சர்வதேச கால்பந்தில் அனைத்து காலங்களிலும் அதிக கோல்கள் அடித்த வீரர் யார் (அக்டோபர் 2018 நிலவரப்படி)?",
+   "options": [
+    "குர்ப்ரீத் சிங் சாந்து",
+    "பைசூங் பூட்டியா",
+    "சுனில் சேத்ரி",
+    "சுப்ரதா பால்"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Social Sciences; subject=Sports and Recreation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "எங்கள் நாட்டில், 'பலவீனமான பிரிவுகள்' மேம்படுத்தப்படுவது _______ கைகளில் உள்ளது.",
+   "options": [
+    "தன்னார்வ அமைப்புகள்",
+    "அருகாமை நண்பர்கள்",
+    "அரசு",
+    "நண்பர்கள்"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Social Sciences; subject=Social Welfare and Development"
+  },
+  {
+   "type": "mcq",
+   "questionText": "'ஹோமோ எரெக்டஸ்' என்பவரின் தலையை இந்தியாவின் பண்டைய காலத்தைய எந்த இடத்தில் கண்டுபிடிக்கப்பட்டது?",
+   "options": [
+    "பச்ச்மாரி",
+    "ஹத்னோரா",
+    "பட்னே",
+    "சங்கனக்கல்லு"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Social Sciences; subject=Anthropology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "இந்தியாவின் மிகப்பெரிய பழங்குடி எது?",
+   "options": [
+    "கோண்ட்",
+    "இருலா",
+    "பனியன்",
+    "ராஜி"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Social Sciences; subject=Anthropology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ஹென்லி பாஸ்போர்ட் குறியீடு 2021 இல் எந்த நாடு முதலிடத்தை பிடித்துள்ளது?",
+   "options": [
+    "ஜப்பான்",
+    "தென் கொரியா",
+    "பின்லாந்து",
+    "ஆஸ்திரேலியா"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Social Sciences; subject=International Relations"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ரியோ ஒலிம்பிக்ஸ்-2016 தொடக்க விழாவில் இந்திய குழுவின் கொடி ஏந்தியவர் யார்?",
+   "options": [
+    "சிவ் கேஷவன்",
+    "நீரஜ் சோப்ரா",
+    "சுஷில் குமார்",
+    "அபினவ் பிந்த்ரா"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Social Sciences; subject=Sports and Recreation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "கீழ்க்கண்ட வாக்கியங்களை படியுங்கள் : a. தனிப்பட்ட மதிப்புகள் நமது குணத்தை வரையறுக்கின்றன. b. காதலிக்கவும், காதலிக்கப்படவும் மனிதர்களுக்கு அடிப்படைத் தேவையாகும். c. மதிப்பு முறைமைகள் ஒருபோதும் மக்களை வெற்றியடைய உதவாது. d. ஆன்மிக மதிப்புகளுடன், நாம் முழு மனித இனத்தையும் நேசித்து அவர்களுக்காக கவலைப்படுகிறோம். மேற்கண்ட வாக்கியங்களில் எது/எவை சரியானது?",
+   "options": [
+    "a, c மற்றும் d",
+    "b மற்றும் c",
+    "a மற்றும் c",
+    "a, b மற்றும் d"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Social Sciences; subject=Psychology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "A $ B என்பது A, B-ன் மகன் என்பதையும், A # B என்பது A, B-ன் சகோதரி என்பதையும், A * B என்பது A, B-ன் தந்தை என்பதையும் குறிக்கின்றது என்றால், X $ Y * Z # W என்பதன் பொருள் என்ன?",
+   "options": [
+    "X, W-ன் தந்தை",
+    "X, W-ன் சகோதரன்",
+    "W, X-ன் தந்தை",
+    "X, W-ன் தந்தையின் தந்தை"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Social Sciences; subject=Sociology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "தென் ஆசிய பிராந்திய ஒத்துழைப்பு சங்கம் எங்கு நிறுவப்பட்டது?",
+   "options": [
+    "கொழும்பு",
+    "இஸ்லாமாபாத்",
+    "காத்மாண்டு",
+    "டாக்கா"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Social Sciences; subject=International Relations"
+  },
+  {
+   "type": "mcq",
+   "questionText": "இந்தியாவுக்கு முழு உறுப்பினராக சேராத பிராந்திய குழுவை அடையாளம் காணவும்?",
+   "options": [
+    "BASIC",
+    "G - 4",
+    "BRICS",
+    "ஷாங்காய் ஒத்துழைப்பு அமைப்பு"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Social Sciences; subject=International Relations"
+  },
+  {
+   "type": "mcq",
+   "questionText": "கீழ்க்காணும் எந்த ஒன்று, 2017 மகப்பேறு நலன் (திருத்தம்) சட்டத்தின் கீழ் இரண்டு அல்லது அதற்கு மேற்பட்ட குழந்தைகள் உள்ள பெண் ஊழியருக்கு அனுமதிக்கப்படும் மொத்த மகப்பேறு விடுப்பின் கால அளவாகும்?",
+   "options": [
+    "இருபத்து ஆறு வாரங்கள்",
+    "பதினான்கு வாரங்கள்",
+    "பன்னிரண்டு வாரங்கள்",
+    "பதினாறு வாரங்கள்"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Social Sciences; subject=Social Welfare and Development"
+  },
+  {
+   "type": "mcq",
+   "questionText": "சமீபத்தில் அமெரிக்கா ரஷ்யாவுடன் INF ஒப்பந்தத்திலிருந்து விலகுவதாக அறிவித்தது. இந்த ஒப்பந்தம் எப்போது கையெழுத்தானது?",
+   "options": [
+    "1977",
+    "1987",
+    "1981",
+    "1975"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Social Sciences; subject=International Relations"
+  },
+  {
+   "type": "mcq",
+   "questionText": "சமீபத்தில் வெளியிடப்பட்ட உலகளாவிய பாலின இடைவெளி அறிக்கை 2014 இல் இந்தியாவின் தரவரிசை என்ன?",
+   "options": [
+    "113",
+    "114",
+    "115",
+    "116"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Social Sciences; subject=Anthropology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "மற்றவர்களுடன் வேலை செய்ய ஒரு நபரின் மிக முக்கியமான இடைநிலைத் திறன் என்ன?",
+   "options": [
+    "கிடைக்குமிடம்",
+    "நிலை",
+    "அதிகார முறை",
+    "திறமை"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Social Sciences; subject=Psychology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "'FIFA' தலைமையகம் ________ இல் உள்ளது.",
+   "options": [
+    "பாரிஸ், பிரான்ஸ்",
+    "மொன்டிவிடியோ, உருகுவே",
+    "சூரிச், சுவிட்சர்லாந்து",
+    "புடாபெஸ்ட், ஹங்கேரி"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Social Sciences; subject=Sports and Recreation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "A + B என்பது 'A, B-ன் தந்தை' என்று பொருள்; A - B என்பது 'A, B-ன் மனைவி' என்று பொருள்; A × B என்பது 'A, B-ன் மகள்' என்று பொருள்; A ÷ B என்பது 'A, B-ன் மகன்' என்று பொருள். J × K + L ÷ M என்றால், M, J-க்கு எப்படி தொடர்புடையவர்?",
+   "options": [
+    "தந்தை",
+    "சகோதரி",
+    "சகோதரர்",
+    "தாய்"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Social Sciences; subject=Sociology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2019 ஆம் ஆண்டின் 7வது CISM இராணுவ உலக விளையாட்டுப் போட்டிகள் எங்கு நடைபெற்றது:",
+   "options": [
+    "பிரான்ஸ்",
+    "மலேசியா",
+    "சீனா",
+    "அமெரிக்கா"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Social Sciences; subject=Sports and Recreation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "அக்ரோபிக்ஸ் என்ற சொல் கீழ்க்கண்ட விளையாட்டுகளில் எதனுடன் தொடர்புடையது?",
+   "options": [
+    "உடற்கல்வி",
+    "சதுரங்கம்",
+    "கிரிக்கெட்",
+    "கால்பந்து"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Social Sciences; subject=Sports and Recreation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ஒரு வலுவான மற்றும் சமூகத்தால் ஏற்றுக்கொள்ள முடியாத உந்துதல் அல்லது விருப்பத்தை சமூகத்தால் ஏற்றுக்கொள்ளக்கூடிய ஒரு வடிவமாக மாற்றுவது என்ன என்று அழைக்கப்படுகிறது?",
+   "options": [
+    "மாற்றம்",
+    "சப்ளிமேஷன்",
+    "பின்செலுத்தல்",
+    "அடையாளம் காணுதல்"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Social Sciences; subject=Psychology"
+  }
+ ]
+}

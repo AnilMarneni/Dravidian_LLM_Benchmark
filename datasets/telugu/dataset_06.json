@@ -1,0 +1,432 @@
+{
+ "name": "Telugu MILU — Law & Governance",
+ "description": "Real benchmark MCQ from AI4Bharat MILU-1.5 (Telugu, validation split), Law & Governance domain. Original question/options/answer unmodified.",
+ "language": "telugu",
+ "category": "law-governance",
+ "difficulty": "medium",
+ "source": "AI4Bharat MILU-1.5 (validation split)",
+ "sourceUrl": "https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+ "license": "CC-BY-4.0",
+ "questions": [
+  {
+   "type": "mcq",
+   "questionText": "లోకపాల్ లోగోలో, జాగ్రత్తను సూచించేది ఏమిటి?",
+   "options": [
+    "త్రివర్ణం",
+    "అశోక చక్రం",
+    "న్యాయమూర్తుల బెంచ్",
+    "రెండు చేతులు"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "భారత రాజ్యాంగంలో మౌలిక హక్కులు ఏ భాగంలో ఇవ్వబడ్డాయి?",
+   "options": [
+    "భాగం I",
+    "భాగం II",
+    "భాగం III",
+    "భాగం IV"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Law & Governance; subject=Law and Ethics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "కేంద్ర సాయుధ పోలీస్ దళం (CAPF) కిందివాటిలో ఏది?",
+   "options": [
+    "సీబీఐ",
+    "ఎన్‌ఐఏ",
+    "సీఐఎస్‌ఎఫ్",
+    "ఎన్‌పీఏ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Law & Governance; subject=Defense and Security"
+  },
+  {
+   "type": "mcq",
+   "questionText": "1882లో భారతదేశానికి స్థానిక స్వయంపాలనను పరిచయం చేసినవారు ఎవరు?",
+   "options": [
+    "లార్డ్ కర్జన్",
+    "లార్డ్ వెల్లెస్లీ",
+    "లార్డ్ రిప్పన్",
+    "లార్డ్ హాస్టింగ్స్"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "హైడ్రోజన్ బాంబు పరీక్షను మొదటిసారిగా నిర్వహించిన దేశం ఏది?",
+   "options": [
+    "దక్షిణ కొరియా",
+    "ఉత్తర కొరియా",
+    "చైనా",
+    "జపాన్"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Law & Governance; subject=Defense and Security"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఏ సంస్థ 15 జూలై 1948 న 'ఐక్యత మరియు క్రమశిక్షణ' అనే నినాదంతో స్థాపించబడింది?",
+   "options": [
+    "RIMC",
+    "NDA",
+    "NCC",
+    "IMA"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Law & Governance; subject=Defense and Security"
+  },
+  {
+   "type": "mcq",
+   "questionText": "దేశానికి స్వదేశీగా మరియు ప్రజల సంకల్పాన్ని నిజంగా మరియు పూర్తిగా ప్రతిబింబించే రాజ్యాంగాన్ని రూపొందించగల ఏకైక సంస్థ రాజ్యాంగ సభ అని ఎవరు అన్నారు?",
+   "options": [
+    "మహాత్మా గాంధీ",
+    "డాక్టర్ బి.ఆర్. అంబేద్కర్",
+    "జవహర్‌లాల్ నెహ్రూ",
+    "అన్నీ బిసెంట్"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Law & Governance; subject=Law and Ethics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "క్రింది వాటిలో మూడు స్థాయిల పంచాయతీ రాజ్ వ్యవస్థలో మధ్యస్థాయి యూనిట్ ఏది?",
+   "options": [
+    "గ్రామ పంచాయతీ",
+    "పంచాయతీ సమితి",
+    "జిల్లా పరిషత్",
+    "గ్రామ సభ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "మానవ హక్కుల పరిరక్షణ చట్టం, 1993 యొక్క లక్ష్యం ఏమిటి?",
+   "options": [
+    "మానవ హక్కులకు మెరుగైన రక్షణ",
+    "మానవ హక్కుల పరిరక్షణ కమిషన్ ఏర్పాటు చేయడం",
+    "రాష్ట్రాలలో మానవ హక్కుల పరిరక్షణ కమిషన్ స్థాపించడం",
+    "పైవన్నీ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Law & Governance; subject=Ethics and Human Rights"
+  },
+  {
+   "type": "mcq",
+   "questionText": "జాతీయ మానవ హక్కుల కమిషన్ యొక్క మొదటి బహుమతి ఇటీవల ఏ చిత్రానికి లభించింది?",
+   "options": [
+    "పింక్",
+    "బ్లాక్ అండ్ వైట్",
+    "రెడ్ అండ్ వైట్",
+    "బ్లాక్"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Law & Governance; subject=Ethics and Human Rights"
+  },
+  {
+   "type": "mcq",
+   "questionText": "జాతీయ అత్యవసర పరిస్థితిని ప్రకటించడానికి 'ఆయుధపూరిత తిరుగుబాటు' అనే పదాన్ని రాజ్యాంగంలో ఎప్పుడు చేర్చారు?",
+   "options": [
+    "44వ రాజ్యాంగ సవరణ చట్టం ద్వారా",
+    "42వ రాజ్యాంగ సవరణ చట్టం ద్వారా",
+    "40వ రాజ్యాంగ సవరణ చట్టం ద్వారా",
+    "38వ రాజ్యాంగ సవరణ చట్టం ద్వారా"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Law & Governance; subject=Law and Ethics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "కోర్టు ఒక తక్కువ స్థాయి కోర్టు లేదా ప్రజా అధికారిని అధికారిక విధిని సరిగా నిర్వహించమని ఆదేశించే ఉత్తర్వు ______.",
+   "options": [
+    "మండమస్ రిట్",
+    "క్వో-వారంటో రిట్",
+    "హేబియస్ కార్పస్ రిట్",
+    "ప్రొహిబిషన్ రిట్"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Law & Governance; subject=Law and Ethics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "మీరు మీ నిజాయితీకి పేరుగాంచిన సీనియర్ ప్రభుత్వ ఉద్యోగి. మీ పరిధిలోని జిల్లాలోని చాలా గ్రామాల్లో ఇతర సమూహాలచే తక్కువ కులంగా పరిగణించబడే ప్రజల కోసం సామాజిక న్యాయం కోసం పనిచేస్తున్న కార్యకర్తల బృందం మీను సంప్రదిస్తుంది. ఈ గ్రామాల నుండి అనేక బౌద్ధ కుటుంబాలు సామాజిక బహిష్కరణను ఎదుర్కొంటున్నాయి మరియు దయనీయ పరిస్థితుల్లో జీవిస్తున్నారు. మీరు ఏ విధమైన సామాజిక వర్గీకరణకు వ్యతిరేకంగా ఉన్నందున, ఉద్యమానికి మద్దతు ఇవ్వాలని మరియు అందులో చురుకుగా పాల్గొనాలని కార్యకర్తలు కోరుతున్నారు. ఈ ప్రజల పరిస్థితిని విమర్శించే కార్యకలాపాల్లో ప్రభుత్వ ఉద్యోగులు పాల్గొనకూడదని ప్రభుత్వ ప్రవర్తనా నియమాలు నిషేధిస్తున్నాయి. ఈ పరిస్థితిలో, మీరు క్రింది ఎంపికల జాబితా నుండి ఏ సరైన చర్యను ఎంచుకుంటారు?",
+   "options": [
+    "అనేక మంది ప్రజలు, కులపరమైన అధికారం కారణంగా న్యాయం పొందలేకపోతున్నారని మీకు తెలుసు, కాబట్టి మీరు ఈ బృందానికి పూర్తి మద్దతు ఇస్తానని హామీ ఇస్తారు మరియు ఈ సమస్యకు సంబంధించి దీర్ఘకాలిక మార్పు కోసం కార్యకలాపాలను ప్రణాళిక చేయడానికి వారికి మార్గనిర్దేశం చేస్తారు, ఇది చాలా కష్టమైన పని అయినప్పటికీ.",
+    "సామాజిక న్యాయ సమస్యకు సంబంధించిన ఏదైనా కార్యకలాపం చేయకుండా ఈ బృందాన్ని నిరుత్సాహపరచండి, ఎందుకంటే ఇది సంబంధిత ప్రజల సమస్యను మరింత పెంచుతుంది.",
+    "ప్రవర్తనా నియమాలు మీకు ఇది చేయడానికి నిషేధిస్తున్నందున మీరు ఏ రకమైన ఇలాంటి కార్యకలాపాల్లో పాల్గొనలేరని బృందానికి వివరించండి మరియు అత్యంత చదువుకున్న వ్యక్తులు కూడా ఈ ప్రజల పట్ల ఎలాంటి సానుభూతి చూపించరని మీరు తెలుసు.",
+    "ఈ సమస్యకు సంబంధించి ఏదైనా హింసను నివారించడానికి వ్యక్తిగతంగా కార్యక్రమంలో పాల్గొనకుండా, ఈ బృందానికి మీరు పూర్తి నైతిక మద్దతు మరియు అవసరమైన సహాయాన్ని అందిస్తానని హామీ ఇవ్వండి, ఎందుకంటే ఈ ప్రజలపై సామాజిక బహిష్కరణకు మద్దతు ఇస్తున్న కులపరమైన అధిక స్థాయి ప్రభుత్వ అధికారులు సహా ఇతరులు ఉన్నారు."
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Law & Governance; subject=Ethics and Human Rights"
+  },
+  {
+   "type": "mcq",
+   "questionText": "క్రింది వారిలో ఎవరు ముసాయిదా కమిటీ సభ్యులు కాదు?",
+   "options": [
+    "కె.ఎం. మున్షి",
+    "ఆలాడి కృష్ణస్వామి అయ్యర్",
+    "పట్టాభి సీతారామయ్య",
+    "కృష్ణమాచారి"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Law & Governance; subject=Law and Ethics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "క్రింది ప్రకటనల్లో అంతర్జాతీయ న్యాయస్థానం గురించి ఏది సరైనది?",
+   "options": [
+    "న్యాయస్థానం జెనీవాలో శాశ్వతంగా సమావేశమవుతుంది.",
+    "దాని ముందు ఉన్న అన్ని ప్రశ్నలు హాజరైన న్యాయమూర్తుల మెజారిటీ ద్వారా నిర్ణయించబడతాయి.",
+    "న్యాయమూర్తులు ఆరు సంవత్సరాల కాలానికి ఎన్నికవుతారు.",
+    "పదవీ విరమణ చేసిన న్యాయమూర్తులు తిరిగి ఎన్నికకు అర్హులు కాదు."
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Law & Governance; subject=Law and Ethics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "భారతదేశంలో, క్రింది వాటిలో ఏది రాజ్యాంగబద్ధమైన సంస్థ?",
+   "options": [
+    "నీతిఆయోగ్",
+    "జాతీయ మానవ హక్కుల కమిషన్",
+    "కేంద్ర విజిలెన్స్ కమిషన్",
+    "ఆర్థిక సంఘం"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Law & Governance; subject=Law and Ethics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "శాంతి సమయంలో అత్యున్నత వీర చక్రం _______.",
+   "options": [
+    "వీర్ చక్ర",
+    "పరమ్ వీర్ చక్ర",
+    "మహావీర్ చక్ర",
+    "అశోక్ చక్ర"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Law & Governance; subject=Defense and Security"
+  },
+  {
+   "type": "mcq",
+   "questionText": "కింది సంస్థలలో ఎవరు భారత రాష్ట్రపతి లేదా ఉప రాష్ట్రపతి ఎన్నికల సందేహాలు మరియు వివాదాలను పరిష్కరిస్తారు?",
+   "options": [
+    "భారత ఎన్నికల సంఘం",
+    "భారత సుప్రీంకోర్టు",
+    "సంయుక్త పార్లమెంటరీ కమిటీ",
+    "భారత అటార్నీ జనరల్"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఫిబ్రవరి - మార్చి 2022లో జరిగిన రాష్ట్ర అసెంబ్లీ ఎన్నికల్లో ఆమ్ ఆద్మీ పార్టీ (AAP) ఈ క్రింది రాష్ట్రాలలో ఏదిలో ప్రభుత్వం ఏర్పాటు చేసింది?",
+   "options": [
+    "గోవా",
+    "మణిపూర్",
+    "ఉత్తర ప్రదేశ్",
+    "పంజాబ్"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "సంస్థల్లో అనైతిక ప్రవర్తన తరచుగా ________ కారణంగా ప్రారంభమవుతుంది.",
+   "options": [
+    "అటువంటి ప్రవర్తనను సహించని సంస్థ వాతావరణం వల్ల",
+    "తీవ్ర నైతిక విలువలతో ఉన్న కార్మికుడి వల్ల",
+    "సీనియర్ మేనేజర్ తన సిబ్బందిని దగ్గరగా గమనించినప్పుడు",
+    "లక్ష్యాలు సాధించడానికి ఉన్నత మేనేజ్‌మెంట్ నుండి ఒత్తిడి ఉన్నప్పుడు"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Law & Governance; subject=Ethics and Human Rights"
+  },
+  {
+   "type": "mcq",
+   "questionText": "FERA, 1973 లో R అంటే ఏమిటి?",
+   "options": [
+    "నియంత్రణ",
+    "నియంత్రణాత్మక",
+    "పరిష్కారం",
+    "నియమం"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Law & Governance; subject=Law and Ethics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2018లో బెలావాన్‌లో 'ఇండియా-ఇండోనేషియా సమన్వయ పహారా' ఏ ఎడిషన్ నిర్వహించబడింది?",
+   "options": [
+    "32వ",
+    "30వ",
+    "25వ",
+    "28వ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Law & Governance; subject=Defense and Security"
+  },
+  {
+   "type": "mcq",
+   "questionText": "భారత రాజ్యాంగంలోని ఏ ఆర్టికల్ కేంద్ర విజిలెన్స్ కమిషన్‌ను వివరించింది?",
+   "options": [
+    "ఆర్టికల్ 268",
+    "ఆర్టికల్ 280",
+    "ఆర్టికల్ 276",
+    "పైవాటిలో ఏదీ కాదు"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Law & Governance; subject=Law and Ethics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "భారత రాజ్యాంగంలో 'సంక్షేమ రాష్ట్రం' యొక్క ఆదర్శం ఎక్కడ పొందుపరచబడింది?",
+   "options": [
+    "ప్రస్తావికలో",
+    "రాజ్యపాలనా దిశానిర్దేశక సూత్రాలలో",
+    "మూల హక్కుల్లో",
+    "ఏడవ షెడ్యూల్‌లో"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Law & Governance; subject=Law and Ethics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "జమ్మూ మరియు కాశ్మీర్ రాష్ట్ర మానవ హక్కుల కమిషన్ ________ నుండి ఉండదు.",
+   "options": [
+    "31 అక్టోబర్ 2019",
+    "15 ఆగస్టు 2019",
+    "31 డిసెంబర్ 2019",
+    "1 జనవరి 2020"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Law & Governance; subject=Ethics and Human Rights"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఏ చట్టం ప్రకారం, శాసనసభ సభ్యులు బడ్జెట్‌ను విమర్శించలేరు?",
+   "options": [
+    "ఇండియన్ కౌన్సిల్ చట్టం-1892",
+    "ఇండియన్ కౌన్సిల్ చట్టం-1861",
+    "ఇండియన్ కౌన్సిల్ చట్టం-1909",
+    "భారత ప్రభుత్వ చట్టం-1919"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "1989 నాటి షెడ్యూల్డ్ కులాలు మరియు షెడ్యూల్డ్ తెగలు (అత్యాచారాల నివారణ) చట్టం కింద ఎన్ని విభాగాలు ఉన్నాయి?",
+   "options": [
+    "18",
+    "22",
+    "23",
+    "27"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Law & Governance; subject=Law and Ethics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ప్రపంచ మేధో సంపత్తి దినోత్సవం ______ న జరుపుకుంటారు.",
+   "options": [
+    "25-ఏప్రిల్",
+    "24-ఏప్రిల్",
+    "26-ఏప్రిల్",
+    "27-ఏప్రిల్"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Law & Governance; subject=Law and Ethics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "1907లో జరిగిన కాంగ్రెస్ సమావేశంలో మితవాదులు మరియు తీవ్రవాదుల మధ్య ప్రధాన తేడా ఏమిటి?",
+   "options": [
+    "సత్యాగ్రహం",
+    "స్వరాజ్",
+    "విద్య",
+    "బహిష్కారం"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "సౌభాగ్య పథకం ఏ వాటిని అందించడానికి ప్రారంభించబడింది?",
+   "options": [
+    "నీటి కనెక్షన్లు",
+    "ఎల్పీజీ కనెక్షన్లు",
+    "విద్యుత్ కనెక్షన్లు",
+    "బ్రాడ్‌బ్యాండ్ కనెక్షన్లు"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Law & Governance; subject=Politics and Governance"
+  }
+ ]
+}

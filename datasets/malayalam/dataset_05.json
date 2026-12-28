@@ -1,0 +1,432 @@
+{
+ "name": "Malayalam MILU — Health & Medicine",
+ "description": "Real benchmark MCQ from AI4Bharat MILU-1.5 (Malayalam, validation split), Health & Medicine domain. Original question/options/answer unmodified.",
+ "language": "malayalam",
+ "category": "health-medicine",
+ "difficulty": "medium",
+ "source": "AI4Bharat MILU-1.5 (validation split)",
+ "sourceUrl": "https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+ "license": "CC-BY-4.0",
+ "questions": [
+  {
+   "type": "mcq",
+   "questionText": "നെഫ്രോളജി പഠിക്കുന്ന വിഷയമാണ്:",
+   "options": [
+    "മസ്തിഷ്കം",
+    "വൃക്ക",
+    "കലേബരം",
+    "ഹൃദയം"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "മുഖവൈകല്യം എന്നറിയപ്പെടുന്നത് എന്താണ്?",
+   "options": [
+    "എർബ്സ് പാൾസി",
+    "ക്ലംപ്കെസ് പാൾസി",
+    "ബെൽസ് പാൾസി",
+    "ബ്രാച്ചിയൽ പാൾസി"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "താഴെ പറയുന്ന ബേക്കിംഗ് പൗഡറിനെക്കുറിച്ചുള്ള പ്രസ്താവനകളിൽ ഏതാണ് ശരിയല്ലാത്തത്?",
+   "options": [
+    "ഇത് ഒരു മിശ്രിതമാണ്",
+    "ഇത് ഒരു തണുത്ത മിശ്രിതത്തിൽ ബുബ്ബിളുകൾ രൂപീകരിക്കുന്നു",
+    "ഇത് ഈസ്റ്റിന് പകരം ഉപയോഗിക്കാം",
+    "ഇതിൽ സോഡിയം ബൈകാർബണേറ്റ് അടങ്ങിയിട്ടില്ല"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഇനിപ്പറയുന്ന നാലിൽ മൂന്നു ഒരു പ്രത്യേക രീതിയിൽ സമാനമാണ്, അതിനാൽ അവ ഒരു ഗ്രൂപ്പ് രൂപീകരിക്കുന്നു. ആ ഗ്രൂപ്പിൽ പെടാത്തത് ഏതാണ്?",
+   "options": [
+    "ചീസ്",
+    "പാൽ",
+    "തൈര്",
+    "നെയ്യ്"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "സ്കർവി എന്ന രോഗം ഗുരുതരമായും ദീർഘകാലമായും കുറവുള്ളതുകൊണ്ട് ഉണ്ടാകുന്നത് ഏത് വിറ്റാമിന്റെ കുറവാണ്?",
+   "options": [
+    "വിറ്റാമിൻ കെ",
+    "വിറ്റാമിൻ എ",
+    "വിറ്റാമിൻ സി",
+    "വിറ്റാമിൻ ബി"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഏത് സംസ്ഥാന സർക്കാർ ഇലക്ട്രോണിക് സിഗരറ്റുകളുടെ നിർമ്മാണവും വിൽപ്പനയും സംസ്ഥാനത്തുടനീളം പൂർണ്ണമായും നിരോധിച്ചിരിക്കുന്നു?",
+   "options": [
+    "മധ്യപ്രദേശ്",
+    "രാജസ്ഥാൻ",
+    "ഉത്തർപ്രദേശ്",
+    "ബിഹാർ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "വെജിറ്റബിൾ ഓയിലുകളിൽ നിന്ന് വനസ്പതി നെയ്യ് നിർമ്മിക്കുന്നതിനായി താഴെ പറയുന്നവയിൽ ഏത് വാതകം ഉപയോഗിക്കുന്നു?",
+   "options": [
+    "നൈട്രജൻ",
+    "കാർബൺ ഡൈ ഓക്സൈഡ്",
+    "ഹൈഡ്രജൻ",
+    "നീയോൺ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഇവയിൽ ഏത് രോഗമാണ് വൈറസ് മൂലമുണ്ടാകുന്നത്?",
+   "options": [
+    "ഡിഫ്തീരിയ",
+    "ട്യൂബർകുലോസിസ്",
+    "ടൈഫോയ്ഡ്",
+    "ചുട്ടിപ്പനി"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "(a) WHO അനുസരിച്ച്: ആരോഗ്യമാണ് രോഗമോ അസ്വസ്ഥതയോ ഇല്ലാത്തതല്ല, പൂർണ്ണമായ ശാരീരിക, മാനസിക, സാമൂഹിക ക്ഷേമത്തിന്റെ അവസ്ഥയാണ്. (b) മഹാത്മാ ഗാന്ധിജി അനുസരിച്ച് ശാരീരിക സുഖമാണ് ആരോഗ്യമായത്. (c) പോൾ റസ്സൽ അനുസരിച്ച്, 'ഭൂമിയിലെ രോഗം പോലെ അന്താരാഷ്ട്രമായ മറ്റൊന്നുമില്ല.' മുകളിൽ നൽകിയവയിൽ ഏത്/ഏവയാണ് ശരിയായത്?",
+   "options": [
+    "മാത്രം (a)",
+    "മാത്രം (c)",
+    "(a), (b) കൂടാതെ (c)",
+    "മുകളിൽ ഒന്നുമില്ല"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "മൃഗങ്ങളിൽ മസ്തൈറ്റിസ് ഉണ്ടാകുന്നത് എന്തുകൊണ്ടാണ്?",
+   "options": [
+    "വൈറസും പുഴുക്കളും",
+    "പുഴുക്കൾ",
+    "ബാക്ടീരിയയും വൈറസും",
+    "ഫംഗസും ഉണങ്ങിയ കൈമുറിയും"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "താഴെ പറയുന്നവയിൽ ഏറ്റവും അനുയോജ്യമായ ഉത്തരവുമായി പൂർത്തിയാക്കുക. വ്യാപാരപരമായി ലഭ്യമായ ഗർഭധാരണ പരിശോധനാ കിറ്റുകളിൽ കൂടുതലും ________ ആന്റിബോഡി ഉപയോഗിക്കുന്നു.",
+   "options": [
+    "ആന്റി-ഇസ്ട്രോജൻ",
+    "ആന്റി-ഹ്യൂമൻ കൊറിയോണിക് ഗൊനാഡോട്രോപ്പിൻ",
+    "ആന്റി-ഓക്സിടോസിൻ",
+    "ആന്റി-സോമാറ്റോസ്റ്റാറ്റിൻ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "വൾസെല്ലം ഫോഴ്‌സെപ് ഉപയോഗിക്കുന്നത് പിടിക്കാൻ ആണ്_______",
+   "options": [
+    "പെരിനിയം",
+    "ഗർഭസ്ഥ ശിശുവിന്റെ തല",
+    "സെർവിക്സ്",
+    "ലാബിയം"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "മനിഞ്ചുകൾ നിറഞ്ഞ നാഡീ ദ്രവം അടങ്ങിയ സാക്ക് പോലുള്ള സിസ്റ്റിന്റെ ഹെർണിയൽ പുറംതള്ളൽ അറിയപ്പെടുന്നത് _____ എന്നാണ്.",
+   "options": [
+    "റാചിസ്കിസിസ്",
+    "മെനിംഗോമൈലോസീൽ",
+    "എൻസെഫലോസീൽ",
+    "മെനിംഗോസീൽ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "പഴങ്ങളും പച്ചക്കറികളും എൻസൈമാറ്റിക് ബ്രൗണിംഗിൽ പങ്കാളിയായ പ്രധാന എൻസൈം ഏതാണ്?",
+   "options": [
+    "പെറോക്സിഡേസ്",
+    "പോളിഫിനോൾ ഓക്സിഡേസ്",
+    "കാറ്റലേസ്",
+    "കൊളസ്ട്രോൾ ഓക്സിഡേസ്"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "‘കാർഡിയോളജിസ്റ്റ്’ ‘ഹൃദയം’ എന്നതുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു, അതുപോലെ ‘കൈറോപ്രാക്ടർ’ ‘________’ എന്നതുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു.",
+   "options": [
+    "ചർമ്മം",
+    "ചെസ്റ്റ്",
+    "പാദം",
+    "സന്ധികൾ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "പൊടി അപ്പം എന്നതുമായി ബന്ധപ്പെട്ടിരിക്കുന്നതുപോലെ മണ്ണ് എന്തുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു:",
+   "options": [
+    "കൂദാശ",
+    "നനഞ്ഞത്",
+    "വട്ടം",
+    "തവിട്ട്"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "താഴെ പറയുന്ന സംസ്ഥാനങ്ങളിൽ/കേന്ദ്രഭരണ പ്രദേശങ്ങളിൽ ഏതാണ് 2020 ജനുവരിയിൽ നിക്ഷേപകരെ ആകർഷിക്കുന്നതിനായി ആദ്യത്തെ ഫുഡ് പ്രോസസ്സിംഗ് സമിറ്റ് സംഘടിപ്പിച്ചത്?",
+   "options": [
+    "ജമ്മു കാശ്മീർ",
+    "ഗോവ",
+    "ലഡാക്ക്",
+    "സിക്കിം"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "താഴെ കൊടുത്തിരിക്കുന്ന ചോദ്യത്തിൽ, നൽകിയിരിക്കുന്ന വ്യത്യസ്തങ്ങളിൽ നിന്ന് ബന്ധപ്പെട്ട വാക്ക് തിരഞ്ഞെടുക്കുക. സവാള : പച്ചക്കറി ∷ ആപ്പിൾ : ?",
+   "options": [
+    "ഫലം",
+    "ചുവപ്പ്",
+    "വേര്",
+    "ഗോളം"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "വിറ്റാമിൻ എയുടെ നല്ല ഉറവിടം ഏതാണ്?",
+   "options": [
+    "വാഴപ്പഴം",
+    "ഗോതമ്പ്",
+    "അരി",
+    "കാരറ്റ്"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഒരു ഡെന്റിസ്റ്റിന്റെ കണ്ണാടി എന്താണ്?",
+   "options": [
+    "കോൺവെക്സ് കണ്ണാടി",
+    "സിലിണ്ട്രിക്കൽ കണ്ണാടി",
+    "സമതല കണ്ണാടി",
+    "കോൺകേവ് കണ്ണാടി"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ദീർഘകാല വയറിളക്കം ഉണ്ടാകുന്നത് എന്തുകൊണ്ടാണ്?",
+   "options": [
+    "കോറിനിബാക്ടീരിയം ഡിഫ്തീരിയ",
+    "ആന്തരവാസികൾ",
+    "കാൻഡിഡ ആൽബിക്കൻസ്",
+    "മൈകോബാക്ടീരിയം ട്യൂബർക്കുലി"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഇന്തോനേഷ്യയിൽ വ്യാപകമായി ഉപയോഗിക്കുന്ന പരമ്പരാഗത പുളിച്ച ഭക്ഷണമായ ടെംപെഹ് ______ സ്പീഷീസിനെ സ്റ്റാർട്ടർ സംസ്കാരമായി ഉപയോഗിച്ച് പുളിപ്പിക്കുന്നു.",
+   "options": [
+    "ലാക്ടോബാസില്ലസ്",
+    "പെനിസിലിയം",
+    "ആസ്പർജില്ലസ്",
+    "റൈസോപസ്"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "താഴെ പറയുന്നവയിൽ ഏത് വാതകം സസ്യഭക്ഷ്യ എണ്ണകളിൽ നിന്ന് വനസ്പതി നെയ്യ് നിർമ്മിക്കാൻ ഉപയോഗിക്കുന്നു?",
+   "options": [
+    "ഓക്സിജൻ",
+    "ഹൈഡ്രജൻ",
+    "നൈട്രജൻ",
+    "ആർഗോൺ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "‘ഡെങ്കിപ്പനി’ക്കിടെ ശരീരത്തിൽ താഴെ പറയുന്നവയിൽ ഏതാണ് കുറവായിരിക്കുക?",
+   "options": [
+    "ഹീമോഗ്ലോബിൻ",
+    "ചക്കര",
+    "പ്ലേറ്റ്ലെറ്റുകൾ",
+    "വെള്ളം"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "രക്തത്തിൽ താഴെ പറയുന്നവയിൽ ഏതാണ് അധികമുണ്ടായാൽ 'ബ്ലൂ ബേബി സിന്ഡ്രോം' രോഗം ഉണ്ടാകുന്നത്?",
+   "options": [
+    "ഇയർൺ",
+    "ലീഡ്",
+    "മെഥമോഗ്ലോബിൻ",
+    "നൈട്രേറ്റ്"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ബാസില്ലസ് സെറിയസ് ഭക്ഷ്യവിഷബാധ സാധാരണയായി ഏത് ഭക്ഷണം കഴിക്കുന്നതുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു:",
+   "options": [
+    "ഫ്രൈഡ് റൈസ്",
+    "പച്ചമുളക്",
+    "ബോട്ടിൽ ചെയ്ത തേൻ",
+    "ബേക്ക് ചെയ്ത ഉരുളക്കിഴങ്ങ്"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "കണ്ണ് ദാനം ചെയ്യുമ്പോൾ ദാതാവിന്റെ കണ്ണിന്റെ ഏത് ഭാഗമാണ് ഉപയോഗിക്കുന്നത്?",
+   "options": [
+    "ഇറിസ്",
+    "ലെൻസ്",
+    "റെറ്റിന",
+    "കോർണിയ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ലച്ചയും ഗുചിയും കശ്മീരി വിഭവങ്ങളിൽ പ്രധാനമായ ചേരുവയായ താഴെ പറയുന്ന ഏത് മസാലയുടെ രൂപങ്ങളാണ്?",
+   "options": [
+    "ഏലക്ക",
+    "കുങ്കുമപ്പൂവ്",
+    "കറുവപ്പട്ട",
+    "മഞ്ഞൾ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ബട്ടർ വാണിജ്യ തണുത്ത സംഭരണത്തിൽ എത്ര ഡിഗ്രി സെൽഷ്യസിൽ സൂക്ഷിക്കുന്നു?",
+   "options": [
+    "0°C",
+    "-20°C",
+    "4°C",
+    "-4°C"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "പാലിന്റെ സാന്ദ്രത അളന്ന് പാൽ ശുദ്ധമാണോ എന്ന് പരിശോധിക്കാൻ താഴെപ്പറയുന്ന ഏത് ഉപകരണം ഉപയോഗിക്കുന്നു?",
+   "options": [
+    "ലാക്ടോമീറ്റർ",
+    "ഓഡോമീറ്റർ",
+    "ബാരോമീറ്റർ",
+    "സ്ഫെറോമീറ്റർ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Health & Medicine; subject=Food Science"
+  }
+ ]
+}

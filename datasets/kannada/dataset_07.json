@@ -1,0 +1,432 @@
+{
+ "name": "Kannada MILU — Science",
+ "description": "Real benchmark MCQ from AI4Bharat MILU-1.5 (Kannada, validation split), Science domain. Original question/options/answer unmodified.",
+ "language": "kannada",
+ "category": "science",
+ "difficulty": "medium",
+ "source": "AI4Bharat MILU-1.5 (validation split)",
+ "sourceUrl": "https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+ "license": "CC-BY-4.0",
+ "questions": [
+  {
+   "type": "mcq",
+   "questionText": "ಪ್ರಕಾಶಸಂಶ್ಲೇಷಣೆಯ ಸಮಯದಲ್ಲಿ ಬೆಳಕಿನ ಶಕ್ತಿಯನ್ನು ಕೆಳಗಿನ ಯಾವ ಶಕ್ತಿಯನ್ನಾಗಿ ಪರಿವರ್ತಿಸಲಾಗುತ್ತದೆ?",
+   "options": [
+    "ಯಾಂತ್ರಿಕ ಶಕ್ತಿ",
+    "ರಾಸಾಯನಿಕ ಶಕ್ತಿ",
+    "ತಾಪ ಶಕ್ತಿ",
+    "ವಿಕಿರಣ ಶಕ್ತಿ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Science; subject=Biology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಒಂದು ನಿರ್ದಿಷ್ಟ ಕೋಡ್ ಭಾಷೆಯಲ್ಲಿ, MUSICAL ಅನ್ನು NATODEM ಎಂದು ಬರೆಯಲಾಗುತ್ತದೆ ಮತ್ತು CREATE ಅನ್ನು DSIEUI ಎಂದು ಬರೆಯಲಾಗುತ್ತದೆ. ಆ ಭಾಷೆಯಲ್ಲಿ STEROID ಅನ್ನು ಹೇಗೆ ಬರೆಯಲಾಗುತ್ತದೆ?",
+   "options": [
+    "TRISAOE",
+    "TUFSNOE",
+    "TUIQIOE",
+    "TUISUOE"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Science; subject=Computer Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಯಾವ ಕೋಶ ಅಂಗವು ನಳಿಕೆ ಆಕಾರದಲ್ಲಿದ್ದು, ರೈಬೋಸೋಮ್‌ಗಳನ್ನು ಹೊಂದಿಲ್ಲ ಮತ್ತು ಕೊಬ್ಬುಗಳು ಮತ್ತು ಸ್ಟೆರಾಯ್ಡ್ ಹಾರ್ಮೋನ್‌ಗಳ ಉತ್ಪಾದನೆ ಮತ್ತು ಚಯಾಪಚಯದೊಂದಿಗೆ ಸಂಬಂಧಿಸಿದೆ?",
+   "options": [
+    "ಲೈಸೋಸೋಮ್",
+    "ಸ್ಮೂತ್ ಎಂಡೊಪ್ಲಾಸ್ಮಿಕ್ ರೆಟಿಕ್ಯುಲಮ್",
+    "ಶೂನ್ಯಕಗಳು",
+    "ಸೈಟೊಸೋಲ್"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Science; subject=Biology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಸೌರಮಂಡಲದ ಬದಲಾವಣೆಗಳನ್ನು ಗಮನಿಸಲು ಬಳಸುವ ಸಾಧನ ಯಾವುದು:",
+   "options": [
+    "ಹಬ್ಬಲ್ ದೂರದರ್ಶಕ",
+    "ಎಲೆಕ್ಟ್ರಾನ್ ದೂರದರ್ಶಕ",
+    "ಮೈಕ್ರೋಸ್ಕೋಪ್",
+    "ಎರಡನೆಯದು ಮತ್ತು ಮೂರನೆಯದು"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Science; subject=Astronomy and Astrophysics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "O, P, Q, R, S ಮತ್ತು T ಎಂಬ ಆರು ಸಹೋದರಿಯರು ನಿಟ್ಟಿಂಗ್‌ನಲ್ಲಿ ಉತ್ತಮರು. T, S ಗಿಂತ ಉತ್ತಮ. Q, R ಗಿಂತ ಉತ್ತಮ. O, P ಗಿಂತ ಉತ್ತಮ. Q, P ಗಿಂತ ಉತ್ತಮವಲ್ಲ. S, O ಗಿಂತ ಉತ್ತಮ. ಆರು ಜನರಲ್ಲಿ ಯಾರು ನಿಟ್ಟಿಂಗ್‌ನಲ್ಲಿ ಅತ್ಯುತ್ತಮ?",
+   "options": [
+    "P",
+    "O",
+    "T",
+    "S"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Science; subject=Logical Reasoning"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ದೇಹದ ಸ್ಥಿತಿ ವಿಶ್ರಾಂತಿಯಲ್ಲಿ ಅಥವಾ ಸಮವೇಗದಲ್ಲಿ ಇರುವಾಗ, ದೇಹ ________ ನಲ್ಲಿ ಇದೆ ಎಂದು ಹೇಳಲಾಗುತ್ತದೆ.",
+   "options": [
+    "ವಿಶ್ರಾಂತಿ",
+    "ಸಮವೇಗ ಚಲನ",
+    "ಆವರ್ತನ ಚಲನ",
+    "ಸಮತೋಲನ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Science; subject=Physics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ತಾಮ್ರ ಸಲ್ಫೇಟ್‌ನ ಜಲದ ದ್ರಾವಣ ________.",
+   "options": [
+    "ಲಿಟ್ಮಸ್‌ಗೆ ಪರಿಣಾಮ ಬೀರುವುದಿಲ್ಲ",
+    "ನೀಲಿ ಲಿಟ್ಮಸ್ ಅನ್ನು ಕೆಂಪು ಮಾಡುತ್ತದೆ",
+    "ಕೆಂಪು ಮತ್ತು ನೀಲಿ ಲಿಟ್ಮಸ್ ಎರಡಕ್ಕೂ ಪರಿಣಾಮ ಬೀರುತ್ತದೆ",
+    "ಕೆಂಪು ಲಿಟ್ಮಸ್ ಅನ್ನು ನೀಲಿ ಮಾಡುತ್ತದೆ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Science; subject=Chemistry"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಒತ್ತಡವನ್ನು ಅಳೆಯುವ ಸಾಧನವು 1 MPa ಎಂದು ಓದುತ್ತಿದ್ದರೆ, ಅದು ಸಮಾನವಾಗಿದೆ:",
+   "options": [
+    "10 N/mm2",
+    "1 M N/mm2",
+    "1 k N/mm2",
+    "1 N/mm2"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Science; subject=Physics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಒಂದು ದೇಹವು ದ್ರವದಲ್ಲಿ ಭಾಗಶಃ ಮುಳುಗಿರುವಂತೆ ತೇಲುತ್ತಿದೆ. ದೇಹ ಮತ್ತು ದ್ರವವನ್ನು ಚಂದ್ರನಿಗೆ ತೆಗೆದುಕೊಂಡು ಹೋಗಲಾಗುತ್ತದೆ. ದೇಹ,",
+   "options": [
+    "ಹಿಂದಿನಂತೆ ತೇಲುತ್ತಲೇ ಇರುತ್ತದೆ.",
+    "ಹೆಚ್ಚು ಭಾಗ ಮುಳುಗಿದಂತೆ ತೇಲುತ್ತದೆ.",
+    "ಕಡಿಮೆ ಭಾಗ ಮುಳುಗಿದಂತೆ ತೇಲುತ್ತದೆ.",
+    "ಮುಳುಗುತ್ತದೆ."
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Science; subject=Physics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಖಾಲಿ ಸ್ಥಳವನ್ನು ತುಂಬಲು ಅತ್ಯಂತ ಸೂಕ್ತ ಆಯ್ಕೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ. ಖಗೋಳಶಾಸ್ತ್ರ ಆಸಕ್ತರು ಮತ್ತು ಆಕಾಶದರ್ಶನಕಾರರು 2020 ರಲ್ಲಿ ಆರು ಗ್ರಹಣಗಳನ್ನು ವೀಕ್ಷಿಸಲು ಸಾಧ್ಯವಾಗುತ್ತದೆ, ಆದರೆ ಅವುಗಳಲ್ಲಿ ಕೇವಲ ಮೂರು ಮಾತ್ರ ಭಾರತದಲ್ಲಿ ______ ಎಂದು ನಿರೀಕ್ಷಿಸಲಾಗಿದೆ.",
+   "options": [
+    "ಸ್ಪಷ್ಟ",
+    "ಬಯಲಾಗಿರುವ",
+    "ಪ್ರಕಟಿತ",
+    "ಕಾಣಿಸಿಕೊಳ್ಳುವ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Science; subject=Astronomy and Astrophysics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಕ್ಯುಪ್ರಸ್ ಆಕ್ಸೈಡ್‌ನಲ್ಲಿ ತಾಮ್ರದ ಸಂಯೋಜಕತೆ ಏನು?",
+   "options": [
+    "4",
+    "3",
+    "2",
+    "1"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Science; subject=Chemistry"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ತಾಪಮಾನದ ಎಸ್‌ಐ ಘಟಕ?",
+   "options": [
+    "ಅ್ಯಾಂಪಿಯರ್",
+    "ರಿಯಾಮೂರ್ ಮಾಪಕ",
+    "ಕ್ಯಾಂಡೆಲಾ",
+    "ಕೆಲ್ವಿನ್"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Science; subject=Physics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ತಾಪಗತೀಯವಾಗಿ ಕಾರ್ಬನ್‌ನ ಅತ್ಯಂತ ಸ್ಥಿರ ರೂಪ ಯಾವುದು?",
+   "options": [
+    "ಕಲ್ಲಿದ್ದಲು",
+    "ಫುಲ್ಲರೀನ್ಸ್",
+    "ಗ್ರಾಫೈಟ್",
+    "ವಜ್ರ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Science; subject=Physics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಕೆಳಗಿನ ಗ್ರಹಗಳಲ್ಲಿ ಯಾವುದು ಜೋವಿಯನ್ ಗ್ರಹವಲ್ಲ?",
+   "options": [
+    "ಯುರೇನಸ್",
+    "ಮಂಗಳ",
+    "ಶನಿಗ್ರಹ",
+    "ಗುರು"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Science; subject=Astronomy and Astrophysics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ದೇಹದ ಅತಿ ದೊಡ್ಡ ಸೀರಸ್ ಛದ್ಮಕವಚ ಯಾವುದು?",
+   "options": [
+    "ಪೆರಿಟೋನಿಯಮ್",
+    "ಮುಕೋಸಾ",
+    "ಸೀರೋಸಾ",
+    "ಸಬ್‌ಮುಕೋಸಾ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Science; subject=Biology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಹೆನ್ರಿ ಪ್ರತಿ ಮೀಟರ್ _____ ಯೂನಿಟ್ ಆಗಿದೆ.",
+   "options": [
+    "ಪರ್ಮಿಯೆಬಿಲಿಟಿ",
+    "ವಾಟ್ ಪ್ರತಿ ಸ್ಟೆರೇಡಿಯನ್",
+    "ಪರ್ಮಿಟಿವಿಟಿ",
+    "ವಿದ್ಯುತ್ ಚಾಲಕತೆ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Science; subject=Physics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಆಂಪಿಯರ್ ಸರ್ಕಿಟಲ್ ಕಾನೂನು ಹೇಳುವುದು:",
+   "options": [
+    "∫H⋅dl=I",
+    "∮H⋅dl=I",
+    "∇ × H = I",
+    "∇ · H = I"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Science; subject=Physics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಅಲಿ ಮತ್ತು ಬಾದಲ್ 1200 ಮೀಟರ್ ವೃತ್ತಾಕಾರದ ಓಟದಲ್ಲಿ, 27 ಕಿಮೀ/ಗಂ ಮತ್ತು 45 ಕಿಮೀ/ಗಂ ವೇಗದಲ್ಲಿ, ಒಂದೇ ಸ್ಥಳದಿಂದ ಮತ್ತು ಒಂದೇ ಸಮಯದಲ್ಲಿ ಪ್ರಾರಂಭಿಸುತ್ತಾರೆ. ಅವರು ಎರಡೂ ಒಂದೇ ದಿಕ್ಕಿನಲ್ಲಿ ಓಡುತ್ತಿರುವಾಗ, ಮೊದಲ ಬಾರಿಗೆ ಟ್ರ್ಯಾಕ್‌ನಲ್ಲಿ ಮತ್ತೆ ಭೇಟಿಯಾಗಲು ಎಷ್ಟು ಸಮಯ ಬೇಕು?",
+   "options": [
+    "280 ಸೆಕೆಂಡುಗಳು",
+    "240 ಸೆಕೆಂಡುಗಳು",
+    "250 ಸೆಕೆಂಡುಗಳು",
+    "220 ಸೆಕೆಂಡುಗಳು"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Science; subject=Physics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಕೊಟ್ಟಿರುವ ಪರ್ಯಾಯಗಳಿಂದ ಸಂಬಂಧಿತ ಪದವನ್ನು ಆಯ್ಕೆಮಾಡಿ. ಹುಚ್ಚೆ : ಶೃಂಗ :: ಆನೆ : ?",
+   "options": [
+    "ದಂತಗಳು",
+    "ಹುಲ್ಲು",
+    "ಅರಣ್ಯ",
+    "ಸೊಂಡಿಲು"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Science; subject=Logical Reasoning"
+  },
+  {
+   "type": "mcq",
+   "questionText": "DFD ನಲ್ಲಿ, ಬಾಹ್ಯ ಘಟಕಗಳನ್ನು ಯಾವದರಿಂದ ಪ್ರತಿನಿಧಿಸಲಾಗುತ್ತದೆ?",
+   "options": [
+    "ವೃತ್ತ",
+    "ಏಲಿಪ್ಸ್",
+    "ವಜ್ರ",
+    "ಚೌಕ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Science; subject=Computer Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "1010101 ರ 2ರ ಪೂರ್ಣಾಂಕ ______.",
+   "options": [
+    "0101010",
+    "1110011",
+    "0101011",
+    "1101010"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Science; subject=Computer Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ದಿಕ್ಕು: ಖಾಲಿ ಸ್ಥಳವನ್ನು ತುಂಬಲು ಅತ್ಯಂತ ಸೂಕ್ತ ಆಯ್ಕೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ. ಗ್ರಹದಲ್ಲಿ ಇನ್ನಾವುದೇ ವಸ್ತು _____ ಆಗಿಲ್ಲ, ಸೂಪರ್‌ನೋವಾ.",
+   "options": [
+    "ಹೆಚ್ಚು ಬಿಸಿ",
+    "ಬಿಸಿ",
+    "ಅತ್ಯಂತ ಬಿಸಿ",
+    "ಹೆಚ್ಚು ಬಿಸಿಯಾಗಿರುವ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Science; subject=Astronomy and Astrophysics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ವಿದ್ಯುತ್ ಪ್ರವಾಹವನ್ನು ಅಳೆಯುವುದು ಯಾವ ಸಾಧನದಿಂದ?",
+   "options": [
+    "ಕಮ್ಯುಟೇಟರ್",
+    "ಅನೇಮೋಮೀಟರ್",
+    "ಅಮೀಟರ್",
+    "ವೋಲ್ಟಾಮೀಟರ್"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Science; subject=Physics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಒಂದು ನಿರ್ದಿಷ್ಟ ಕೋಡ್‌ನಲ್ಲಿ 'SUMMIT' ಅನ್ನು 'KSQRGK' ಎಂದು ಬರೆದರೆ, 'UMPIRE' ಅನ್ನು ಆ ಕೋಡ್‌ನಲ್ಲಿ ಹೇಗೆ ಬರೆಯಲಾಗುತ್ತದೆ?",
+   "options": [
+    "NKSCPG",
+    "NKCSPG",
+    "NKSPCG",
+    "NKSCGP"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Science; subject=Computer Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಕ್ರೋಮೊನೇಮಾ ಒಂದು ಸುತ್ತಿದ ರಚನೆ, ಇದನ್ನು ಸುಲಭವಾಗಿ ಬೇರ್ಪಡಿಸಬಹುದು, ಯಾವ ಸಂದರ್ಭದಲ್ಲಿ?",
+   "options": [
+    "ಪ್ಯಾರನೇಮಿಕ್ ಕಾಯಿಲ್",
+    "ಪ್ಲೆಕ್ಟೋನೇಮಿಕ್ ಕಾಯಿಲ್",
+    "ಕ್ರೋಮೊನೇಮಿಕ್ ಕಾಯಿಲ್",
+    "ಟೆಲೋನೇಮಿಕ್ ಕಾಯಿಲ್"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Science; subject=Biology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ದ್ರವ ಸ್ಥಿತಿಯಲ್ಲಿರುವ ಏಕೈಕ ಲೋಹ ಯಾವುದು?",
+   "options": [
+    "ಇರಾನ್",
+    "ಪಾರದ",
+    "ಕಾರ್ಬನ್",
+    "ಚಿನ್ನ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Science; subject=Chemistry"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಸೌರಮಂಡಲದಲ್ಲಿ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಜೋವಿಯನ್ ಗ್ರಹ (ವಾಯುಮಯ ಗ್ರಹ) ಅಲ್ಲ?",
+   "options": [
+    "ಜ್ಯೂಪಿಟರ್",
+    "ಶನಿಗ್ರಹ",
+    "ಶುಕ್ರ",
+    "ನೆಪ್ಚ್ಯೂನ್"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Science; subject=Astronomy and Astrophysics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಈ ಕೆಳಗಿನ ಯಾವ ಆಮ್ಲವನ್ನು ಹಾನಿಕಾರಕ ಜೀವಿಗಳನ್ನು ನಾಶಮಾಡಲು ಬಳಸಲಾಗುತ್ತದೆ?",
+   "options": [
+    "ಫಾಸ್ಫೋರಿಕ್ ಆಮ್ಲ",
+    "ಸಿಟ್ರಿಕ್ ಆಮ್ಲ",
+    "ಸಲ್ಫ್ಯೂರಿಕ್ ಆಮ್ಲ",
+    "ಬೋರಿಕ್ ಆಮ್ಲ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Science; subject=Chemistry"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಮೇಲ್ಮೈ ಘಟನೆಯಾಗಿದೆ?",
+   "options": [
+    "ಕುದಿಯುವುದು",
+    "ಕರಗುವುದು",
+    "ಆವಿಯಾಗುವುದು",
+    "ಗಟ್ಟಿಯಾಗುವುದು"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Science; subject=Chemistry"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಈವುಗಳಲ್ಲಿ ಯಾವುದು ಸಸ್ಯ ಮತ್ತು ಆರೋಗ್ಯಕ್ಕೆ ಅಗತ್ಯವಿರುವ ಸೂಕ್ಷ್ಮ ಪೋಷಕಾಂಶವಲ್ಲ?",
+   "options": [
+    "ಮ್ಯಾಂಗನೀಸ್",
+    "ಐಯೋಡಿನ್",
+    "ಬೋರೆನ್",
+    "ಜಿಂಕ್"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Science; subject=Biology"
+  }
+ ]
+}

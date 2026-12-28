@@ -1,0 +1,432 @@
+{
+ "name": "Telugu MILU — Business Studies",
+ "description": "Real benchmark MCQ from AI4Bharat MILU-1.5 (Telugu, validation split), Business Studies domain. Original question/options/answer unmodified.",
+ "language": "telugu",
+ "category": "business-studies",
+ "difficulty": "medium",
+ "source": "AI4Bharat MILU-1.5 (validation split)",
+ "sourceUrl": "https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+ "license": "CC-BY-4.0",
+ "questions": [
+  {
+   "type": "mcq",
+   "questionText": "ఆర్బీఐ నోటు జారీ విభాగం ఎల్లప్పుడూ కనీసం ఎంత విలువైన బంగారు నిల్వ కలిగి ఉండాలి?",
+   "options": [
+    "రూ. 85 కోట్లు",
+    "రూ. 115 కోట్లు",
+    "రూ. 200 కోట్లు",
+    "పైవాటిలో ఏదీ కాదు"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Business Studies; subject=Economics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "రెండు సంవత్సరాలలో చక్రవడ్డీ (ప్రతి సంవత్సరం చక్రవడ్డీ) వద్ద రూ. 4000 రూ. 5760 గా మారితే, వార్షిక వడ్డీ రేటు ఎంత?",
+   "options": [
+    "10 శాతం",
+    "20 శాతం",
+    "15 శాతం",
+    "25 శాతం"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Business Studies; subject=Finance and Investment"
+  },
+  {
+   "type": "mcq",
+   "questionText": "రెండేళ్లకు వార్షికంగా 15% వడ్డీ రేటుతో సంవత్సరానికి చక్రవడ్డీగా లెక్కించినప్పుడు రూ. 2,800 పై చక్రవడ్డీ ఎంత ఉంటుంది?",
+   "options": [
+    "రూ. 956",
+    "రూ. 903",
+    "రూ. 1,000",
+    "రూ. 875"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Business Studies; subject=Finance and Investment"
+  },
+  {
+   "type": "mcq",
+   "questionText": "A ఒక దిండును B కి 20% లాభంతో అమ్ముతాడు. B దానిని C కి 25% లాభంతో అమ్ముతాడు. C దానికి రూ. 243 చెల్లిస్తే, A కి దిండుకు ఖర్చు ధర (రూపాయిలలో) ఎంత?",
+   "options": [
+    "150",
+    "160",
+    "162",
+    "173"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Business Studies; subject=Finance and Investment"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఈ క్రింది ప్రణాళికలలో ఏదిలో భారతదేశం రెండు వరుస యుద్ధాలను ఎదుర్కొంది?",
+   "options": [
+    "రెండవ ఐదేళ్ల ప్రణాళిక",
+    "మూడవ ఐదేళ్ల ప్రణాళిక",
+    "నాలుగవ ఐదేళ్ల ప్రణాళిక",
+    "ఐదవ ఐదేళ్ల ప్రణాళిక"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Business Studies; subject=Economics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ప్లానింగ్ కమిషన్ 1978లో రైల్ వీల్ ఫ్యాక్టరీ ప్లాంట్ ప్రాజెక్ట్‌ను ఎంత ఖర్చుతో ఆమోదించింది:",
+   "options": [
+    "రూ. 156 కోట్లు",
+    "రూ. 176 కోట్లు",
+    "రూ. 146 కోట్లు",
+    "రూ. 166 కోట్లు"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Business Studies; subject=Economics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఒక చిన్న ఇంటి ఆధారిత వ్యాపారం గత త్రైమాసికంలో 30,000 లాభం పొందింది మరియు ప్రస్తుత త్రైమాసికంలో లాభం గత త్రైమాసికంతో పోలిస్తే 15% పెరిగింది. ప్రస్తుత త్రైమాసికంలో వాస్తవ లాభం ఎంత?",
+   "options": [
+    "34,000",
+    "34,500",
+    "33,000",
+    "30,000"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Business Studies; subject=Business and Management"
+  },
+  {
+   "type": "mcq",
+   "questionText": "USD 10 బిలియన్ల కంటే ఎక్కువ విలువ కలిగిన వ్యాపారానికి ఏ పేరు ఇవ్వబడింది?",
+   "options": [
+    "యూనికార్న్",
+    "డెకాకార్న్",
+    "డెకాథ్లాన్",
+    "డెకాగాన్"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Business Studies; subject=Finance and Investment"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2022లో ఫార్చ్యూన్ 500 జాబితాలో ఉన్న భారతీయ కంపెనీలకు సంబంధించి క్రింది విషయాలను పరిగణించండి: A. మొత్తం తొమ్మిది భారతీయ కంపెనీలు జాబితాలో ప్రవేశించాయి. B. వాటిలో ఐదు ప్రైవేట్ రంగానికి చెందినవి మరియు నాలుగు ప్రభుత్వ రంగ సంస్థలు. C. భారతీయ జీవిత బీమా సంస్థ (LIC) మొదటిసారిగా ప్రవేశించింది. D. రిలయన్స్ ఇండస్ట్రీస్ మరియు టాటా గ్రూప్ ప్రైవేట్ సంస్థలలో ఉన్నాయి. E. ONGC మరియు BPCL ప్రభుత్వ రంగ సంస్థలలో ఉన్నాయి. సరైన సమాధానాన్ని ఎంచుకోండి:",
+   "options": [
+    "A, B, C & D మాత్రమే",
+    "A, C, D & E మాత్రమే",
+    "B, C & E మాత్రమే",
+    "A, B & D మాత్రమే"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Business Studies; subject=Business and Management"
+  },
+  {
+   "type": "mcq",
+   "questionText": "భారత ప్రభుత్వ పరిశ్రమ విధాన మరియు ప్రమోషన్ విభాగం వద్ద నమోదు చేసిన స్టార్ట్-అప్స్, కొన్ని షరతులతో 'ఏంజెల్ టాక్స్' చెల్లింపు నుండి మినహాయించబడ్డాయి. ఈ పన్ను సూచిస్తుంది,",
+   "options": [
+    "కొత్తగా లిస్టెడ్ స్టార్ట్-అప్ కంపెనీలు షేర్లను జారీ చేయడం ద్వారా సేకరించిన మూలధనంపై చెల్లించవలసిన పన్ను, ఇక్కడ షేర్ ధర విక్రయించిన షేర్ల న్యాయ మార్కెట్ విలువ కంటే ఎక్కువగా కనిపిస్తుంది.",
+    "స్టార్ట్-అప్స్ ఎక్కువ విజయ శాతం కారణంగా తక్కువ వడ్డీ రేటుతో రుణం పొందితే చెల్లించవలసిన పన్ను.",
+    "లిస్టెడ్ కాని కంపెనీలు షేర్లను జారీ చేయడం ద్వారా సేకరించిన మూలధనంపై చెల్లించవలసిన పన్ను, ఇక్కడ షేర్ ధర విక్రయించిన షేర్ల న్యాయ మార్కెట్ విలువ కంటే ఎక్కువగా కనిపిస్తుంది.",
+    "స్టార్ట్-అప్స్ వారి వార్షిక ఆదాయం వారి న్యాయ మార్కెట్ విలువ ప్రకారం నిర్దేశిత పరిమితిని దాటినప్పుడు చెల్లించవలసిన పన్ను."
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Business Studies; subject=Finance and Investment"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఒక వ్యక్తి మొదటి రెండు సంవత్సరాలకు 6% వార్షిక వడ్డీ రేటుతో, తదుపరి మూడు సంవత్సరాలకు 9% వార్షిక వడ్డీ రేటుతో, మరియు ఐదు సంవత్సరాల తర్వాతి కాలానికి 12% వార్షిక వడ్డీ రేటుతో కొంత డబ్బు అప్పుగా తీసుకున్నాడు. అతను ఏడు సంవత్సరాల చివరలో మొత్తం సాదా వడ్డీగా రూ. 49,140 చెల్లిస్తే, అతను ఎంత డబ్బు అప్పుగా తీసుకున్నాడు?",
+   "options": [
+    "రూ. 76,100",
+    "రూ. 71,300",
+    "రూ. 78,000",
+    "రూ. 74,600"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Business Studies; subject=Finance and Investment"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2016 అక్టోబర్‌లో ప్రపంచ బ్యాంక్ మరియు DIPP జారీ చేసిన వ్యాపార నిర్వహణ సౌలభ్య ర్యాంకింగ్‌లో ఏ రెండు రాష్ట్రాలు సంయుక్తంగా మొదటి స్థానంలో నిలిచాయి?",
+   "options": [
+    "గుజరాత్ మరియు తెలంగాణ",
+    "తెలంగాణ మరియు ఛత్తీస్‌గఢ్",
+    "గుజరాత్ మరియు ఆంధ్రప్రదేశ్",
+    "ఆంధ్రప్రదేశ్ మరియు తెలంగాణ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Business Studies; subject=Business and Management"
+  },
+  {
+   "type": "mcq",
+   "questionText": "భారతదేశంలో సూక్ష్మ ఆర్థిక సంస్థల లక్ష్యాలలో ఏది కాదు?",
+   "options": [
+    "పేదరిక నిర్మూలన",
+    "జీవన ప్రమాణాల మెరుగుదల",
+    "పేదల క్రెడిట్ స్కోర్ మెరుగుదల",
+    "ఆర్థిక సమావేశం ప్రోత్సాహం"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Business Studies; subject=Economics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "భారతదేశంలో 100 రూపాయల కరెన్సీ నోటుపై ఎవరి సంతకం ఉంటుంది?",
+   "options": [
+    "గవర్నర్, రిజర్వ్ బ్యాంక్ ఆఫ్ ఇండియా",
+    "కార్యదర్శి, ఆర్థిక మంత్రిత్వ శాఖ",
+    "భారత ఆర్థిక మంత్రి",
+    "భారత ప్రధాన మంత్రి"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Business Studies; subject=Finance and Investment"
+  },
+  {
+   "type": "mcq",
+   "questionText": "రాజ్ రూ. 8000 రుణంగా తీసుకున్నప్పుడు, 10% వార్షిక సమీకృత వడ్డీతో 3 సంవత్సరాలకు ఎంత వడ్డీ చెల్లించాలి?",
+   "options": [
+    "రూ. 3200",
+    "రూ. 2700",
+    "రూ. 2648",
+    "రూ. 2555"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Business Studies; subject=Finance and Investment"
+  },
+  {
+   "type": "mcq",
+   "questionText": "క్రింది వాటిలో ఏది లైన్ మేనేజర్ల మానవ వనరుల నిర్వహణ బాధ్యత?",
+   "options": [
+    "ప్రమోట్ చేయదగిన ఉద్యోగులను చూపించే వ్యక్తిగత ప్రణాళికలను అభివృద్ధి చేయడం",
+    "శిక్షణా పదార్థాలు మరియు దిశానిర్దేశ పత్రాలు మరియు అవుట్‌లైన్‌లను సిద్ధం చేయడం",
+    "ఉద్యోగ విశ్లేషకులకు సహాయం చేయడం ద్వారా ప్రశ్నలో ఉన్న ఉద్యోగానికి ప్రత్యేకమైన విధులు మరియు బాధ్యతలను జాబితా చేయడం",
+    "ప్రతి ఉద్యోగం యొక్క సంబంధిత విలువను నిర్ణయించడానికి ఉద్దేశించిన ఉద్యోగ మూల్యాంకన విధానాలను నిర్వహించడం"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Business Studies; subject=Business and Management"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2 సంవత్సరాలు 9 నెలల పాటు 8% సాదా వడ్డీ రేటుతో పెట్టుబడి పెట్టిన డబ్బు మొత్తము కాలం ముగిసే సరికి రూ. 732 అయ్యింది. మొదట పెట్టుబడి పెట్టిన మొత్తం ఎంత?",
+   "options": [
+    "రూ. 600",
+    "రూ. 575",
+    "రూ. 500",
+    "రూ. 550"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Business Studies; subject=Finance and Investment"
+  },
+  {
+   "type": "mcq",
+   "questionText": "డిసెంబర్ 2020లో భారత అసోసియేటెడ్ చాంబర్స్ ఆఫ్ కామర్స్ అండ్ ఇండస్ట్రీ (అసోచామ్) అధ్యక్షుడిగా ఎవరు నియమించబడ్డారు?",
+   "options": [
+    "ప్రదీప్ గోయెల్",
+    "అనిల్ భాటియా",
+    "నిరంజన్ హీరానందాని",
+    "వినీత్ అగర్వాల్"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Business Studies; subject=Business and Management"
+  },
+  {
+   "type": "mcq",
+   "questionText": "A రూ. 5000ని 2 సంవత్సరాలకు మరియు రూ. 3000ని 4 సంవత్సరాలకు అప్పుగా ఇచ్చాడు. ఈ రెండు అప్పులకు సాదారణ వడ్డీ రేటు ఒకటే. మొత్తం వడ్డీ రూ. 2200 అయితే వడ్డీ రేటు ______.",
+   "options": [
+    "7%",
+    "8%",
+    "10%",
+    "12%"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Business Studies; subject=Finance and Investment"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2009లో భారతదేశంలో పేదరికం అంచనా విధానాన్ని సమీక్షించడానికి ఏర్పాటైన నిపుణుల బృందానికి ఎవరు నాయకత్వం వహించారు?",
+   "options": [
+    "వి.ఎం. దాండేకర్",
+    "ఎల్.ఆర్. జైన్",
+    "మార్టిన్ రవిలియన్",
+    "ఎస్.డి. టెండూల్కర్"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Business Studies; subject=Economics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "భారత బ్యాంకు ఏ సంవత్సరంలో స్థాపించబడింది?",
+   "options": [
+    "1955",
+    "1949",
+    "1956",
+    "1906"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Business Studies; subject=Finance and Investment"
+  },
+  {
+   "type": "mcq",
+   "questionText": "గత పది సంవత్సరాలలో, భారతదేశంలో ఏ రంగంలో విదేశీ ప్రత్యక్ష పెట్టుబడులు (FDI) అత్యధికంగా ఉన్నాయి?",
+   "options": [
+    "సేవలు",
+    "ఆహార ప్రాసెసింగ్",
+    "టెలికమ్యూనికేషన్స్",
+    "పెస్టిసైడ్స్"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Business Studies; subject=Economics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "క్రింది వారిలో ఎవరు మేనేజ్‌మెంట్ డెవలప్‌మెంట్ ప్రోగ్రామ్ యొక్క బహుళ మేనేజ్‌మెంట్ సాంకేతికతలను అభివృద్ధి చేశారు?",
+   "options": [
+    "చార్లెస్ పి మెకార్మిక్",
+    "చార్లెస్ బాబేజ్",
+    "మైక్ థాంప్సన్",
+    "గ్యారీ డెస్లర్"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Business Studies; subject=Business and Management"
+  },
+  {
+   "type": "mcq",
+   "questionText": "నిర్ణయాలు తీసుకోవడంలో లక్ష్యం ఏమిటి?",
+   "options": [
+    "సరైన ఎంపిక చేయడం",
+    "మంచి ఎంపిక చేయడం",
+    "సాహసోపేతమైన ఎంపిక చేయడం",
+    "బలపరచబడిన ఎంపిక చేయడం"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Business Studies; subject=Business and Management"
+  },
+  {
+   "type": "mcq",
+   "questionText": "16(2/3)% వార్షిక వడ్డీ రేటుతో 3 సంవత్సరాల పాటు ఒక నిర్దిష్ట మొత్తం పై సమ్మేళన వడ్డీ రూ. 12,700. అదే మొత్తం పై అదే వడ్డీ రేటుతో మరియు అదే కాలానికి సాదా వడ్డీ ఎంత?",
+   "options": [
+    "రూ. 9,600",
+    "రూ. 10,800",
+    "రూ. 12,000",
+    "రూ. 10,200"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Business Studies; subject=Finance and Investment"
+  },
+  {
+   "type": "mcq",
+   "questionText": "A మరియు B యొక్క ఆదాయాల మొత్తం, C మరియు D యొక్క ఆదాయాల కంటే ఎక్కువ. A మరియు C యొక్క ఆదాయాల మొత్తం, B మరియు D యొక్క ఆదాయాల సమానంగా ఉంది. అంతేకాకుండా, A యొక్క ఆదాయం, B మరియు D యొక్క ఆదాయాల మొత్తానికి సగం. ఎవరి ఆదాయం అత్యధికం?",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Business Studies; subject=Economics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఒక మొత్తం పై 17% వడ్డీ రేటుతో 2 సంవత్సరాల (ప్రతి సంవత్సరం చక్రవడ్డీ) చక్రవడ్డీ మరియు సాదా వడ్డీ మధ్య వ్యత్యాసం రూ. 433.50 అయితే, ఆ మొత్తం (రూ. లో) ఎంత?",
+   "options": [
+    "12,000",
+    "20,000",
+    "15,000",
+    "25,000"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Business Studies; subject=Finance and Investment"
+  },
+  {
+   "type": "mcq",
+   "questionText": "అనేక పరిశ్రమలు, ఉద్యోగాలు మరియు వృత్తుల్లో పనిచేసే కార్మికులను కలిగి ఉండే సంఘాన్ని ________ అని అంటారు.",
+   "options": [
+    "పరిశ్రమ సంఘం",
+    "సామాన్య సంఘం",
+    "వృత్తి సంఘం",
+    "ప్రాంత-కమ్-పరిశ్రమ స్థాయి సంఘం"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Business Studies; subject=Business and Management"
+  },
+  {
+   "type": "mcq",
+   "questionText": "క్రింది పారిశ్రామిక సంబంధాల దృష్టికోణాలలో ఏది ఆర్థిక (వేతనాలు మరియు ప్రయోజనాలు) మరియు రాజకీయ (నియంత్రణ) శక్తిని వినియోగించడానికి రెండు పక్షాలు ప్రయత్నిస్తాయి (మరియు అవకాశాన్ని కలిగి ఉంటాయి) అనే అనుమానంపై ఆధారపడి ఉంటుంది?",
+   "options": [
+    "బహుళ దృష్టికోణం",
+    "ఏకైక దృష్టికోణం",
+    "మూలగామి దృష్టికోణం",
+    "ట్రస్టీషిప్ దృష్టికోణం"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Business Studies; subject=Business and Management"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2018 జూలై-సెప్టెంబర్ త్రైమాసికంలో భారత జిడిపి వృద్ధి రేటు ఎంత?",
+   "options": [
+    "8.1 శాతం",
+    "6.6 శాతం",
+    "7.6 శాతం",
+    "7.1 శాతం"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Business Studies; subject=Economics"
+  }
+ ]
+}

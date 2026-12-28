@@ -1,0 +1,432 @@
+{
+ "name": "Tamil MILU — Law & Governance",
+ "description": "Real benchmark MCQ from AI4Bharat MILU-1.5 (Tamil, validation split), Law & Governance domain. Original question/options/answer unmodified.",
+ "language": "tamil",
+ "category": "law-governance",
+ "difficulty": "medium",
+ "source": "AI4Bharat MILU-1.5 (validation split)",
+ "sourceUrl": "https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+ "license": "CC-BY-4.0",
+ "questions": [
+  {
+   "type": "mcq",
+   "questionText": "ஜனவரி 2020 இல், இந்தியா, இந்தியப் பெருங்கடல் பகுதியில் கடல் பாதுகாப்பை உறுதிப்படுத்தவும், நுண்ணறிவு தகவல்களை பகிர்ந்து கொள்ளவும், கீழ்க்கண்ட எந்த நாடுகளுடன் ஒத்துழைப்பை மேலும் வலுப்படுத்த ஒப்புக்கொண்டது?",
+   "options": [
+    "மாலத்தீவு",
+    "இலங்கை",
+    "பூடான்",
+    "நேபாளம்"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Law & Governance; subject=Defense and Security"
+  },
+  {
+   "type": "mcq",
+   "questionText": "மே 2019ல் 24வது கடற்படை தளபதியாக நியமிக்கப்பட்டவர் யார்?",
+   "options": [
+    "பிமல் வர்மா",
+    "கரம்பீர் சிங்",
+    "சுரிந்தர் பால் சிங்",
+    "சுனில் லாம்பா"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Law & Governance; subject=Defense and Security"
+  },
+  {
+   "type": "mcq",
+   "questionText": "இந்தியாவின் ஜனாதிபதி அல்லது துணை ஜனாதிபதி தேர்தலுக்கான சந்தேகங்கள் மற்றும் சர்ச்சைகளை தீர்மானிப்பவர் யார்?",
+   "options": [
+    "இந்திய தேர்தல் ஆணையம்",
+    "இந்திய உச்ச நீதிமன்றம்",
+    "கூட்டு நாடாளுமன்றக் குழு",
+    "இந்திய சட்ட மா.வழக்கறிஞர்"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "1907 ஆம் ஆண்டு காங்கிரஸ் கூட்டத்தில் மிதவாதிகளுக்கும் தீவிரவாதிகளுக்கும் இடையிலான முக்கியமான வேறுபாடு எது?",
+   "options": [
+    "சத்யாகிரகா",
+    "சுவராஜ்",
+    "கல்வி",
+    "புறக்கணிப்பு"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "மத்தியகால அரசாங்கம் ஒரு கலப்பு அமைப்பாக இருந்தது. இது ஒரு இணைப்பு ஆகும்,",
+   "options": [
+    "பெர்சோ-அரபிக், துர்கோ-மங்கோல் (மத்திய ஆசிய)",
+    "பெர்சோ-அரபிக், துர்கோ-மங்கோல் - இந்திய கூறுகள்",
+    "பெர்சோ-அரபிக்",
+    "துர்கோ-மங்கோல் (மத்திய ஆசிய)"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "இந்திய மாநிலத்தின் சட்டமன்ற சபையின் மொத்த உறுப்பினர்களின் அதிகபட்ச வரம்பு _______ ஆகும்.",
+   "options": [
+    "சட்டமன்றத்தின் மொத்த உறுப்பினர்களின் 1/2",
+    "சட்டமன்றத்தின் மொத்த உறுப்பினர்களின் 1/3",
+    "சட்டமன்றத்தின் மொத்த உறுப்பினர்களின் 1/4",
+    "சட்டமன்றத்தின் மொத்த உறுப்பினர்களின் 1/5"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "பின்வரும் யாரும் வரைவு குழுவின் உறுப்பினராக இல்லை?",
+   "options": [
+    "கே.எம். முன்ஷி",
+    "அல்லாடி கிருஷ்ணசாமி ஐயர்",
+    "பட்டாபி சீதாராமையா",
+    "கிருஷ்ணமாச்சாரி"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Law & Governance; subject=Law and Ethics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "அக்ரமன்-II பயிற்சி எந்த மாநிலத்தில் இந்திய இராணுவத்தால் நடத்தப்பட்டது?",
+   "options": [
+    "கோவா",
+    "ஒடிசா",
+    "காஷ்மீர்",
+    "ராஜஸ்தான்"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Law & Governance; subject=Defense and Security"
+  },
+  {
+   "type": "mcq",
+   "questionText": "எந்த சட்டத்தின் மூலம், சட்டமன்ற உறுப்பினர்கள் பட்ஜெட்டை விமர்சிக்க முடியாது?",
+   "options": [
+    "இந்திய கவுன்சில் சட்டம்-1892",
+    "இந்திய கவுன்சில் சட்டம்-1861",
+    "இந்திய கவுன்சில் சட்டம்-1909",
+    "இந்திய அரசின் சட்டம்-1919"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ஜம்மு மற்றும் காஷ்மீர் மாநில மனித உரிமைகள் ஆணையம் ________ முதல் செயலிழந்தது.",
+   "options": [
+    "31ஆம் அக்டோபர் 2019",
+    "15ஆம் ஆகஸ்ட் 2019",
+    "31ஆம் டிசம்பர் 2019",
+    "1ஆம் ஜனவரி 2020"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Law & Governance; subject=Ethics and Human Rights"
+  },
+  {
+   "type": "mcq",
+   "questionText": "பிப்ரவரி - மார்ச் 2022 இல் நடைபெற்ற மாநில சட்டமன்றத் தேர்தலில், ஆம் ஆத்மி கட்சி (AAP) கீழ்க்கண்ட எந்த மாநிலத்தில் அரசு அமைத்தது?",
+   "options": [
+    "கோவா",
+    "மணிப்பூர்",
+    "உத்தரப் பிரதேசம்",
+    "பஞ்சாப்"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "இந்திய அரசியலமைப்பில் 'நல রাষ্ট্রம்' என்ற கருத்து எங்கு அடங்கியுள்ளது?",
+   "options": [
+    "முன்னுரை",
+    "மாநிலக் கொள்கை வழிகாட்டும் கோட்பாடுகள்",
+    "அடிப்படை உரிமைகள்",
+    "ஏழாவது அட்டவணை"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Law & Governance; subject=Law and Ethics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "1989 ஆம் ஆண்டின் திட்டசார்ந்த சாதிகள் மற்றும் பழங்குடியினர் (அடக்குமுறைகளைத் தடுக்க) சட்டத்தில் எத்தனை பிரிவுகள் உள்ளன?",
+   "options": [
+    "18",
+    "22",
+    "23",
+    "27"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Law & Governance; subject=Law and Ethics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "இந்திய அரசியலமைப்பில் அடிப்படை உரிமைகள் எந்த பகுதியில் கொடுக்கப்பட்டுள்ளன?",
+   "options": [
+    "பகுதி I",
+    "பகுதி II",
+    "பகுதி III",
+    "பகுதி IV"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Law & Governance; subject=Law and Ethics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ஒரு ______ என்பது ஒரு கீழமை நீதிமன்றம் அல்லது பொது அதிகாரம் ஒரு அதிகாரப்பூர்வ கடமையை சரியாக செய்ய உத்தரவிடும் நீதிமன்ற உத்தரவு ஆகும்.",
+   "options": [
+    "மண்டமஸ் உத்தரவு",
+    "கோ-வாரண்டோ உத்தரவு",
+    "ஹேபியஸ் கார்ப்பஸ் உத்தரவு",
+    "தடை உத்தரவு"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Law & Governance; subject=Law and Ethics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "தேசிய மனித உரிமைகள் ஆணையத்தின் தலைவர் மற்றும் பிற உறுப்பினர்களின் நியமன பரிந்துரைகளுக்காக அமைக்கப்பட்ட குழுவின் உறுப்பினராக இல்லாதவர் யார்?",
+   "options": [
+    "முதலமைச்சர்",
+    "மக்களவையின் சபாநாயகர்",
+    "மக்களவையின் எதிர்க்கட்சித் தலைவர்",
+    "மாநிலங்களவையின் தலைவர்"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Law & Governance; subject=Ethics and Human Rights"
+  },
+  {
+   "type": "mcq",
+   "questionText": "இந்திய குற்றவியல் சட்டம் எந்த ஆண்டில் அமலுக்கு வந்தது?",
+   "options": [
+    "1860",
+    "1862",
+    "1865",
+    "1875"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Law & Governance; subject=Law and Ethics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "இந்திய அரசியலமைப்பின் எந்த கட்டுரை மத்திய விழிப்புணர்வு ஆணையத்தை விவரிக்கிறது?",
+   "options": [
+    "கட்டுரை 268",
+    "கட்டுரை 280",
+    "கட்டுரை 276",
+    "மேலே கூறிய எதுவும் இல்லை"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Law & Governance; subject=Law and Ethics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "மூன்று நிலை பஞ்சாயத்து ராஜ் அமைப்பில் மத்திய நிலை யூனிட் எது?",
+   "options": [
+    "கிராம பஞ்சாயத்து",
+    "பஞ்சாயத்து சமிதி",
+    "ஜிலா பரிஷத்",
+    "கிராம சபா"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ஹிலாரி கிளிண்டனின் புதிய புத்தகம் ஜூன், 2014ல் வெளியிடப்பட்டது, அது எது?",
+   "options": [
+    "லிவிங் ஹிஸ்டரி",
+    "ஹார்ட் சாய்சஸ்",
+    "அ டெரிபிள் பியூட்டி",
+    "த கேர்ல் ஆன் த ட்ரெயின்"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "நீங்கள் நேர்மையானவராக அறியப்பட்ட மூத்த அரசு ஊழியர். உங்கள் மாவட்டத்தில் உள்ள பெரும்பாலான கிராமங்களில் பிற குழுக்களால் தாழ்ந்த சாதியினராகக் கருதப்படும் மக்களுக்கு சமூக நீதி வழங்குவதற்காக பணியாற்றும் ஒரு குழு செயற்பாட்டாளர்களால் அணுகப்படுகிறீர்கள். இந்த கிராமங்களில் பல புத்திஸ்ட் குடும்பங்கள் சமூக புறக்கணிப்பை எதிர்கொண்டு துயரமான நிலைகளில் வாழ்ந்து வருகின்றனர். சமூக அடுக்குமுறைக்கு எதிராக இருப்பதால், இந்த இயக்கத்திற்கு ஆதரவு அளித்து அதில் சுறுசுறுப்பாக பங்கேற்குமாறு செயற்பாட்டாளர்கள் உங்களை விரும்புகிறார்கள். அரசின் நடத்தல் விதிகள், இந்த மக்களின் நிலைமையை விமர்சிப்பதற்கான செயல்பாடுகளில் அரசு ஊழியர்கள் பங்கேற்கக் கூடாது என்று தடை செய்கின்றன. இந்த சூழ்நிலையில், கீழே கொடுக்கப்பட்டுள்ள விருப்பங்களில் எந்த சரியான நடவடிக்கையை நீங்கள் தேர்வு செய்வீர்கள்?",
+   "options": [
+    "உயர் சாதியினரின் ஆதிக்கத்தால் பெரும்பாலான மக்களுக்கு நீதி மறுக்கப்படுகிறது என்பதை நீங்கள் அறிந்துள்ளீர்கள், எனவே இந்த குழுவிற்கு முழு ஆதரவை உறுதிசெய்து, இந்த பிரச்சினையுடன் தொடர்புடைய நீண்டகால மாற்றத்திற்கான நடவடிக்கைகளை திட்டமிட வழிகாட்டுகிறீர்கள், இதுவே மிகவும் கடினமான பணியாக இருந்தாலும்.",
+    "சமூக நீதி பிரச்சினையுடன் தொடர்புடைய எந்த செயல்பாடுகளையும் செய்ய இந்த குழுவைத் தடுக்கவும், ஏனெனில் இது சம்பந்தப்பட்ட மக்களின் பிரச்சினையை மேலும் மோசமாக்கும்.",
+    "நடத்தல் விதிகள் உங்களை இதுபோன்ற எந்தவொரு செயல்பாட்டிலும் பங்கேற்க அனுமதிக்காது என்பதையும், இவ்வளவு உயர்ந்த கல்வியறிவு கொண்டவர்களுக்கே இந்த மக்களுக்காக எந்தவிதமான கருணையும் இல்லை என்பதையும் நீங்கள் அறிந்துள்ளீர்கள் என்பதையும் குழுவிற்கு விளக்கவும்.",
+    "இந்த பிரச்சினையுடன் தொடர்புடைய எந்தவொரு வன்முறையையும் தவிர்க்க, இந்த குழுவிற்கு முழு நெறிமுறை ஆதரவு மற்றும் தேவையான உதவியை வழங்குவதாக உறுதியளிக்கவும், ஆனால் தனிப்பட்ட முறையில் திட்டத்தில் ஈடுபடாமல் இருக்கவும், ஏனெனில் உயர்ந்த சாதியினரும், உயர் நிலை அரசு அதிகாரிகளும் இந்த மக்களுக்கு எதிரான சமூக புறக்கணிப்பை ஆதரிக்கின்றனர்."
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Law & Governance; subject=Ethics and Human Rights"
+  },
+  {
+   "type": "mcq",
+   "questionText": "இந்தியாவில், பின்வரும் எந்த அமைப்பு அரசியலமைப்புச் சட்டத்தின்படி இயங்குகிறது?",
+   "options": [
+    "நீதி ஆயோக்",
+    "தேசிய மனித உரிமைகள் ஆணையம்",
+    "மத்திய கண்காணிப்பு ஆணையம்",
+    "நிதி ஆணையம்"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Law & Governance; subject=Law and Ethics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "தேர்தல் ஆணையரை நீக்கக்கூடியவர் யார்?",
+   "options": [
+    "முதன்மை தேர்தல் ஆணையர்",
+    "முதலமைச்சர்",
+    "முதன்மை தேர்தல் ஆணையரின் பரிந்துரையின் பேரில் குடியரசுத் தலைவர்",
+    "இந்திய தலைமை நீதிபதி"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "இந்தியாவின் முதல் சொந்தமாக உருவாக்கப்பட்ட அணு நீர்மூழ்கிக் கப்பலின் பெயர் என்ன?",
+   "options": [
+    "ஐஎன்எஸ் சிந்துகோஷ்",
+    "கே 15",
+    "ஐஎன்எஸ் அரிஹந்த்",
+    "ஐஎன்எஸ் விக்ரமாதித்யா"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Law & Governance; subject=Defense and Security"
+  },
+  {
+   "type": "mcq",
+   "questionText": "கீழ்க்கண்டவற்றில் எது சரியாக பொருந்துகிறது?",
+   "options": [
+    "a) திரிசூல் - தரை முதல் தரை ஏவுகணை",
+    "b) ப்ருதிவி - தரை முதல் வானில் ஏவுகணை",
+    "c) நாக் - டேங்க் எதிர்ப்பு ஏவுகணை",
+    "d) பினாகா - இலகு போராட்ட விமானம்"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Law & Governance; subject=Defense and Security"
+  },
+  {
+   "type": "mcq",
+   "questionText": "நிர்வாகத்தின் ஜனநாயகமயமாக்கல் என்பது எதன் முக்கிய நோக்கம் ஆகும்?",
+   "options": [
+    "பிரஜா மண்டல் இயக்கம்",
+    "மண்டி சதி",
+    "பிலாஸ்பூர் போராட்டம்",
+    "சம்பா எழுச்சி"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "கீழே கொடுக்கப்பட்டுள்ள அறிக்கையை ஆய்வு செய்து, எந்த வாதம்/வாதங்கள் அறிக்கைக்கு வலுவானவையாக உள்ளன என்பதைத் தேர்ந்தெடுக்கவும்- கேள்வி: சிங்கங்களை வேட்டையாடுவதில் முழுமையான தடை இருக்க வேண்டுமா? வாதம்: 1. ஆம், சிங்கங்களை வேட்டையாட அதிக பணம் செலவாகிறது. 2. இல்லை, சிங்க வேட்டையாட தடை விதிப்பதில் எந்த நன்மையும் இல்லை.",
+   "options": [
+    "வாதம் 1 மட்டுமே வலுவானது.",
+    "வாதம் 2 மட்டுமே வலுவானது.",
+    "வாதங்கள் 1 மற்றும் 2 வலுவானவை.",
+    "1 வலுவானதல்ல, 2 வலுவானதல்ல."
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Law & Governance; subject=Ethics and Human Rights"
+  },
+  {
+   "type": "mcq",
+   "questionText": "எந்த நாடு தனது முதல் ஹைட்ரஜன் குண்டு சோதனையை நடத்தியதாக அறிவித்துள்ளது?",
+   "options": [
+    "தென் கொரியா",
+    "வட கொரியா",
+    "சீனா",
+    "ஜப்பான்"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Law & Governance; subject=Defense and Security"
+  },
+  {
+   "type": "mcq",
+   "questionText": "லோக்பால் லோகோவில், விழிப்புணர்வு எதனால் பிரதிபலிக்கப்படுகிறது?",
+   "options": [
+    "மூன்று நிறங்கள்",
+    "அசோக் சக்கரம்",
+    "நீதிபதிகளின் மேடை",
+    "இரண்டு கைகள்"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ஒரு நபர் நகரத்திலிருந்து மிகவும் தூரத்தில் உள்ள ஒரு தொலைதூர கிராமத்தில் வசிக்கிறார், மேலும் பேருந்து நிறுத்தமும் அந்த கிராமத்திலிருந்து மூன்று மணி நேர தூரத்தில் உள்ளது. அந்த கிராமவாசியின் நிலத்தை வலுக்கட்டாயமாக பிடிக்க அவரது நில உரிமையாளர் முயற்சி செய்கிறார். நீங்கள் மாவட்ட நீதிபதி மற்றும் ஒரு மாநில அமைச்சரால் அழைக்கப்பட்ட கூட்டத்தில் பிஸியாக இருக்கிறீர்கள். கிராமவாசி பேருந்தில் மற்றும் நடந்து வந்து உங்களை சந்தித்து, சக்திவாய்ந்த நில உரிமையாளரிடமிருந்து பாதுகாப்பு கோரி விண்ணப்பம் அளிக்க வந்துள்ளார். கிராமவாசி ஒரு மணி நேரமாக கூட்டம் நடக்கும் மண்டபத்திற்கு வெளியே காத்திருக்கிறார். நீங்கள் கூட்டத்திலிருந்து வெளியே வந்து மற்றொரு கூட்டத்திற்கு விரைந்து செல்கிறீர்கள். கிராமவாசி தனது விண்ணப்பத்தை அளிக்க உங்களை பின்தொடர்கிறார். நீங்கள் என்ன செய்வீர்கள்?",
+   "options": [
+    "இந்த விவகாரம் ஒரு இளைய அதிகாரியால் கையாளப்பட வேண்டும் என்று கூறி, அவர் அந்த அதிகாரிக்கு விண்ணப்பத்தை அளிக்க வேண்டும் என்று கூறுங்கள்.",
+    "உங்கள் மூத்த துணை அதிகாரிகளில் ஒருவரை அழைத்து, கிராமவாசியின் பிரச்சினையை தீர்க்கச் சொல்லுங்கள்.",
+    "நீங்கள் அடுத்த கூட்டத்திலிருந்து திரும்பி வர இன்னும் இரண்டு மணி நேரம் காத்திருக்கச் சொல்லுங்கள்.",
+    "விரைவாக அவரது விண்ணப்பத்தை வாங்கி, அவரது பிரச்சினை தொடர்பாக சில தொடர்புடைய கேள்விகளை கேட்டு, பின்னர் கூட்டத்திற்குச் செல்லுங்கள்."
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Law & Governance; subject=Ethics and Human Rights"
+  }
+ ]
+}

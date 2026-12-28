@@ -1,0 +1,432 @@
+{
+ "name": "Malayalam MILU — Science",
+ "description": "Real benchmark MCQ from AI4Bharat MILU-1.5 (Malayalam, validation split), Science domain. Original question/options/answer unmodified.",
+ "language": "malayalam",
+ "category": "science",
+ "difficulty": "medium",
+ "source": "AI4Bharat MILU-1.5 (validation split)",
+ "sourceUrl": "https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+ "license": "CC-BY-4.0",
+ "questions": [
+  {
+   "type": "mcq",
+   "questionText": "1010101 ന്റെ 2’s കോംപ്ലിമെന്റ് ______ ആണ്.",
+   "options": [
+    "0101010",
+    "1110011",
+    "0101011",
+    "1101010"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Science; subject=Computer Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "താഴെ പറയുന്നവയിൽ ഏതാണ് ഉപരിതല പ്രതിഭാസം?",
+   "options": [
+    "കായിക്കൽ",
+    "ഉരുകൽ",
+    "വാഷ്പീകരണം",
+    "മരവിക്കൽ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Science; subject=Chemistry"
+  },
+  {
+   "type": "mcq",
+   "questionText": "നൽകിയിരിക്കുന്ന പ്രസ്താവന(കൾ)യും നിഗമനങ്ങളും ശ്രദ്ധാപൂർവ്വം വായിച്ച് പ്രസ്താവന(കൾ)യിൽ നിന്ന് തർക്കപരമായി എന്താണ് അനുഗമിക്കുന്നതെന്ന് തിരഞ്ഞെടുക്കുക. പ്രസ്താവന: രാം ശ്യാമിനെയും കൃഷ്ണനെയും അപേക്ഷിച്ച് മൂത്തവനാണ്. കൃഷ്ണൻ ശ്യാമിനേക്കാൾ ഇളയവനാണ്. നിഗമനങ്ങൾ: I. കൃഷ്ണൻ ഏറ്റവും ഇളയവനാണ്. II. കൃഷ്ണൻ ശ്യാമിനേക്കാൾ 2 വർഷം ഇളയവനാണ്.",
+   "options": [
+    "I ഉം II ഉം അനുഗമിക്കുന്നു",
+    "നിഗമനം I മാത്രം അനുഗമിക്കുന്നു",
+    "നിഗമനം II മാത്രം അനുഗമിക്കുന്നു",
+    "I ഉം II ഉം ഒന്നും അനുഗമിക്കുന്നില്ല"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Science; subject=Logical Reasoning"
+  },
+  {
+   "type": "mcq",
+   "questionText": "O, P, Q, R, S, T എന്നിങ്ങനെ ആറു സഹോദരിമാർ ഉണ്ട്, ഇവർക്ക് നെയ്ത്തിൽ നല്ല കഴിവുണ്ട്. T, S-നെക്കാൾ നല്ലതാണ്. Q, R-നെക്കാൾ നല്ലതാണ്. O, P-നെക്കാൾ നല്ലതാണ്. Q, P-നെക്കാൾ നല്ലതല്ല. S, O-നെക്കാൾ നല്ലതാണ്. ഇവരിൽ ആരാണ് നെയ്ത്തിൽ ഏറ്റവും മികച്ചത്?",
+   "options": [
+    "P",
+    "O",
+    "T",
+    "S"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Science; subject=Logical Reasoning"
+  },
+  {
+   "type": "mcq",
+   "questionText": "കൊളസ്‌ട്രോൾ എന്താണ്?",
+   "options": [
+    "ക്ലോറോഫില്ലിന്റെ ഒരു തരം",
+    "മൃഗങ്ങളുടെ കൊഴുപ്പിൽ കാണപ്പെടുന്ന കൊഴുപ്പുള്ള ആൽക്കഹോൾ",
+    "ക്ലോറോഫോമിന്റെ വ്യുത്പന്നം",
+    "ക്രോമിയം ഉപ്പ്"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Science; subject=Biology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഒരു കോഡിംഗ് സിസ്റ്റത്തിൽ, GODREJ എന്നത് KFSEPH എന്ന് എഴുതിയിരിക്കുന്നു. അത്തരമൊരു കോഡിംഗ് സിസ്റ്റത്തിൽ, RED എന്നത് എഴുതുന്നത് എങ്ങനെ ആയിരിക്കും?",
+   "options": [
+    "EPH",
+    "ESF",
+    "SFE",
+    "EFS"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Science; subject=Computer Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "താഴെ നൽകിയിരിക്കുന്ന ചോദ്യത്തിൽ ചില പ്രസ്താവനകൾക്കും ചില നിഗമനങ്ങൾക്കും ശേഷം നൽകിയിരിക്കുന്നു. സാധാരണയായി അറിയപ്പെടുന്ന വസ്തുതകളിൽ നിന്ന് വ്യത്യാസപ്പെടുന്നുവെങ്കിലും നൽകിയിരിക്കുന്ന പ്രസ്താവനകൾ സത്യമായാണ് കണക്കാക്കുന്നത്, എല്ലാ നിഗമനങ്ങളും വായിച്ച്, നൽകിയിരിക്കുന്ന നിഗമനങ്ങളിൽ ഏത് പ്രസ്താവനകളെ ലജിക്കലായി പിന്തുടരുന്നു എന്ന് തീരുമാനിക്കുക. പ്രസ്താവനകൾ: I. ചില പേനകൾ കപ്പുകളാണ്. II. എല്ലാ കപ്പുകളും തളികകളാണ്. നിഗമനങ്ങൾ: I. എല്ലാ പേനകളും തളികകളാണ്. II. ഒരു തളികയും പേനയല്ല. III. എല്ലാ കപ്പുകളും പേനകളാണ്.",
+   "options": [
+    "മാത്രം I",
+    "മാത്രം II",
+    "മാത്രം III",
+    "ഇവയിൽ ഒന്നുമല്ല"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Science; subject=Logical Reasoning"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഫോട്ടോസിന്തസിസിൽ ഹരിതസസ്യങ്ങൾ പുറത്തുവിടുന്ന വാതകം ഏതാണ്?",
+   "options": [
+    "ഓക്സിജൻ",
+    "നൈട്രജൻ",
+    "കാർബൺ-ഡൈഓക്സൈഡ്",
+    "ജലവാഷ്പം"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Science; subject=Biology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ലെബനോൻ സ്ഫോടനത്തിൽ സ്ഫോടനത്തിന് കാരണമായ രാസവസ്തു ഏതാണ്?",
+   "options": [
+    "സോഡിയം നൈട്രേറ്റ്",
+    "അമോണിയം നൈട്രേറ്റ്",
+    "ഫെറസ് സൾഫേറ്റ്",
+    "പൊട്ടാസ്യം സൾഫേറ്റ്"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Science; subject=Chemistry"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ചന്ദ്രന്റെ ഉപരിതലത്തിൽ ഒരു ബാലന്റെ ഭാരം 300 N ആണ്. ഭൂമിയുടെ ഉപരിതലത്തിൽ ആ ബാലന്റെ ഭാരം ________ ആയിരിക്കും.",
+   "options": [
+    "50 N",
+    "300 N",
+    "5 N",
+    "1800 N"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Science; subject=Physics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ചുവപ്പ്, പിങ്ക്, നീല, പർപ്പിൾ എന്നീ പൂക്കളുടെ നിറങ്ങൾ പ്രധാനമായും _______ എന്ന പിഗ്മെന്റുകളിൽ നിന്നാണ് വരുന്നത്.",
+   "options": [
+    "ക്ലോറോഫിൽ",
+    "ആന്തോസയാനിൻസ്",
+    "ലൈകോപ്പീൻ",
+    "കരോട്ടിനോയിഡ്സ്"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Science; subject=Biology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഒരു DFD-യിൽ, ബാഹ്യ ഘടകങ്ങൾ പ്രതിനിധീകരിക്കുന്നത് ഏത് രൂപത്തിലാണ്?",
+   "options": [
+    "വൃത്തം",
+    "അണ്ഡാകാരം",
+    "വജ്രം",
+    "ചതുരം"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Science; subject=Computer Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "താഴെ കൊടുത്തിരിക്കുന്ന ചോദ്യത്തിൽ, നൽകിയിരിക്കുന്ന പരിഹാരങ്ങളിൽ നിന്ന് ബന്ധപ്പെട്ട അക്ഷരങ്ങൾ തിരഞ്ഞെടുക്കുക. TIN : PKV : : MNT : ?",
+   "options": [
+    "FSB",
+    "VPO",
+    "HOA",
+    "CTS"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Science; subject=Logical Reasoning"
+  },
+  {
+   "type": "mcq",
+   "questionText": "താഴെപ്പറയുന്ന ഗ്രഹങ്ങളിൽ ഏതിനാണ് ഭ്രമണ അച്ചുതണ്ട് വളരെ ചെരിഞ്ഞിരിക്കുന്നത്?",
+   "options": [
+    "ഭൂമി",
+    "യുറാനസ്",
+    "നെപ്റ്റ്യൂൺ",
+    "ജ്യൂപ്പിറ്റർ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Science; subject=Astronomy and Astrophysics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "പ്രോസസർ ഓപ്പറേറ്റിംഗ് സിസ്റ്റം അല്ല, പ്രോഗ്രാം നിർവഹിക്കുന്ന എല്ലാ മെമ്മറി റഫറൻസുകളും ഓപ്പറേറ്റിംഗ് സിസ്റ്റം മുൻകൂട്ടി കാണാൻ കഴിയില്ലാത്തതിനാൽ ________ ആവശ്യം പ്രോസസർ നിറവേറ്റണം.",
+   "options": [
+    "മെമ്മറി റീലൊക്കേഷൻ",
+    "മെമ്മറി പ്രൊട്ടക്ഷൻ",
+    "മെമ്മറി ഷെയറിംഗ്",
+    "മെമ്മറി ഓർഗനൈസേഷൻ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Science; subject=Computer Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ശൂന്യസ്ഥലത്ത് പൂരിപ്പിക്കാൻ ഏറ്റവും അനുയോജ്യമായ ഓപ്ഷൻ തിരഞ്ഞെടുക്കുക. 2020-ൽ ആകാശ നിരീക്ഷകരും ജ്യോതിശാസ്ത്ര പ്രേമികളും ആറ് ഗ്രഹണങ്ങൾ കാണാൻ കഴിയും, പക്ഷേ അവയിൽ മൂന്ന് മാത്രം ഇന്ത്യയിൽ ______ ആയിരിക്കും പ്രതീക്ഷിക്കുന്നത്.",
+   "options": [
+    "സ്പഷ്ടം",
+    "പ്രകടം",
+    "വെളിപ്പെടുത്തിയത്",
+    "ദൃശ്യമായ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Science; subject=Astronomy and Astrophysics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ടാക്സോണോമിക് കാഴ്ചപ്പാടിൽ നിന്ന് ശരിയായ ഗ്രൂപ്പ് ഏതാണ്?",
+   "options": [
+    "സീ-ഫാൻ, സീ-സ്റ്റാർ, സീ-പെൻ",
+    "ജെല്ലി-ഫിഷ്, സിൽവർ ഫിഷ്, സ്റ്റാർ ഫിഷ്",
+    "ഫോളാസ്, പില, കട്ടിൽഫിഷ്",
+    "എർത്ത്‌വോം, ഏക്കോൺവോം, ക്ലാം-വോം"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Science; subject=Biology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഒരു പ്രത്യേക കോഡ് ഭാഷയിൽ, PRIEST എന്നത് AVJMOK ആയി എഴുതിയിരിക്കുന്നു, FULL എന്നത് XYQQ ആയി എഴുതിയിരിക്കുന്നു. ആ ഭാഷയിൽ FLIRT എന്നത് എങ്ങനെ എഴുതും?",
+   "options": [
+    "XQJVK",
+    "RQJVK",
+    "XQJYK",
+    "XSJVK"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Science; subject=Computer Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "രിച പരീക്ഷയിൽ നൽകിയിരിക്കുന്ന പരമ്പരയാണ് താഴെ. താഴെ നൽകിയിരിക്കുന്ന ഓപ്ഷനുകളിൽ നിന്ന് പരമ്പര പൂർത്തിയാക്കുക. TAB, TTZBB, TTBBB, TTTYBBB, TTTCBBB, _______.",
+   "options": [
+    "TTTXBBB",
+    "TTTDBBB",
+    "TTTTXBBBB",
+    "TTTTDBBBB"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Science; subject=Logical Reasoning"
+  },
+  {
+   "type": "mcq",
+   "questionText": "താഴെപ്പറയുന്ന ജീവികളിൽ ഏതാണ് മറ്റു ജീവികളേക്കാൾ കൂടുതൽ കഴുത്ത് (സെർവിക്കൽ) മജ്ജാവ്രജങ്ങൾ ഉള്ളത്?",
+   "options": [
+    "സരിസൃപങ്ങൾ",
+    "ജിറാഫുകൾ",
+    "എലി",
+    "പക്ഷികൾ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Science; subject=Biology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "നൽകിയിരിക്കുന്ന പരിഗണനകളിൽ നിന്ന് ബന്ധപ്പെട്ട വാക്ക് തിരഞ്ഞെടുക്കുക. കൊതുക് : പ്രോബോസിസ് :: ആന : ?",
+   "options": [
+    "കൊമ്പുകൾ",
+    "പുല്ല്",
+    "കാടുകൾ",
+    "തുമ്പികൈ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Science; subject=Logical Reasoning"
+  },
+  {
+   "type": "mcq",
+   "questionText": "കൃത്രിമ ഗർഭധാരണത്തിനായി കന്നുകാലികളിൽ ഉപയോഗിക്കുന്ന ശുക്ലാണുക്കൾ സൂക്ഷിക്കുന്നത് :",
+   "options": [
+    "ദ്രവ നൈട്രജൻ",
+    "ഉണങ്ങിയ ഐസ്",
+    "ദ്രവ ഓക്സിജൻ",
+    "ദ്രവ അമോണിയ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Science; subject=Biology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "'ആണ്ട്' 'ഹൂട്ട്' എന്നതിനോട് ബന്ധപ്പെട്ടു നിൽക്കുന്നതുപോലെ 'തവള' '______' എന്നതിനോട് ബന്ധപ്പെട്ടു നിൽക്കുന്നു.",
+   "options": [
+    "ക്രോക്ക്",
+    "കാ",
+    "ക്വാക്ക്",
+    "കാക്കിള്"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Science; subject=Biology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഫോർട്രാൻ 77 നിശ്ചിത ഫോർമാറ്റിൽ നിര 2 മുതൽ 5 വരെ ഒരു സംഖ്യയുടെ ഉദ്ദേശ്യം എന്താണ്?",
+   "options": [
+    "ഒരു ജമ്പ് ലേബൽ അല്ലെങ്കിൽ ഫോർമാറ്റ് ലേബൽ",
+    "ജസ്റ്റാ ജമ്പ് ലേബൽ",
+    "ജസ്റ്റാ ഫോർമാറ്റ് ലേബൽ",
+    "ഇവയിൽ ഒന്നുമല്ല"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Science; subject=Computer Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "താഴെ പറയുന്നവയിൽ ഏത് ഫാഗോസൈറ്റിക് പ്രവർത്തനം നടത്തുന്നു?",
+   "options": [
+    "ന്യൂട്രോഫിൽസ്",
+    "ഇഓസിനോഫിൽസ്",
+    "പോളിമോർഫ്സ്",
+    "ബാസോഫിൽസ്"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Science; subject=Biology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "കണ്ണിന്റെ പന്ത് ഏകദേശം ഗോളാകൃതിയിലാണ്, ഇതിന്റെ വ്യാസം ഏകദേശം എത്രയാണ്?",
+   "options": [
+    "3.0 സെ.മീ",
+    "1 സെ.മീ",
+    "2.3 സെ.മീ",
+    "1.8 സെ.മീ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Science; subject=Biology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ക്യൂപ്രസ് ഓക്സൈഡിൽ ചെമ്പിന്റെ വാലൻസി എത്രയാണ്?",
+   "options": [
+    "4",
+    "3",
+    "2",
+    "1"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Science; subject=Chemistry"
+  },
+  {
+   "type": "mcq",
+   "questionText": "എണ്ണയുടെ പ്രത്യേക ഗുരുത്വം 0.7 ആണെങ്കിൽ, അതിന്റെ സാന്ദ്രത kg/m3 ൽ ______ ആയിരിക്കും.",
+   "options": [
+    "70",
+    "700",
+    "7",
+    "7000"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Science; subject=Physics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ശരീരത്തിലെ ഏറ്റവും വലിയ സീരസ് മെംബ്രെയിൻ ഏതാണ്?",
+   "options": [
+    "പെറിറ്റോണിയം",
+    "മ്യൂക്കോസ",
+    "സീറോസ",
+    "സബ്മ്യൂക്കോസ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Science; subject=Biology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "നൽകിയിരിക്കുന്ന അക്ഷര ശ്രേണിയിലെ ഒഴിവുകളിലേക്ക് ക്രമത്തിൽ വെച്ചാൽ ശ്രേണി പൂർത്തിയാക്കുന്ന അക്ഷരങ്ങളുടെ സംയോജനം തിരഞ്ഞെടുക്കുക. _q p p_p p_p p q_",
+   "options": [
+    "p q p q",
+    "p q q p",
+    "q q p p",
+    "q p p q"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Science; subject=Logical Reasoning"
+  }
+ ]
+}

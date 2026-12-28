@@ -1,0 +1,432 @@
+{
+ "name": "Telugu MILU — Health & Medicine",
+ "description": "Real benchmark MCQ from AI4Bharat MILU-1.5 (Telugu, validation split), Health & Medicine domain. Original question/options/answer unmodified.",
+ "language": "telugu",
+ "category": "health-medicine",
+ "difficulty": "medium",
+ "source": "AI4Bharat MILU-1.5 (validation split)",
+ "sourceUrl": "https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+ "license": "CC-BY-4.0",
+ "questions": [
+  {
+   "type": "mcq",
+   "questionText": "ముఖ పక్షవాతం అని కూడా పిలుస్తారు,",
+   "options": [
+    "ఎర్బ్ పక్షవాతం",
+    "క్లంప్కే పక్షవాతం",
+    "బెల్ పక్షవాతం",
+    "బ్రాచియల్ పక్షవాతం"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఎందుకు ఊరగాయలు ఎక్కువ కాలం నిల్వ చేయవచ్చు?",
+   "options": [
+    "నూనె మరియు ఉప్పు ఊరగాయను మృదువుగా చేయడంలో సహాయపడతాయి.",
+    "ఉప్పు అధిక సాంద్రతలో సూక్ష్మజీవులు పెరగలేవు.",
+    "ఉపయోగకరమైన సూక్ష్మజీవులు ఊరగాయల్లో సులభంగా పెరగగలవు.",
+    "హానికరమైన సూక్ష్మజీవులు ఊరగాయల సీసాలలో ప్రవేశించలేవు."
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "(a) WHO ప్రకారం: ఆరోగ్యం అనేది సంపూర్ణ శారీరక, మానసిక మరియు సామాజిక శ్రేయస్సు స్థితి, కేవలం వ్యాధి లేదా అస్వస్థత లేకపోవడం మాత్రమే కాదు. (b) మహాత్మా గాంధీ ప్రకారం శారీరక సౌలభ్యం అనేది ఆరోగ్యం. (c) పాల్ రస్సెల్ ప్రకారం, 'భూమిపై వ్యాధి అంతర్జాతీయంగా ఏదీ లేదు.' పైవాటిలో ఏవి సరైనవి?",
+   "options": [
+    "కేవలం (a)",
+    "కేవలం (c)",
+    "(a), (b) మరియు (c)",
+    "పైవాటిలో ఏవి కాదు"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "క్రింది వాటిని సరైన సమాధానంతో పూర్తి చేయండి. వాణిజ్యంగా అందుబాటులో ఉన్న గర్భధారణ గుర్తింపు కిట్లు ఎక్కువగా ________ యాంటీబాడీని ఉపయోగిస్తాయి.",
+   "options": [
+    "యాంటీ-ఈస్ట్రోజెన్",
+    "యాంటీ-హ్యూమన్ కొరియానిక్ గోనాడోట్రోపిన్",
+    "యాంటీ-ఆక్సిటోసిన్",
+    "యాంటీ-సోమాటోస్టాటిన్"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "జంతువులలో మాస్టిటిస్ కారణం ఏమిటి?",
+   "options": [
+    "వైరస్ మరియు పురుగులు",
+    "పురుగులు",
+    "బాక్టీరియా మరియు వైరస్",
+    "ఫంగస్ మరియు పొడి చేతి పాలు పితికడం"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "హృదయ పేస్‌మేకర్ యొక్క లక్షణాలు ఏమిటి?",
+   "options": [
+    "ఆర్చ్ ఆఫ్ ఆఒర్టా",
+    "బండిల్ ఆఫ్ హిస్",
+    "ఏవి నోడ్",
+    "ఎస్‌ఏ నోడ్"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఈ నాలుగు వాటిలో మూడు ఒకే విధంగా ఉంటాయి మరియు ఒక సమూహాన్ని ఏర్పరుస్తాయి. ఆ సమూహానికి చెందని ఏది?",
+   "options": [
+    "చీజ్",
+    "పాలు",
+    "పెరుగు",
+    "నెయ్యి"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "క్రింది ప్రశ్నలో, ఇచ్చిన ప్రత్యామ్నాయాల నుండి సంబంధిత పదాన్ని ఎంచుకోండి. ఉల్లిపాయ : కూరగాయ ∷ ఆపిల్ : ?",
+   "options": [
+    "పండు",
+    "ఎరుపు",
+    "మూలం",
+    "గోళం"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "డిసెంబర్ 2019లో భారతీయ ఫార్మాకోపియా ను గుర్తించిన మొదటి దేశం ఏది?",
+   "options": [
+    "రష్యా",
+    "బంగ్లాదేశ్",
+    "భూటాన్",
+    "ఆఫ్ఘనిస్తాన్"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "వల్సెల్లం ఫోర్సెప్ ఉపయోగించేది _______ పట్టుకోవడానికి.",
+   "options": [
+    "పెరినియం",
+    "భ్రూణం తల",
+    "సర్విక్స్",
+    "లాబియం"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "స్కర్వీ అనేది తీవ్రమైన మరియు దీర్ఘకాలిక లోపం వల్ల కలిగే వ్యాధి:",
+   "options": [
+    "విటమిన్ K",
+    "విటమిన్ A",
+    "విటమిన్ C",
+    "విటమిన్ B"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "వాణిజ్య శీతల గిడ్డంగిలో వెన్నను ఏ ఉష్ణోగ్రత వద్ద నిల్వ చేస్తారు?",
+   "options": [
+    "0°C",
+    "-20°C",
+    "4°C",
+    "-4°C"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "దంతవైద్యుని అద్దం ఏది?",
+   "options": [
+    "ఉబ్బిన అద్దం",
+    "గొట్టె అద్దం",
+    "సమతల అద్దం",
+    "అవతల అద్దం"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "నెఫ్రాలజీ ఏ అధ్యయనంతో సంబంధం కలిగి ఉంది?",
+   "options": [
+    "మెదడు",
+    "కిడ్నీ",
+    "లివర్",
+    "హృదయం"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఇంట్లో చేసిన ఆహారం తినడం ఎల్లప్పుడూ మంచి ఎంపిక, ఎందుకంటే హోటల్ ఆహారం",
+   "options": [
+    "చాలా ఖరీదైనది",
+    "అస్వచ్ఛంగా మరియు చాలా మసాలా ఉన్నది",
+    "రుచికరంగా మరియు పోషకాహారంతో నిండినది",
+    "పైవన్నీ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "దీర్ఘకాలిక విరేచనాలు ఏ కారణంగా వస్తాయి?",
+   "options": [
+    "కోరీనిబాక్టీరియం డిఫ్తీరియా",
+    "ఆంత్రము పరాన్నజీవులు",
+    "కాండిడా ఆల్బికాన్స్",
+    "మైకోబాక్టీరియం ట్యూబర్క్యులి"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "క్రింది రాష్ట్రాలు/కేంద్రపాలిత ప్రాంతాలలో ఏది 2020 జనవరిలో పెట్టుబడిదారులను ఆకర్షించడానికి మొదటి సారిగా ఆహార ప్రాసెసింగ్ సమ్మిట్‌ను నిర్వహించింది?",
+   "options": [
+    "జమ్మూ మరియు కాశ్మీర్",
+    "గోవా",
+    "లడఖ్",
+    "సిక్కిం"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "క్రింది వాటిలో బేకింగ్ పౌడర్ గురించి ఏ ప్రకటన సరైనది కాదు?",
+   "options": [
+    "ఇది ఒక మిశ్రమం",
+    "ఇది తడి మిశ్రమంలో బుడగలు ఏర్పరుస్తుంది",
+    "ఇది ఈస్ట్ స్థానంలో ఉపయోగించవచ్చు",
+    "ఇది సోడియం బైకార్బోనేట్ కలిగి ఉండదు"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "పిండి బ్రెడ్‌కు ఎలా సంబంధించబడుతుందో మట్టి కూడా దానికి అలాగే సంబంధించబడుతుంది:",
+   "options": [
+    "కుండ",
+    "తడి",
+    "గుండ్రంగా",
+    "గోధుమ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "భారతదేశంలో అమ్ముడవుతున్న అన్ని ప్రాసెస్ చేసిన పండ్ల ఉత్పత్తులపై - ప్యాకేజ్డ్ ఫ్రూట్ బీవరేజెస్, ఫ్రూట్-జామ్‌లు, క్రష్‌లు మరియు స్క్వాష్‌లు, పచ్చళ్ళు, డీహైడ్రేటెడ్ ఫ్రూట్ ఉత్పత్తులు, మరియు ఫ్రూట్ ఎక్స్‌ట్రాక్ట్‌లు వంటి వాటిపై - ఆహార భద్రత మరియు ప్రమాణాల చట్టం 2006 ప్రకారం తప్పనిసరిగా ఉండే గుర్తు ______.",
+   "options": [
+    "ఎఫ్‌పిఒ",
+    "బీఈఈ స్టార్ రేటింగ్",
+    "హాల్‌మార్క్",
+    "ఐఎస్ఐ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "గుడ్డు'కి 'పసుపు' ఎలా సంబంధించిందో, అదే విధంగా 'కొబ్బరి'కి '_______' సంబంధించింది.",
+   "options": [
+    "పోషకమైన",
+    "నీరు",
+    "తినడం",
+    "మొక్క"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "వెజిటబుల్ ఆయిల్స్ నుండి వనస్పతి నెయ్యి తయారీలో, క్రింది గ్యాస్‌లలో ఏది ఉపయోగిస్తారు?",
+   "options": [
+    "నైట్రోజన్",
+    "కార్బన్ డయాక్సైడ్",
+    "హైడ్రోజన్",
+    "నియాన్"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "బాసిల్లస్ సెరియస్ ఆహార విషబాధ సాధారణంగా ఏ ఆహారం తినడం వల్ల కలుగుతుంది:",
+   "options": [
+    "వేపుడు బియ్యం",
+    "పచ్చి బీన్స్",
+    "సీసాలో తేనె",
+    "బేక్ చేసిన ఆలుగడ్డ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఈ వ్యాధులలో ఏది వైరస్ వల్ల కలుగుతుంది?",
+   "options": [
+    "డిఫ్తీరియా",
+    "ట్యూబర్‌క్యులోసిస్",
+    "టైఫాయిడ్",
+    "మీజిల్స్"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "క్రింది వాటిలో ఏ వాయువు కూరగాయల తినదగిన నూనెల నుండి వనస్పతి నెయ్యి తయారీలో ఉపయోగిస్తారు?",
+   "options": [
+    "ఆక్సిజన్",
+    "హైడ్రోజన్",
+    "నైట్రోజన్",
+    "ఆర్గాన్"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "పండ్లు మరియు కూరగాయలలో ఎంజైమాటిక్ బ్రౌనింగ్‌లో పాల్గొనే ముఖ్యమైన ఎంజైమ్ ఏది?",
+   "options": [
+    "పెరోక్సిడేస్",
+    "పాలీఫినాల్ ఆక్సిడేస్",
+    "కాటలేస్",
+    "కొలెస్ట్రాల్ ఆక్సిడేస్"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "కింది పద్ధతులలో ఏది ఇనుప ఫ్రైయింగ్ పాన్ తుప్పు పట్టకుండా ఉండటానికి సరైనది?",
+   "options": [
+    "గ్రీస్ పూయడం",
+    "పెయింట్ పూయడం",
+    "జింక్ పూత పూయడం",
+    "పైవన్నీ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "కంటి దానం లో, దాత యొక్క కంటి ఏ భాగం ఉపయోగించబడుతుంది?",
+   "options": [
+    "ఐరిస్",
+    "లెన్స్",
+    "రెటినా",
+    "కార్నియా"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "పాలు యొక్క సాపేక్ష సాంద్రతను కొలిచే పద్ధతిలో పాల యొక్క స్వచ్ఛతను తనిఖీ చేయడానికి క్రింది పరికరాలలో ఏది ఉపయోగిస్తారు?",
+   "options": [
+    "లాక్టోమీటర్",
+    "ఒడోమీటర్",
+    "బారోమీటర్",
+    "స్ఫీరోమీటర్"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "లచా మరియు గుచ్చి కశ్మీరీ వంటకాల్లో ముఖ్యమైన పదార్థంగా ఉండే క్రింది మసాలాలలో ఏవి రూపాలు?",
+   "options": [
+    "ఏలకులు",
+    "కుంకుమపువ్వు",
+    "దాల్చిన చెక్క",
+    "పసుపు"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Health & Medicine; subject=Food Science"
+  }
+ ]
+}

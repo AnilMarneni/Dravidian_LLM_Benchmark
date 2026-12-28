@@ -1,0 +1,432 @@
+{
+ "name": "Tamil MILU — Environmental Sciences",
+ "description": "Real benchmark MCQ from AI4Bharat MILU-1.5 (Tamil, validation split), Environmental Sciences domain. Original question/options/answer unmodified.",
+ "language": "tamil",
+ "category": "environmental-sciences",
+ "difficulty": "medium",
+ "source": "AI4Bharat MILU-1.5 (validation split)",
+ "sourceUrl": "https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+ "license": "CC-BY-4.0",
+ "questions": [
+  {
+   "type": "mcq",
+   "questionText": "கடலின் உப்பு தன்மையை நேரடியாக பாதிக்காத காரணிகளில் எது?",
+   "options": [
+    "கொரியோலிஸ் விசை",
+    "காற்று",
+    "ஆவியாதல் மற்றும் மழை",
+    "ஆறுகளிலிருந்து வரும் தண்ணீர் ஓட்டம்"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Environmental Sciences; subject=Earth Sciences"
+  },
+  {
+   "type": "mcq",
+   "questionText": "கீழ்க்கண்டவற்றில் எது இடியுடன் கூடிய மழை ஏற்படுவதற்கான சாதகமான நிலைமையல்ல?",
+   "options": [
+    "நிபந்தனை மற்றும் ஒழுங்கற்ற நிலைத்தன்மை",
+    "கீழ்மட்ட வளிமண்டலத்தில் போதுமான ஈரப்பதம்",
+    "கீழ் த்ரோபோஸ்பியரில் குளிர்ந்த உலர் காற்றின் அடுக்குமாற்றம் மற்றும் மேல் த்ரோபோஸ்பியரில் சூடான ஈரமான காற்றின் அடுக்குமாற்றம்",
+    "கீழ்மட்டத்தில் கூடி மேல்மட்டத்தில் பிரியும் ஒரு சினாப்டிக் நிலை"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Environmental Sciences; subject=Earth Sciences"
+  },
+  {
+   "type": "mcq",
+   "questionText": "'இதை ல்தை' நோய் எந்த விஷத்துடன் தொடர்புடையது?",
+   "options": [
+    "பரந்தியம்",
+    "அர்சனிக்",
+    "கேட்மியம்",
+    "செலினியம்"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Environmental Sciences; subject=Environmental Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "பின்வரும் தரவுகளை கவனத்தில் கொள்ளவும்: வேர் மண்டல ஆழம் = 2 மீ, உள்ளமைந்த நீர் உள்ளடக்கம் = 5%, மண் உலர்ந்த அடர்த்தி = 15 kN/m3, மண்ணிற்கு வழங்கப்பட்ட நீர் = 500 m3, ஆவியாதல் மற்றும் ஆழமான ஊடுருவல் காரணமாக நீர் இழப்பு = 10%, நிலப்பகுதி = 1000 m2. மண்ணின் வயல்வெளி திறன் சுமார் என்ன இருக்கும்?",
+   "options": [
+    "16.8%",
+    "17.7%",
+    "18.8%",
+    "19.7%"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Environmental Sciences; subject=Environmental Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "தேசிய உணவு பாதுகாப்பு இயக்கம் எந்த பொருளின்/பொருட்களின் உற்பத்தியை அதிகரிக்க தொடங்கப்பட்டது?",
+   "options": [
+    "கோதுமை",
+    "அரிசி",
+    "பருப்பு",
+    "இவை அனைத்தும்"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Environmental Sciences; subject=Agriculture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2015 ஆம் ஆண்டில் கீழ்க்கண்ட நாடுகளில் எது அதிக CO2 வெளியீட்டைக் கொண்டிருந்தது?",
+   "options": [
+    "சீனா",
+    "அமெரிக்கா",
+    "இந்தியா",
+    "பிரான்ஸ்"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Environmental Sciences; subject=Environmental Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "கோதுமை பயிரிட தேவையான காலநிலை நிலைமைகள் குறித்து கீழ்காணும் எந்தவொரு கூற்றும் உண்மையல்ல?",
+   "options": [
+    "அது குளிர்ந்த வளர்ச்சி காலத்தை தேவைப்படும்.",
+    "அது பழுத்த காலத்தில் பிரகாசமான வெயிலை தேவைப்படும்.",
+    "அதற்கு ஆண்டுக்கு 100 செ.மீ.க்கும் அதிகமான மழை தேவைப்படும்.",
+    "அது இந்தியாவின் அனைத்து பகுதிகளிலும் வளர்க்கப்பட முடியும்."
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Environmental Sciences; subject=Agriculture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "இந்திய ஸ்டாண்டர்ட் மெரிடியன் ஐந்து மாநிலங்கள் வழியாக செல்கிறது. அவற்றில் மூன்று யுபி, எம்பி மற்றும் சத்தீஸ்கர். மற்ற இரண்டு மாநிலங்கள் எவை?",
+   "options": [
+    "ஆந்திர பிரதேசம் மற்றும் கர்நாடகா",
+    "ஒடிசா மற்றும் ஆந்திர பிரதேசம்",
+    "கர்நாடகா மற்றும் தமிழ்நாடு",
+    "ஆந்திர பிரதேசம் மற்றும் தமிழ்நாடு"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Environmental Sciences; subject=Geography"
+  },
+  {
+   "type": "mcq",
+   "questionText": "கீழ்க்கண்ட கனிமங்களில் எது உத்தரப் பிரதேசத்தில் காணப்படுவதில்லை?",
+   "options": [
+    "சுண்ணாம்பு கல்",
+    "மைக்கா",
+    "பாக்சைட்",
+    "ஜிப்சம்"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Environmental Sciences; subject=Earth Sciences"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ராஜஸ்தானின் வடிவம் என்ன?",
+   "options": [
+    "நால்கோண வடிவம்",
+    "சதுரம்",
+    "சமகோண வடிவம்",
+    "ஆறுகோண வடிவம்"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Environmental Sciences; subject=Geography"
+  },
+  {
+   "type": "mcq",
+   "questionText": "இந்தியாவில் கழுகுகளின் மக்கள்தொகையை பெரும்பாலும் அழித்துவிட்டது என்று கருதப்படும் பின்வரும் மருந்துகளில் எது?",
+   "options": [
+    "டைக்ளோபெனாக்",
+    "டைலெனால்",
+    "லூனெஸ்டா",
+    "அடெரால்"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Environmental Sciences; subject=Environmental Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "அறிவியல் மற்றும் தொழில்நுட்பத் துறை ராஜஸ்தானின் கீழ் செயல்படும் மாநில தொலைநோக்கி பயன்பாட்டு மையம் எங்கு அமைந்துள்ளது?",
+   "options": [
+    "ஜலாவர்",
+    "அஜ்மீர்",
+    "ஜோத்பூர்",
+    "ஜெய்ப்பூர்"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Environmental Sciences; subject=Geography"
+  },
+  {
+   "type": "mcq",
+   "questionText": "இந்தியா சமீபத்தில் ஆப்பிரிக்க நாடுகளுக்கான பருத்தி தொழில்நுட்ப உதவித் திட்டத்தின் இரண்டாம் கட்டத்தை அறிவித்தது. பின்வரும் கூற்றுகளில் சரியானவற்றைத் தேர்ந்தெடுக்கவும்: 1. மாலி, பெனின், புர்கினா பாசோ மற்றும் சாட் ஆகியவற்றின் குழுவை பருத்தி-4 என்று பொதுவாக அழைக்கப்படுகிறது. 2. இந்தியாவில் சிவப்பு மற்றும் லேட்டரிடிக் மண்ணில் பருத்தி பயிர் வணிகரீதியாக சிறப்பாக வளர்க்கப்படுகிறது. 3. இந்திய பருத்தி கழகம் லிமிடெட், கொள்முதல் பருவம் தொடங்குவதற்கு முன் சராசரி தரமான கபாஸ் (Kapas)க்கு குறைந்தபட்ச ஆதரவு விலை (MSP) வெளியிடுகிறது.",
+   "options": [
+    "மட்டும் 1",
+    "மட்டும் 1 மற்றும் 3",
+    "மட்டும் 2 மற்றும் 3",
+    "1, 2 மற்றும் 3"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Environmental Sciences; subject=Agriculture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ஜார்கண்டின் துணை தலைநகரம் எது?",
+   "options": [
+    "சீதார்கஞ்ச்",
+    "பலாமு",
+    "கர்வா, லதேஹர்",
+    "தும்கா"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Environmental Sciences; subject=Geography"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ஒரு புவியியல் பகுதியின் பின்வரும் தனித்துவமான அம்சங்கள் உள்ளன: 1. சூடான மற்றும் உலர்ந்த காலநிலை 2. மிதமான மற்றும் ஈரமான குளிர்காலம் 3. எப்போதும் பசுமையாக இருக்கும் ஓக் மரங்கள் மேலே கூறிய அம்சங்கள் பின்வரும் எந்த பகுதியின் தனித்துவமான அம்சங்கள் ஆகும்?",
+   "options": [
+    "மத்தியதரைக் கடல்",
+    "கிழக்கு சீனா",
+    "மத்திய ஆசியா",
+    "வட அமெரிக்காவின் அட்லாண்டிக் கடற்கரை"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Environmental Sciences; subject=Geography"
+  },
+  {
+   "type": "mcq",
+   "questionText": "கனமான தானியங்களைக் கொண்ட, இருண்ட நிறமுள்ள, உட்புறமாக உருவாகும் தீவிரமான தீப்பாறை எது? இது பொதுவாக கான்கிரீட் கலவையில், சாலை அடிப்படைப் பொருளாகவும், ரயில்வே பாலஸ்ட் கற்களாகவும் பயன்படுத்தப்படுகிறது.",
+   "options": [
+    "குவார்ட்சைட்",
+    "காங்கிராமைட்",
+    "கேப்ரோ",
+    "மணற்கல்"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Environmental Sciences; subject=Earth Sciences"
+  },
+  {
+   "type": "mcq",
+   "questionText": "காய்கறி விவசாயம் எனப்படுவது என்ன?",
+   "options": [
+    "ஓலெரிகல்சர்",
+    "பூக்கல்வியல்",
+    "பட்டுப்புழு வளர்ப்பு",
+    "தேனீ வளர்ப்பு"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Environmental Sciences; subject=Agriculture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "பின்வரும் நாடுகளில் எதில் பாம்பாஸ் புல்வெளிகள் அமைந்துள்ளன?",
+   "options": [
+    "அர்ஜென்டினா",
+    "பிரேசில்",
+    "சிலி",
+    "எக்குவடார்"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Environmental Sciences; subject=Geography"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ஒரு மாதத்திற்கு ரூ.1,000/- வழங்கப்படும் ஒற்றை பெண்களுக்கான ஓய்வூதியம் அறிமுகப்படுத்திய முதல் இந்திய மாநிலம் எது?",
+   "options": [
+    "ஆந்திரப் பிரதேசம்",
+    "குஜராத்",
+    "ஹரியானா",
+    "தெலுங்கானா"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Environmental Sciences; subject=Geography"
+  },
+  {
+   "type": "mcq",
+   "questionText": "கீழ்க்கண்டவற்றில் எது இரும்பு கனிமத்தின் தாது ஆகும்?",
+   "options": [
+    "மாலச்சைட்",
+    "பாக்சைட்",
+    "ஹீமடைட்",
+    "குரோமைட்"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Environmental Sciences; subject=Earth Sciences"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ஆந்திரப் பிரதேசம், விசாகப்பட்டினத்தில் உள்ள எல்ஜி பாலிமர்ஸ் ஆலையில் இருந்து ஸ்டைரின் வாயு கசிவு தொடர்பான கீழ்க்கண்ட அறிக்கைகளை பரிசீலிக்கவும்: 1. பாலிஸ்டைரின் பிளாஸ்டிக் மற்றும் ரெசின்கள் உற்பத்தியில் பயன்படுத்தப்படும் ஸ்டைரின் வாயு பொதுவாக தொழிற்சாலைகளில் திரவமாக சேமிக்கப்படுகிறது. 2. ஸ்டைரின் வாயுவுக்கு குறுகிய காலம் உட்படுவது மூக்குக் கூழ் மற்றும் கண் எரிச்சல், குடல்நாள பாதிப்பு மற்றும் மூச்சு விடுதலையில் பிரச்சினைகளை ஏற்படுத்துகிறது, மேலும் நீண்ட காலம் வாயுவுக்கு உட்படுவது மத்திய நரம்பு மண்டலத்தை சேதப்படுத்துகிறது மற்றும் மரணத்தையும் ஏற்படுத்துகிறது. மேலே கொடுக்கப்பட்ட அறிக்கைகளில் எது/எவை சரியானது?",
+   "options": [
+    "1 மட்டும்",
+    "2 மட்டும்",
+    "1 மற்றும் 2 இரண்டும்",
+    "1 மற்றும் 2 இரண்டும் அல்ல"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Environmental Sciences; subject=Environmental Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "வடக்கு - தெற்கு வரிசையில் ஆறுகள் கொடுக்கப்பட்டுள்ள விருப்பத்தை கண்டறிக.",
+   "options": [
+    "கோதாவரி - மகாநதி - காவிரி - கிருஷ்ணா",
+    "மகாநதி - கோதாவரி - கிருஷ்ணா - காவிரி",
+    "கிருஷ்ணா - மகாநதி - கோதாவரி - மகாநதி",
+    "காவிரி - கோதாவரி - மகாநதி - கிருஷ்ணா"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Environmental Sciences; subject=Geography"
+  },
+  {
+   "type": "mcq",
+   "questionText": "பின்வரும் காலங்களில் எது பொதுவாக 'சிறிய பனிக்காலம்' என்று கருதப்படுகிறது?",
+   "options": [
+    "750 கி.பி - 850 கி.பி",
+    "950 கி.பி - 1250 கி.பி",
+    "1650 கி.பி - 1850 கி.பி",
+    "8000 கி.பி - 10,000 கி.பி ஆண்டுகள் பி.பி (தற்போதைய காலத்திற்கு முன்)"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Environmental Sciences; subject=Earth Sciences"
+  },
+  {
+   "type": "mcq",
+   "questionText": "இந்தியாவின் ஏரிகளின் நகரம் எது:",
+   "options": [
+    "லக்னோ",
+    "சண்டிகர்",
+    "பெங்களூரு",
+    "உதய்பூர்"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Environmental Sciences; subject=Geography"
+  },
+  {
+   "type": "mcq",
+   "questionText": "பின்வரும் எந்த ஒன்று ஒளிரசாயன புகைமூட்டத்தின் கூறாக இல்லை?",
+   "options": [
+    "ஓசோன்",
+    "பெராக்ஸிஅசிடைல் நைட்ரேட்",
+    "பாலியாரோமாட்டிக் ஹைட்ரோகார்பன்கள்",
+    "நைட்ரிக் ஆக்சைடு"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Environmental Sciences; subject=Environmental Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "டைகா எந்த வகை சூழலியல் அமைப்பின் உதாரணம்?",
+   "options": [
+    "புல்வெளி சூழலியல் அமைப்பு",
+    "காடு சூழலியல் அமைப்பு",
+    "டுண்ட்ரா சூழலியல் அமைப்பு",
+    "பாலைவன சூழலியல் அமைப்பு"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Environmental Sciences; subject=Environmental Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "கீழ்க்கண்ட கேள்வியில், கொடுக்கப்பட்ட மாற்று வார்த்தைகளில் இருந்து தொடர்புடைய வார்த்தையைத் தேர்ந்தெடுக்கவும். எரிமலை : பூமி :: சுனாமி : ?",
+   "options": [
+    "கடல்",
+    "மரணம்",
+    "கடற்கரை",
+    "மணல்"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Environmental Sciences; subject=Earth Sciences"
+  },
+  {
+   "type": "mcq",
+   "questionText": "வானிலை அமைப்பில் செங்குத்து அமைப்பில், எது கீழே உள்ள அடுக்கு?",
+   "options": [
+    "ஸ்ட்ராடோஸ்பியர்",
+    "மெசோஸ்பியர்",
+    "டிரோபோஸ்பியர்",
+    "தெர்மோஸ்பியர்"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Environmental Sciences; subject=Earth Sciences"
+  },
+  {
+   "type": "mcq",
+   "questionText": "பளபளப்பான கால்சைட்டை கொண்ட ஒரு கல் அல்ட்ராவயலட் ஒளியால் ஒளிர்க்கப்படுகிறது. பின்னர், அந்த கல்லின் நிறம் ______ என்று தோன்றுகிறது.",
+   "options": [
+    "ஊதா",
+    "நீலம்",
+    "பச்சை",
+    "சிவப்பு"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Environmental Sciences; subject=Earth Sciences"
+  },
+  {
+   "type": "mcq",
+   "questionText": "'மணிப்பூர் மலைகளால் சூழப்பட்டுள்ள 'இம்பால் பள்ளத்தாக்கு' ஒரு சிறந்த எடுத்துக்காட்டு ஆகும்,",
+   "options": [
+    "ஏரி சமவெளி",
+    "மண் துகள்கள் சமவெளி",
+    "பனிமூடுபரப்பு சமவெளி",
+    "வெள்ளப்பரப்பு சமவெளி"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Environmental Sciences; subject=Geography"
+  }
+ ]
+}

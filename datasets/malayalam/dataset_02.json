@@ -1,0 +1,432 @@
+{
+ "name": "Malayalam MILU — Business Studies",
+ "description": "Real benchmark MCQ from AI4Bharat MILU-1.5 (Malayalam, validation split), Business Studies domain. Original question/options/answer unmodified.",
+ "language": "malayalam",
+ "category": "business-studies",
+ "difficulty": "medium",
+ "source": "AI4Bharat MILU-1.5 (validation split)",
+ "sourceUrl": "https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+ "license": "CC-BY-4.0",
+ "questions": [
+  {
+   "type": "mcq",
+   "questionText": "തീരുമാനമെടുക്കലിന്റെ ലക്ഷ്യം എന്തായിരിക്കണം?",
+   "options": [
+    "ശരിയായ തിരഞ്ഞെടുപ്പ് നടത്തുക",
+    "മികച്ച തിരഞ്ഞെടുപ്പ് നടത്തുക",
+    "അപകടകരമായ തിരഞ്ഞെടുപ്പ് നടത്തുക",
+    "ബലപ്പെടുത്തപ്പെട്ട തിരഞ്ഞെടുപ്പ് നടത്തുക"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Business Studies; subject=Business and Management"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2018 ജൂലൈ-സെപ്റ്റംബർ പാദത്തിൽ ഇന്ത്യയുടെ ജിഡിപി വളർച്ചാ നിരക്ക് എത്രയായിരുന്നു?",
+   "options": [
+    "8.1 ശതമാനം",
+    "6.6 ശതമാനം",
+    "7.6 ശതമാനം",
+    "7.1 ശതമാനം"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Business Studies; subject=Economics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഒരു സംഘടനയിൽ, ഒരു വിഭാഗം മാനേജർമാർ മുൻപത്തെവയിലേക്കാൾ വ്യത്യസ്തമായ ഡിസൈൻ, നിറങ്ങൾ, മോഡലുകൾ എന്നിവയുള്ള പുതിയ സ്പോർട്സ് വെയർ ഉടൻ അവതരിപ്പിക്കാൻ ആഗ്രഹിച്ചു, എന്നാൽ മറ്റ് മാനേജർമാർ കൂടുതൽ സൂക്ഷ്മതയോടെ വിപുലീകരണം നടത്താൻ ആഗ്രഹിച്ചു. ഈ ഉദാഹരണത്തിൽ ഏത് തരം സംഘർഷമാണ് പ്രതിപാദിക്കുന്നത്?",
+   "options": [
+    "സംഘടനയും പരിസ്ഥിതിയും തമ്മിലുള്ള സംഘർഷം",
+    "വ്യക്തിഗത സംഘർഷം",
+    "സംഘടനാന്തര സംഘർഷം",
+    "ഗ്രൂപ്പുകൾ തമ്മിലുള്ള സംഘർഷം"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Business Studies; subject=Business and Management"
+  },
+  {
+   "type": "mcq",
+   "questionText": "നിതി ആയോഗ്, ഇൻസ്റ്റിറ്റ്യൂട്ട് ഓഫ് കോംപറ്റിറ്റീവ്‌നസ് സഹകരിച്ച്, 2020 ഓഗസ്റ്റിൽ _______ എക്സ്പോർട്ട് പ്രിപെയർഡ്നസ് ഇൻഡക്സ് (EPI) പുറത്തിറക്കി.",
+   "options": [
+    "നാലാമത്തെ",
+    "മൂന്നാമത്തെ",
+    "രണ്ടാമത്തെ",
+    "ആദ്യത്തെ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Business Studies; subject=Economics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഇന്ത്യയിൽ ചെലവു നികുതി അവതരിപ്പിച്ചത് ആരാണ്?",
+   "options": [
+    "ടി.ടി. കൃഷ്ണമാചാരി",
+    "സി. രാജഗോപാലാചാരി",
+    "യശ്വന്ത് സിന്ഹ",
+    "ആർ. വെങ്കടരാമൻ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Business Studies; subject=Economics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "വിവിധ വ്യവസായങ്ങളിൽ, തൊഴിൽ മേഖലകളിൽ, കൃഷികളിൽ ജോലി ചെയ്യുന്ന തൊഴിലാളികളെ ഉൾക്കൊള്ളുന്ന യൂണിയനെ ________ എന്ന് അറിയപ്പെടുന്നു.",
+   "options": [
+    "ഇൻഡസ്ട്രിയൽ യൂണിയൻ",
+    "ജനറൽ യൂണിയൻ",
+    "ക്രാഫ്റ്റ് യൂണിയൻ",
+    "പ്രദേശ-കും-ഇൻഡസ്ട്രി ലെവൽ യൂണിയൻ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Business Studies; subject=Business and Management"
+  },
+  {
+   "type": "mcq",
+   "questionText": "താഴെ പറയുന്നവരിൽ ആരാണ് മാനേജ്മെന്റ് വികസന പരിപാടിയുടെ മൾട്ടിപ്പിൾ മാനേജ്മെന്റ് സാങ്കേതികവിദ്യകൾ വികസിപ്പിച്ചത്?",
+   "options": [
+    "ചാൾസ് പി മക്കോർമിക്",
+    "ചാൾസ് ബാബേജ്",
+    "മൈക്ക് തോമ്പ്സൺ",
+    "ഗാരി ഡെസ്ലർ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Business Studies; subject=Business and Management"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഒരു സംഭവം എന്താണ്:",
+   "options": [
+    "ഒരു ഡമ്മി പ്രവർത്തനം",
+    "ഒരു പ്രയോജനകരമായ മാനദണ്ഡം",
+    "ഒരു പ്രവർത്തനത്തിന്റെ അല്ലെങ്കിൽ പ്രവർത്തനങ്ങളുടെ കൂട്ടത്തിന്റെ ആരംഭവും/അല്ലെങ്കിൽ അവസാനവും",
+    "ഒരു നിർദ്ദിഷ്ട സമയ ഇടവേള"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Business Studies; subject=Business and Management"
+  },
+  {
+   "type": "mcq",
+   "questionText": "തൊഴിൽ ബന്ധങ്ങളുടെ താഴെപ്പറയുന്ന ദൃഷ്ടികോണങ്ങളിൽ ഏതാണ് സാമ്പത്തിക (ശമ്പളവും ആനുകൂല്യങ്ങളും) കൂടാതെ രാഷ്ട്രീയ (നിയന്ത്രണം) ശക്തി പ്രയോഗിക്കാൻ ഇരു പാർട്ടികളും ശ്രമിക്കുന്നതും (അവസരം ഉള്ളതും) എന്ന അനുമാനത്തിൽ അടിസ്ഥാനമാക്കുന്നത്?",
+   "options": [
+    "പ്ലൂറലിസ്റ്റിക് ദൃഷ്ടികോണം",
+    "യൂണിറ്ററി ദൃഷ്ടികോണം",
+    "റാഡിക്കൽ ദൃഷ്ടികോണം",
+    "ട്രസ്റ്റീഷിപ്പ് ദൃഷ്ടികോണം"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Business Studies; subject=Business and Management"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഇന്ത്യൻ ബാങ്കിംഗ് ഇടപാടുകളുമായി ബന്ധപ്പെട്ട് NEFT എന്നത് എന്തിന് നിൽക്കുന്നു?",
+   "options": [
+    "നാഷണൽ എക്സ്ചേഞ്ച് ഓഫ് ഫണ്ട്സ് ട്രാൻസ്ഫർ",
+    "നാഷണൽ ഇലക്ട്രോണിക് ഫിനാൻഷ്യൽ ട്രാൻസ്ഫർ",
+    "നെറ്റ് ഇലക്ട്രോണിക് ഫണ്ട്സ് ട്രാൻസ്ഫർ",
+    "നാഷണൽ ഇലക്ട്രോണിക് ഫണ്ട്സ് ട്രാൻസ്ഫർ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Business Studies; subject=Finance and Investment"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2022-ൽ ഫോർച്യൂൺ 500 ലിസ്റ്റിലുള്ള ഇന്ത്യൻ കമ്പനികളെ സംബന്ധിച്ചുള്ള താഴെ പറയുന്നവ പരിഗണിക്കുക: A. മൊത്തം ഒൻപത് ഇന്ത്യൻ കമ്പനികൾ ലിസ്റ്റിൽ പ്രവേശിച്ചിട്ടുണ്ട്. B. അവയിൽ അഞ്ചെണ്ണം സ്വകാര്യ മേഖലയിലും നാലെണ്ണം പൊതുമേഖലാ സ്ഥാപനങ്ങളുമാണ്. C. ലൈഫ് ഇൻഷുറൻസ് കോർപ്പറേഷൻ ഓഫ് ഇന്ത്യ (LIC) ആദ്യമായി പ്രവേശിച്ചു. D. റിലയൻസ് ഇൻഡസ്ട്രീസ്, ടാറ്റ ഗ്രൂപ്പ് എന്നിവ സ്വകാര്യ സ്ഥാപനങ്ങളിൽ ഉൾപ്പെടുന്നു. E. ONGC, BPCL എന്നിവ പൊതുമേഖലാ സ്ഥാപനങ്ങളിൽ ഉൾപ്പെടുന്നു. ശരിയായ ഉത്തരം തിരഞ്ഞെടുക്കുക:",
+   "options": [
+    "A, B, C & D മാത്രം",
+    "A, C, D & E മാത്രം",
+    "B, C & E മാത്രം",
+    "A, B & D മാത്രം"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Business Studies; subject=Business and Management"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഒരു വ്യക്തി ആദ്യ രണ്ട് വർഷങ്ങൾക്ക് 6% വാർഷിക നിരക്കിൽ, അടുത്ത മൂന്ന് വർഷങ്ങൾക്ക് 9% വാർഷിക നിരക്കിൽ, അഞ്ചു വർഷത്തിന് മുകളിൽ 12% വാർഷിക നിരക്കിൽ ചില പണം കടം വാങ്ങി. ഏഴു വർഷം കഴിഞ്ഞ് ആകെ 49,140 രൂപ ലളിതമായ പലിശയായി അടച്ചാൽ, എത്ര പണം അവൻ കടം വാങ്ങി?",
+   "options": [
+    "രൂപ 76,100",
+    "രൂപ 71,300",
+    "രൂപ 78,000",
+    "രൂപ 74,600"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Business Studies; subject=Finance and Investment"
+  },
+  {
+   "type": "mcq",
+   "questionText": "എ, ബി എന്നിവരുടെ വരുമാനങ്ങളുടെ മൊത്തം തുക സി, ഡി എന്നിവരുടെ വരുമാനങ്ങളുടെ മൊത്തം തുകയെക്കാൾ കൂടുതലാണ്. എ, സി എന്നിവരുടെ വരുമാനങ്ങളുടെ മൊത്തം തുക ബി, ഡി എന്നിവരുടെ വരുമാനങ്ങളുടെ മൊത്തം തുകയുമായി തുല്യമാണ്. കൂടാതെ, എയുടെ വരുമാനം ബി, ഡി എന്നിവരുടെ വരുമാനങ്ങളുടെ മൊത്തം തുകയുടെ പകുതിയാണ്. ആരുടെ വരുമാനമാണ് ഏറ്റവും കൂടുതലുള്ളത്?",
+   "options": [
+    "എ",
+    "ബി",
+    "സി",
+    "ഡി"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Business Studies; subject=Economics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഒരു നിശ്ചിത കാലയളവിൽ ഒരു രാജ്യത്തിന്റെ വസ്തുക്കളുടെ കയറ്റുമതി മൂല്യവും ഇറക്കുമതി മൂല്യവും തമ്മിലുള്ള വ്യത്യാസം അറിയപ്പെടുന്നത് എന്താണ്?",
+   "options": [
+    "വ്യാപാര ബാലൻസ്",
+    "മൂലധന അക്കൗണ്ട്",
+    "നിലവിലെ അക്കൗണ്ട്",
+    "പേയ്മെന്റ് ബാലൻസ്"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Business Studies; subject=Economics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2019-2020 (Pr) വർഷത്തിൽ ജാർഖണ്ഡിന്റെ ഗ്രൂപ്പ് സ്റ്റേറ്റ് വാല്യു ആഡഡ് (GSVA) ൽ വ്യാവസായിക മേഖലയുടെ പങ്ക് എത്രയാണ്?",
+   "options": [
+    "39%",
+    "41%",
+    "32%",
+    "49%"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Business Studies; subject=Economics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ആർബിഐയുടെ അഭിപ്രായത്തിൽ സാമ്പത്തിക ഉൾപ്പെടുത്തൽ എന്നത് അർത്ഥമാക്കുന്നത് എന്താണ്?",
+   "options": [
+    "പുതുതായി ഉൾപ്പെടുത്തിയ ഉപഭോക്താക്കൾക്ക് കൂടുതൽ ഉപഭോക്തൃ സംരക്ഷണം.",
+    "സുലഭവും വേഗത്തിലുള്ള പരാതിപരിഹാര പ്രക്രിയ.",
+    "സാമ്പത്തിക സാക്ഷരതയിൽ കൂടുതൽ ശ്രമങ്ങൾ.",
+    "മുകളിൽ പറയുന്ന എല്ലാം"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Business Studies; subject=Finance and Investment"
+  },
+  {
+   "type": "mcq",
+   "questionText": "കഴിഞ്ഞ പത്ത് വർഷങ്ങളിൽ ഇന്ത്യയിൽ ഏത് മേഖലയിലാണ് എഫ്ഡിഐ ഒഴുക്ക് ഏറ്റവും കൂടുതലായത്?",
+   "options": [
+    "സേവനങ്ങൾ",
+    "ഭക്ഷ്യ സംസ്കരണം",
+    "ടെലികമ്മ്യൂണിക്കേഷൻസ്",
+    "കീടനാശിനികൾ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Business Studies; subject=Economics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഒരു കസേരയുടെ വില ഒരു മേശയുടെ വിലയേക്കാൾ 25% കുറവാണ്. ഒരു വ്യക്തി 5 കസേരകൾ 7 മേശകളുടെ വിലയ്ക്ക് വിറ്റാൽ, അവന്റെ ലാഭശതമാനം എത്രയാണ്?",
+   "options": [
+    "33.33",
+    "45",
+    "86.66",
+    "96"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Business Studies; subject=Finance and Investment"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2009-ൽ ഇന്ത്യയിലെ ദാരിദ്ര്യത്തിന്റെ കണക്കെടുപ്പിനുള്ള രീതിശാസ്ത്രം അവലോകനം ചെയ്യാൻ നിയോഗിച്ച വിദഗ്ധ സമിതിയെ നയിച്ചത് ആരാണ്?",
+   "options": [
+    "വി.എം. ദണ്ഡേകർ",
+    "എൽ.ആർ. ജെയിൻ",
+    "മാർട്ടിൻ റവിലിയൻ",
+    "എസ്.ഡി. തെണ്ടുൽക്കർ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Business Studies; subject=Economics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ലോകബാങ്കിന്റെ അനുസരിച്ച്, 2014-2017 കാലയളവിൽ ആഗോളതലത്തിൽ തുറന്ന പുതിയ ബാങ്ക് അക്കൗണ്ടുകളുടെ എത്ര ശതമാനം ഇന്ത്യയിൽ നിന്നാണ്?",
+   "options": [
+    "61%",
+    "49%",
+    "41%",
+    "55%"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Business Studies; subject=Finance and Investment"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ടി - ഹബ് എന്നത് തെലങ്കാന സംസ്ഥാന സർക്കാരിന്റെ ഒരു സംരംഭമാണോ?",
+   "options": [
+    "സംസ്ഥാനത്ത് സംരംഭകത്വത്തെ പ്രോത്സാഹിപ്പിക്കുന്ന ഒരു സാങ്കേതിക ഇൻക്യുബേഷൻ കേന്ദ്രമാണ്.",
+    "സാമൂഹിക നീതി പ്രോത്സാഹിപ്പിക്കുന്ന ഒരു സാമൂഹിക സേവന കേന്ദ്രമാണ്.",
+    "ആവിഷ്കാരങ്ങളെ പ്രോത്സാഹിപ്പിക്കുന്ന ഒരു വ്യാവസായിക പാർക്കാണ്.",
+    "ഐ.ടി. വ്യവസായത്തെ മാത്രം പ്രോത്സാഹിപ്പിക്കുന്ന ഒരു സോഫ്റ്റ്വെയർ പാർക്കാണ്."
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Business Studies; subject=Business and Management"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഇന്ത്യയിൽ, 1 കോടി രൂപ വരെ നിക്ഷേപവും 5 കോടി രൂപ വരെ വരുമാനവും ഉള്ള ബിസിനസ്സുകൾ അറിയപ്പെടുന്നത്:",
+   "options": [
+    "ചെറിയ സംരംഭം",
+    "സ്മോൾ എന്റർപ്രൈസ്",
+    "മൈക്രോ എന്റർപ്രൈസ്",
+    "മീഡിയം എന്റർപ്രൈസ്"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Business Studies; subject=Business and Management"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഫിനാൻസ് കമ്മീഷൻ ഏത് തരത്തിലുള്ള സ്ഥാപനമാണ്?",
+   "options": [
+    "നിയമപരമായ സ്ഥാപനം",
+    "ഘടനാപരമായ സ്ഥാപനം",
+    "അഘടനാപരമായ സ്ഥാപനം",
+    "ഒന്നും ശരിയല്ല"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Business Studies; subject=Finance and Investment"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഉപഭോക്തൃ തൃപ്തി എന്നത് ഉൽപ്പന്നത്തെക്കുറിച്ചുള്ള ഉപഭോക്തൃ പ്രതീക്ഷകളും ഉൽപ്പന്നത്തിന്റെ യഥാർത്ഥ _______യും തമ്മിലുള്ള പൊരുത്തമാണ്.",
+   "options": [
+    "വില",
+    "ആവശ്യം",
+    "വിതരണം",
+    "പ്രകടനം"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Business Studies; subject=Business and Management"
+  },
+  {
+   "type": "mcq",
+   "questionText": "വർഷം തോറും 15% നിരക്കിൽ 2 വർഷത്തേക്ക് സംയോജിത പലിശ എത്രയാകും, 2,800 രൂപയുടെ ഒരു തുകയ്ക്ക്?",
+   "options": [
+    "രൂപ 956",
+    "രൂപ 903",
+    "രൂപ 1,000",
+    "രൂപ 875"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Business Studies; subject=Finance and Investment"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഒരു വിജയകരമായ ടീം നേതാവ് തന്റെ ടീമംഗങ്ങൾ ________ ശ്രോതാക്കളായിരിക്കുമെന്ന് പ്രതീക്ഷിക്കുന്നു.",
+   "options": [
+    "ആശംസയുള്ള",
+    "നിഷ്ക്രിയ",
+    "സജീവ",
+    "അറ്റത്തുള്ള"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Business Studies; subject=Business and Management"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഇന്ത്യയിലെ 100 രൂപ നോട്ടിൽ ഒപ്പിടുന്നത് ആരാണ്?",
+   "options": [
+    "ഗവർണർ, റിസർവ് ബാങ്ക് ഓഫ് ഇന്ത്യ",
+    "സെക്രട്ടറി, ധനകാര്യ മന്ത്രാലയം",
+    "ധനകാര്യ മന്ത്രി, ഇന്ത്യ",
+    "പ്രധാനമന്ത്രി, ഇന്ത്യ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Business Studies; subject=Finance and Investment"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഒരു തുകയിൽ 17% പലിശനിരക്കിൽ 2 വർഷത്തേക്ക് (വാർഷികമായി സംയോജിപ്പിച്ച) സംയോജിത പലിശയും ലളിത പലിശയും തമ്മിലുള്ള വ്യത്യാസം 433.50 രൂപയായാൽ, ആ തുക (രൂപയിൽ) എത്രയാണ്?",
+   "options": [
+    "12,000",
+    "20,000",
+    "15,000",
+    "25,000"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Business Studies; subject=Finance and Investment"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഒരു കമ്പനിയിലെ എല്ലാ ജീവനക്കാരുടെയും ശരാശരി ശമ്പളം 10500 രൂപയാണ്. എല്ലാ പുരുഷ ജീവനക്കാരുടെയും ശരാശരി ശമ്പളം 15000 രൂപയാണ്. എല്ലാ വനിതാ ജീവനക്കാരുടെയും ശരാശരി ശമ്പളം 8500 രൂപയാണ്. ആ കമ്പനിയിൽ 36 പുരുഷ ജീവനക്കാരുണ്ടെങ്കിൽ, ആ കമ്പനിയിലെ മൊത്തം ജീവനക്കാരുടെ എണ്ണം എത്രയാണ്?",
+   "options": [
+    "104",
+    "65",
+    "81",
+    "117"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Business Studies; subject=Economics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "താഴെ പറയുന്നവയിൽ ഏതാണ് ലൈൻ മാനേജർമാരുടെ മാനവ വിഭവശേഷി മാനേജ്മെന്റ് ഉത്തരവാദിത്തം?",
+   "options": [
+    "പ്രമോഷൻ ലഭിക്കാവുന്ന ജീവനക്കാരെ കാണിക്കുന്ന വ്യക്തിഗത പദ്ധതികൾ വികസിപ്പിക്കുക",
+    "പരിശീലന സാമഗ്രികളും ഓറിയന്റേഷൻ രേഖകളും രൂപരേഖകളും തയ്യാറാക്കുക",
+    "ചോദ്യം ചെയ്യുന്ന ജോലിയുടെ പ്രത്യേക ചുമതലകളും ഉത്തരവാദിത്വങ്ങളും ലിസ്റ്റ് ചെയ്യുന്നതിലൂടെ ജോബ് അനലിസ്റ്റുകൾക്ക് സഹായിക്കുക",
+    "ഓരോ ജോലിയുടെ സാപേക്ഷ മൂല്യം നിർണ്ണയിക്കുന്നതിനായി ജോബ് മൂല്യനിർണ്ണയ നടപടികൾ നടത്തുക"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Business Studies; subject=Business and Management"
+  }
+ ]
+}

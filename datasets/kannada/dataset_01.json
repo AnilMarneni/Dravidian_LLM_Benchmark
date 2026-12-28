@@ -1,0 +1,432 @@
+{
+ "name": "Kannada MILU — Arts & Humanities",
+ "description": "Real benchmark MCQ from AI4Bharat MILU-1.5 (Kannada, validation split), Arts & Humanities domain. Original question/options/answer unmodified.",
+ "language": "kannada",
+ "category": "arts-humanities",
+ "difficulty": "medium",
+ "source": "AI4Bharat MILU-1.5 (validation split)",
+ "sourceUrl": "https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+ "license": "CC-BY-4.0",
+ "questions": [
+  {
+   "type": "mcq",
+   "questionText": "ಗಜೇಂದ್ರ ಚೌಹಾನ್ ಯಾವ ಸಂಸ್ಥೆಯೊಂದಿಗೆ ಸಂಬಂಧ ಹೊಂದಿದ್ದಾರೆ?",
+   "options": [
+    "ಚಿತ್ರ ಮತ್ತು ದೂರದರ್ಶನ ಸಂಸ್ಥೆ",
+    "ಸೆನ್ಸಾರ್ ಬೋರ್ಡ್",
+    "ಇಸ್ರೋ",
+    "ಸಿಬಿಐ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Arts & Humanities; subject=Media and Communication"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಪಶ್ಚಿಮ ಬಂಗಾಳದ ರಾಜ್ಯ ಸರ್ಕಾರದ ವಿಶ್ವವಿದ್ಯಾಲಯಗಳ 'ಚಾನ್ಸಲರ್' ಯಾರು?",
+   "options": [
+    "ರಾಜ್ಯದ ರಾಜ್ಯಪಾಲ",
+    "ರಾಜ್ಯದ ಮುಖ್ಯಮಂತ್ರಿಗಳು",
+    "ರಾಜ್ಯದ ಶಿಕ್ಷಣ ಸಚಿವರು",
+    "ಕಲ್ಕತ್ತಾ ಹೈಕೋರ್ಟ್‌ನ ಮುಖ್ಯ ನ್ಯಾಯಮೂರ್ತಿ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Arts & Humanities; subject=Education"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ರಾಜತರಂಗಿಣಿಯ ಲೇಖಕ ಯಾರು?",
+   "options": [
+    "ಕಲ್ಹಣ",
+    "ಬಾಣಭಟ್ಟ",
+    "ಅಭಿನವಗುಪ್ತ",
+    "ಕಾಲಿದಾಸ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Arts & Humanities; subject=Literature and Linguistics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಕೆಳಗಿನ ಯಾವ ಕೋಡ್ ಹೊಂದಿಕೆಯಾಗುವುದಿಲ್ಲ?",
+   "options": [
+    "ದೇವಾಲಯ - (ಶ್ರೀನಾಥ್‌ಜಿ) ಸ್ಥಳ - (ನಾಥ್‌ದ್ವಾರಾ)",
+    "ದೇವಾಲಯ - (ದ್ವಾರಿಕಾಧೀಶ್‌ಜಿ) ಸ್ಥಳ - (ಕಂಕ್ರೋಳಿ)",
+    "ದೇವಾಲಯ - (ಮಥುರೇಶ್‌ಜಿ) ಸ್ಥಳ - (ಜೋಧ್ಪುರ್)",
+    "ದೇವಾಲಯ - (ಗೋವಿಂದ್ ದೇವ್‌ಜಿ) ಸ್ಥಳ - (ಜೈಪುರ್)"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Arts & Humanities; subject=Religion and Spirituality"
+  },
+  {
+   "type": "mcq",
+   "questionText": "1971ರ ವಿಮೋಚನಾ ಯುದ್ಧದಲ್ಲಿ ಪಾಕಿಸ್ತಾನದಿಂದ ಹತ್ಯೆಯಾದ ಭಾರತೀಯ ಸೈನಿಕರಿಗೆ ಸ್ಮಾರಕವನ್ನು ನಿರ್ಮಿಸಲು ಯಾವ ದೇಶ ತೀರ್ಮಾನಿಸಿದೆ?",
+   "options": [
+    "ನೆಪಾಳ್",
+    "ಬಾಂಗ್ಲಾದೇಶ",
+    "ಶ್ರೀಲಂಕಾ",
+    "ಅಫ್ಘಾನಿಸ್ತಾನ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Arts & Humanities; subject=History"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಯಾವುದು ಸಾಮಾಜಿಕ ಜಾಲತಾಣವಲ್ಲ?",
+   "options": [
+    "ಅಮೆಜಾನ್",
+    "ವಿಂಕ್",
+    "ಫೇಸ್ಬುಕ್",
+    "ಗೂಗಲ್ ಪ್ಲಸ್"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Arts & Humanities; subject=Media and Communication"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಎಫ್‌ಎಮ್ ಪ್ರಸಾರದಲ್ಲಿ ಪೂರ್ವ-ಊನ್ನತಗೊಳಿಸುವಿಕೆ _________ ಮಾಡಲು ಮಾಡಲಾಗುತ್ತದೆ.",
+   "options": [
+    "ಸಂಕೇತದಿಂದ ಶಬ್ದದ ಅನುಪಾತವನ್ನು ಸುಧಾರಿಸಲು.",
+    "ಆವಶ್ಯಕ ಪ್ರಸಾರ ಶಕ್ತಿಯನ್ನು ಕಡಿಮೆ ಮಾಡಲು.",
+    "ಬ್ಯಾಂಡ್‌ವಿಡ್ತ್ ಬಳಕೆಯನ್ನು ಸುಧಾರಿಸಲು.",
+    "ಉನ್ನತ ಆವೃತ್ತಿಗಳಲ್ಲಿ ಸಂಕೇತಗಳನ್ನು ಮಾದರಿಸಲು."
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Arts & Humanities; subject=Media and Communication"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಶ್ರೀ ಶೋನೈಲ್ ಅವರ ಕಂಪನಿಯಲ್ಲಿ ಅವರ ಸಂವಹನದಲ್ಲಿ ಅಸಾಧುತನಕ್ಕಾಗಿ ಪರಿಚಿತರು. ಮೇಲಿನ ಹೇಳಿಕೆಯನ್ನು ಉಲ್ಲೇಖಿಸುವ ಶೋನೈಲ್ ಅವರ ಮನೋಭಾವಕ್ಕೆ ಯಾವ ಹೇಳಿಕೆ ಸರಿಯಾಗಿಲ್ಲ?",
+   "options": [
+    "ಅವರು ತಮ್ಮ ತಂಡದ ಬದ್ಧತೆಯ ಬಗ್ಗೆ ಹಾವಳಿಯನ್ನು ಹೆಚ್ಚಿಸುತ್ತಾರೆ",
+    "ಅವರು ಅನುಮೋದಿಸುವ ಜಾಹೀರಾತುಗಳು ಸತ್ಯವನ್ನು ಮರೆಮಾಡುವ ದೃಶ್ಯ ಚಿತ್ರಗಳನ್ನು ಬಳಸುತ್ತವೆ",
+    "ಅವರು ಮಾಲೀಕತ್ವದ ಮಾಹಿತಿಯನ್ನು ಗೌಪ್ಯವಾಗಿರಿಸುತ್ತಾರೆ",
+    "ಅವರು ಸಾರ್ವಜನಿಕರಿಗೆ ಅಗತ್ಯವಿರುವ ಮಾಹಿತಿಯನ್ನು ಹತ್ತಿಕ್ಕುತ್ತಾರೆ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Arts & Humanities; subject=Media and Communication"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ನಿಮ್ಮ ಇಲಾಖೆಯಲ್ಲಿರುವ ಎಲ್ಲರಿಗೂ ಹೊಸ ಕಂಪ್ಯೂಟರ್ ಸಿಸ್ಟಮ್ ಲಭ್ಯವಾಗಿದೆ, ಆದರೆ ನಿಮಗೆ ಮಾತ್ರ ಲಭ್ಯವಾಗಿಲ್ಲ. ನೀವು ಏನು ಮಾಡುತ್ತೀರಿ? ದಯವಿಟ್ಟು ಅತ್ಯಂತ ಪರಿಣಾಮಕಾರಿ ಪ್ರತಿಕ್ರಿಯೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
+   "options": [
+    "ಇದು ತಪ್ಪಾಗಿದೆ ಎಂದು ಊಹಿಸಿ ಮತ್ತು ನಿಮ್ಮ ವ್ಯವಸ್ಥಾಪಕರೊಂದಿಗೆ ಮಾತನಾಡಿ.",
+    "ನಿಮ್ಮನ್ನು ಅನ್ಯಾಯವಾಗಿ ಚಿಕಿತ್ಸೆ ನೀಡಲಾಗುತ್ತಿದೆ ಎಂದು ನಿಮ್ಮ ವ್ಯವಸ್ಥಾಪಕರನ್ನು ಎದುರಿಸಿ.",
+    "ನಿಮ್ಮ ಸಹೋದ್ಯೋಗಿಗಳಲ್ಲಿ ಒಬ್ಬರಿಂದ ಹೊಸ ಕಂಪ್ಯೂಟರ್ ತೆಗೆದುಕೊಳ್ಳಿ.",
+    "ಮಾನವ ಸಂಪತ್ತಿನ ಇಲಾಖೆಗೆ ದೂರು ನೀಡಿ."
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Arts & Humanities; subject=Media and Communication"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಭಾರತೀಯ ಪೆಟ್ರೋಲಿಯಂ ಮತ್ತು ಇಂಧನ ಸಂಸ್ಥೆ (IIPE), ವಿಶಾಖಪಟ್ಟಣಂಗೆ ಅಕಾಡೆಮಿಕ್ ಮೆಂಟರ್ ಯಾವ ಸಂಸ್ಥೆ?",
+   "options": [
+    "ಪೆಟ್ರೋಲಿಯಂ ಸಂರಕ್ಷಣೆ ಮತ್ತು ಸಂಶೋಧನಾ ಸಂಸ್ಥೆ, ದೆಹಲಿ",
+    "ಭಾರತೀಯ ವಿಜ್ಞಾನ ಸಂಸ್ಥೆ, ಬೆಂಗಳೂರು",
+    "ಭಾರತೀಯ ಪೆಟ್ರೋಲಿಯಂ ಸಂಸ್ಥೆ, ಡೆಹ್ರಾಡೂನ್",
+    "ಭಾರತೀಯ ತಂತ್ರಜ್ಞಾನ ಸಂಸ್ಥೆ, ಖರಗ್ಪುರ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Arts & Humanities; subject=Education"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಕೆಳಗಿನ ಪ್ರಶ್ನೆಯು ಒಂದು ಹೇಳಿಕೆಯನ್ನು ಒಳಗೊಂಡಿದ್ದು, ನಂತರ ವಾದಗಳು A ಮತ್ತು B ಇವೆ. ಯಾವ ವಾದ(ಗಳು) ಬಲವಾಗಿವೆ ಮತ್ತು ಯಾವ ವಾದ(ಗಳು) ದುರ್ಬಲವಾಗಿವೆ ಎಂದು ನಿರ್ಧರಿಸಿ. ಹೇಳಿಕೆ: ತೆಲಂಗಾಣ ಸರ್ಕಾರವು ಎಲ್ಲರಿಗೂ ಉಚಿತ ಶಿಕ್ಷಣವನ್ನು ನೀಡಬೇಕೇ? ವಾದಗಳು: A: ಹೌದು, ಉಚಿತ ಶಿಕ್ಷಣವು ಪ್ರತಿಯೊಬ್ಬ ನಾಗರಿಕನ ಮೂಲಭೂತ ಹಕ್ಕಾಗಿದೆ. B: ಇಲ್ಲ, ಕೇವಲ ಬಡತನ ರೇಖೆಗಿಂತ ಕೆಳಗಿನ ಕುಟುಂಬಗಳಿಗೆ ಮಾತ್ರ ಉಚಿತ ಶಿಕ್ಷಣವನ್ನು ನೀಡಬೇಕು.",
+   "options": [
+    "A ಮಾತ್ರ ಬಲವಾಗಿದೆ",
+    "B ಮಾತ್ರ ಬಲವಾಗಿದೆ",
+    "A ಮತ್ತು B ಎರಡೂ ಬಲವಾಗಿವೆ",
+    "A ಮತ್ತು B ಎರಡೂ ದುರ್ಬಲವಾಗಿವೆ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Arts & Humanities; subject=Education"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2011 ಜನಗಣತಿಯ ಪ್ರಕಾರ ರಾಜಸ್ಥಾನದ ಒಟ್ಟು ಸಾಕ್ಷರತೆಯ ಅಂದಾಜು ಶೇಕಡಾವಾರು ಎಷ್ಟು?",
+   "options": [
+    "66.11%",
+    "56.10%",
+    "74.10%",
+    "60.10%"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Arts & Humanities; subject=Education"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಕೆಳಗಿನವರಲ್ಲಿ ಯಾರು ಶ್ರೇಷ್ಠ ಭಾರತೀಯ ವೈಯಲಿನ್ ವಾದಕರಾಗಿದ್ದರು?",
+   "options": [
+    "ಬಿಸ್ಮಿಲ್ಲಾ ಖಾನ್",
+    "ವಿ.ಜಿ.ಜೋಗ್",
+    "ಶಫಾತ್ ಅಹಮದ್ ಖಾನ್",
+    "ಅಸಾದ್ ಅಲಿ ಖಾನ್"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Arts & Humanities; subject=Music and Performing Arts"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಭಾರತದ ಅತಿದೊಡ್ಡ ಗ್ಲೋಬಲ್ ಸ್ಕಿಲ್ ಪಾರ್ಕ್ ಎಂದು ಹೇಳಲಾಗುತ್ತಿರುವದಕ್ಕೆ ಅಡಿಗಲ್ಲು ಇಡಲಾಯಿತು ಯಾವಾಗ ಮತ್ತು ಎಲ್ಲಿ?",
+   "options": [
+    "ಲಖ್ನೋ",
+    "ಬೆಂಗಳೂರು",
+    "ಭೋಪಾಲ್",
+    "ಜೈಪುರ್"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Arts & Humanities; subject=Education"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಪದ್ಮ ಪ್ರಶಸ್ತಿ 2021 ನ ಸಂದರ್ಭದಲ್ಲಿ ಕೆಳಗಿನ ಹೇಳಿಕೆಯನ್ನು ಪರಿಗಣಿಸಿ. 1. ಪದ್ಮ ಪ್ರಶಸ್ತಿಗಳು ಮೂರು ವರ್ಗಗಳಲ್ಲಿ ನೀಡಲಾಗುತ್ತವೆ, ಅಂದರೆ, ಪದ್ಮ ವಿಭೂಷಣ, ಪದ್ಮ ಭೂಷಣ ಮತ್ತು ಪದ್ಮ ಶ್ರೀ. 2. ಜಪಾನ್ ನ ಶ್ರೀ ಶಿಂಜೋ ಅಬೆ ಅವರಿಗೆ ಸಾರ್ವಜನಿಕ ವ್ಯವಹಾರಗಳ ಕ್ಷೇತ್ರದಲ್ಲಿ ಅವರ ಕೊಡುಗೆಯಿಗಾಗಿ ಪದ್ಮ ಭೂಷಣ ಪ್ರಶಸ್ತಿ ನೀಡಲಾಗಿದೆ. 3. 7 ಜನರಿಗೆ ಪದ್ಮ ವಿಭೂಷಣ, 10 ಜನರಿಗೆ ಪದ್ಮ ಭೂಷಣ ಮತ್ತು 102 ಜನರಿಗೆ ಪದ್ಮ ಶ್ರೀ ಪ್ರಶಸ್ತಿ ನೀಡಲಾಗಿದೆ. ಕೆಳಗಿನ ಕೋಡ್ ಅನ್ನು ಬಳಸಿಕೊಂಡು ಸರಿಯಾದ ಉತ್ತರವನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
+   "options": [
+    "ಮೇಲಿನವು ಯಾವುದೂ ಅಲ್ಲ",
+    "ಮಾತ್ರ 2 ಮತ್ತು 3",
+    "ಮಾತ್ರ 1 ಮತ್ತು 2",
+    "ಮಾತ್ರ 1 ಮತ್ತು 3"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Arts & Humanities; subject=Arts and Culture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಬಹಮನಿ ಸಾಮ್ರಾಜ್ಯದ ಮೊದಲ ರಾಜಧಾನಿ ಯಾವುದು?",
+   "options": [
+    "ಮೈಸೂರು",
+    "ನಾಸಿಕ್",
+    "ಬಿದರ್",
+    "ಗುಲ್ಬರ್ಗಾ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Arts & Humanities; subject=History"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಜುಬಿನ್ ಮೆಹ್ತಾ ಅವರ 2013ರ ಸಂಗೀತ ಕಾರ್ಯಕ್ರಮ ಎಲ್ಲಿ ನಡೆಯಿತು?",
+   "options": [
+    "ಕಾಶ್ಮೀರ",
+    "ಝಾರ್ಖಂಡ್",
+    "ತಮಿಳುನಾಡು",
+    "ದೆಹಲಿ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Arts & Humanities; subject=Music and Performing Arts"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಯಾವ ಭಾರತೀಯನಿಗೆ 'ಮದ್ರಾಸಿನ ಮೋಜಾರ್ಟ್' ಎಂಬ ಜನಪ್ರಿಯ ಹೆಸರು ನೀಡಲಾಗಿದೆ?",
+   "options": [
+    "ಕಮಲ್ ಹಾಸನ್",
+    "ಎ. ಆರ್. ರಹಮಾನ್",
+    "ರಜನಿಕಾಂತ್",
+    "ಇಲ್ಲಯರಾಜಾ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Arts & Humanities; subject=Music and Performing Arts"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಭಾರತದ ಪ್ರಸಿದ್ಧ ಮತ್ತು ಅತಿದೊಡ್ಡ ಬೌದ್ಧ ಮಠವಾದ ತವಾಂಗ್ ಮಠ ಎಲ್ಲಿದೆ?",
+   "options": [
+    "ಅರುಣಾಚಲ ಪ್ರದೇಶ",
+    "ಅಸ್ಸಾಂ",
+    "ನಾಗಾಲ್ಯಾಂಡ್",
+    "ಮಣಿಪುರ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Arts & Humanities; subject=Religion and Spirituality"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ದಿಕ್ಕು: ಖಾಲಿ ಸ್ಥಳವನ್ನು ತುಂಬಲು ಅತ್ಯಂತ ಸೂಕ್ತವಾದ ಆಯ್ಕೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ. ______ ಹಿಂದಿ ಪ್ಲೇಬ್ಯಾಕ್ ಹಾಡುಗಳ ಪರಮ ಶ್ರೇಷ್ಠಗಳು ಯಾವಾಗಲೂ _______ ದಂತಕಥೆ, ಮೊಹಮ್ಮದ್ ರಫಿ ಅವರಿಂದಲೇ ಇರುತ್ತಿತ್ತು.",
+   "options": [
+    "ಯಾವುದೇ ಪದವಿಲ್ಲ; ಯಾವುದೇ ಪದವಿಲ್ಲ",
+    "ಒಂದು; ಒಂದು",
+    "ಅವು; ಅವು",
+    "ಅವು; ಒಂದು"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Arts & Humanities; subject=Music and Performing Arts"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಖ್ವಾಜಾ ಮೊಯಿನುದ್ದೀನ್ ಚಿಸ್ತಿಯವರ ಶಿಷ್ಯ ಯಾರು?",
+   "options": [
+    "ಖ್ವಾಜಾ ಅಬ್ದಾಲ್ ಚಿಸ್ತೀ",
+    "ಶಾಹ್ ವಾಲಿ ಉಲ್ಲಾ",
+    "ಮೀರ್ ದರ್ಡ್",
+    "ಖ್ವಾಜಾ ಉಸ್ಮಾನ್ ಹರೂನಿ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Arts & Humanities; subject=Religion and Spirituality"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ, ಯಾವ ಹಬ್ಬವನ್ನು ಜೈನ ಸಮುದಾಯವು ಆಚರಿಸುತ್ತದೆ?",
+   "options": [
+    "ಲೋಹ್ರಿ",
+    "ಪರ್ಯುಷಣ",
+    "ಹೆಮಿಸ್",
+    "ನುವಾಖಾಯಿ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Arts & Humanities; subject=Religion and Spirituality"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಪುಷ್ಟಿಮಾರ್ಗ, ಕೃಪೆಯ ಧರ್ಮವನ್ನು ಯಾರು ಪ್ರಸಾರಿಸಿದರು?",
+   "options": [
+    "ಚೈತನ್ಯ",
+    "ವ್ಯಾಸರಾಜ",
+    "ರವಿದಾಸ್",
+    "ವಲ್ಲಭಾಚಾರ್ಯ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Arts & Humanities; subject=Religion and Spirituality"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಯುನೆಸ್ಕೋ 2020 ರ ವಿಶ್ವ ವಾಸ್ತುಶಿಲ್ಪ ರಾಜಧಾನಿಯಾಗಿ ಹೆಸರಿಸಿದ ಈ ಕೆಳಗಿನ ನಗರಗಳಲ್ಲಿ ಯಾವುದು?",
+   "options": [
+    "ಜೋಹಾನ್ಸ್‌ಬರ್ಗ್",
+    "ರಿಯೋ ಡಿ ಜನೈರೊ",
+    "ಪ್ಯಾರಿಸ್",
+    "ಲಂಡನ್"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Arts & Humanities; subject=Architecture and Design"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ದಾಸ ವಂಶವನ್ನು ಯಾವ ವರ್ಷದಲ್ಲಿ ಸ್ಥಾಪಿಸಲಾಯಿತು?",
+   "options": [
+    "1210",
+    "1208",
+    "1204",
+    "1206"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Arts & Humanities; subject=History"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಕೆಳಗಿನ ಯಾವ ವಾಹಿನಿಯು 17ನೇ ಭಾರತೀಯ ಟೆಲಿವಿಷನ್ ಅಕಾಡೆಮಿ ಪ್ರಶಸ್ತಿಗಳಲ್ಲಿ 'ಅತ್ಯುತ್ತಮ ಸುದ್ದಿ ವಾಹಿನಿ - ಹಿಂದಿ' ಪ್ರಶಸ್ತಿಯನ್ನು ಗೆದ್ದಿದೆ?",
+   "options": [
+    "ಎಬಿಪಿ ನ್ಯೂಸ್",
+    "ಝೀ ನ್ಯೂಸ್",
+    "ಎನ್‌ಡಿಟಿವಿ ಇಂಡಿಯಾ",
+    "ಆಜ್ ತಕ್"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Arts & Humanities; subject=Media and Communication"
+  },
+  {
+   "type": "mcq",
+   "questionText": "“ಮಂಗಳ ಭಾರತ” ಎಂಬ ಕೃತಿ ಈ ಕೆಳಗಿನ ರಾಷ್ಟ್ರೀಯ ನಾಯಕನಿಂದ ಬರೆಯಲ್ಪಟ್ಟಿದೆ:",
+   "options": [
+    "ರವೀಂದ್ರನಾಥ ಟಾಗೋರ್",
+    "ಬಾಲ ಗಂಗಾಧರ ತಿಲಕ್",
+    "ಅರವಿಂದ ಘೋಷ್",
+    "ಆಚಾರ್ಯ ವಿನೋಬಾ ಭಾವೆ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Arts & Humanities; subject=Literature and Linguistics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು (ಬಾವಡಿ - ಸ್ಥಳ) ಸರಿಯಾಗಿ ಹೊಂದಿದೆ?",
+   "options": [
+    "ಚಾಂದ್ ಬಾವಡಿ - ಅಬಾನೇರಿ",
+    "ತ್ರಿಮುಖಿ ಬಾವಡಿ - ಚೂರು",
+    "ನೂಲಖಾ ಬಾವಡಿ - ಜೈಪುರ್",
+    "ಜ್ಹಾಲಿಬಾಬ ಬಾವಡಿ - ಸಿಕರ್"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Arts & Humanities; subject=Architecture and Design"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಭಾರತದಲ್ಲಿ ವೇಗವಾಗಿ ರೈಲು ನಿರ್ಮಾಣವನ್ನು ಪ್ರೋತ್ಸಾಹಿಸಿದ ಭಾರತದ ಗವರ್ನರ್ ಜನರಲ್ ಯಾರು?",
+   "options": [
+    "ಲಾರ್ಡ್ ಕಾರ್ನ್‌ವಾಲಿಸ್",
+    "ಲಾರ್ಡ್ ಡಲ್ಹೌಸಿ",
+    "ಲಾರ್ಡ್ ಹಾರ್ಡಿಂಜ್",
+    "ಲಾರ್ಡ್ ಹಾಸ್ಟಿಂಗ್ಸ್"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Arts & Humanities; subject=History"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಹಲ್ಷಷ್ಠಿ ಹಬ್ಬವನ್ನು ಏಕೆ ಆಚರಿಸಲಾಗುತ್ತದೆ?",
+   "options": [
+    "ಬೆಳೆಗಳ ಉತ್ತಮ ಕೊಯ್ಲಿಗಾಗಿ",
+    "ಗಂಡನ ದೀರ್ಘಾಯುಷ್ಯಕ್ಕಾಗಿ",
+    "ಮಗನ ದೀರ್ಘಾಯುಷ್ಯಕ್ಕಾಗಿ",
+    "ಸಮೃದ್ಧಿಗಾಗಿ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Arts & Humanities; subject=Arts and Culture"
+  }
+ ]
+}

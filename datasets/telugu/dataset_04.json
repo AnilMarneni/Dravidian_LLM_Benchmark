@@ -1,0 +1,432 @@
+{
+ "name": "Telugu MILU — Environmental Sciences",
+ "description": "Real benchmark MCQ from AI4Bharat MILU-1.5 (Telugu, validation split), Environmental Sciences domain. Original question/options/answer unmodified.",
+ "language": "telugu",
+ "category": "environmental-sciences",
+ "difficulty": "medium",
+ "source": "AI4Bharat MILU-1.5 (validation split)",
+ "sourceUrl": "https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+ "license": "CC-BY-4.0",
+ "questions": [
+  {
+   "type": "mcq",
+   "questionText": "కింది వాటిలో ఏది పిడుగు తాకిడికి అనుకూలమైన పరిస్థితి కాదు?",
+   "options": [
+    "కండిషనల్ మరియు కన్వెక్టివ్ అస్థిరత",
+    "క్రింది వాతావరణంలో తగినంత తేమ సరఫరా",
+    "క్రింది ట్రోపోస్ఫియర్‌లో చల్లని పొడి గాలి మరియు పై ట్రోపోస్ఫియర్‌లో వేడి తేమ గాలి ప్రవాహం",
+    "తక్కువ స్థాయి సమీకరణ మరియు పై స్థాయి వైవిధ్యానికి సంబంధించిన సైనాప్టిక్ పరిస్థితి"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Environmental Sciences; subject=Earth Sciences"
+  },
+  {
+   "type": "mcq",
+   "questionText": "క్రింది దేశాలలో ఏది ప్రపంచంలో అతిపెద్ద బియ్యం ఉత్పత్తి చేసే దేశం?",
+   "options": [
+    "ఆస్ట్రేలియా",
+    "అమెరికా",
+    "భారతదేశం",
+    "చైనా"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Environmental Sciences; subject=Agriculture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "గాంధీ సాగర్ డ్యామ్ మధ్యప్రదేశ్‌లో ఏ నదిపై నిర్మించబడింది?",
+   "options": [
+    "కృష్ణా",
+    "చంబల్",
+    "బ్రహ్మపుత్ర",
+    "నర్మద"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Environmental Sciences; subject=Geography"
+  },
+  {
+   "type": "mcq",
+   "questionText": "'ఇతై ఇటై' వ్యాధి విషపూరితమైన ఏ పదార్థంతో సంబంధం కలిగి ఉంది?",
+   "options": [
+    "పాదరసం",
+    "ఆర్సెనిక్",
+    "కాడ్మియం",
+    "సెలీనియం"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Environmental Sciences; subject=Environmental Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "వాతావరణం యొక్క నిలువు నిర్మాణంలో, ఏది కింది పొర?",
+   "options": [
+    "స్ట్రాటోస్ఫియర్",
+    "మెసోస్ఫియర్",
+    "ట్రోపోస్ఫియర్",
+    "థర్మోస్ఫియర్"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Environmental Sciences; subject=Earth Sciences"
+  },
+  {
+   "type": "mcq",
+   "questionText": "నాగరి గ్రామం స్వర్ణరేఖ మరియు _______ నదుల ఉద్భవానికి ప్రసిద్ధి చెందింది.",
+   "options": [
+    "నార్త్ కోయెల్",
+    "సౌత్ కోయెల్",
+    "చనన్",
+    "ఇవన్నీ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Environmental Sciences; subject=Geography"
+  },
+  {
+   "type": "mcq",
+   "questionText": "చెరకు యొక్క న్యాయమైన మరియు పారితోషిక ధర (FRP) ను ఎవరు ఆమోదిస్తారు?",
+   "options": [
+    "ఆర్థిక వ్యవహారాలపై మంత్రివర్గ కమిటీ",
+    "వ్యవసాయ ఖర్చులు మరియు ధరల కమిషన్",
+    "వ్యవసాయ మంత్రిత్వ శాఖ, మార్కెటింగ్ మరియు తనిఖీ డైరెక్టరేట్",
+    "వ్యవసాయ ఉత్పత్తుల మార్కెట్ కమిటీ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Environmental Sciences; subject=Agriculture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ప్రాణులకు, ముఖ్యంగా పాలిచ్చే పశువులకు అదనపు ఆహారంగా ఉపయోగించే జీవ ఎరువు ఏది?",
+   "options": [
+    "అజోటోబాక్టర్",
+    "అజోస్పిరిల్లం",
+    "రైజోబియం",
+    "అజోల్లా"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Environmental Sciences; subject=Agriculture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "'PM-KISAN' పథకం గురించి క్రింది ప్రకటనలను చదవండి: a. 'ప్రధాన్ మంత్రి కిసాన్ సమ్మాన్ నిధి' (PM-KISAN) పథకం భారత ప్రభుత్వం 2019 మధ్యంతర బడ్జెట్‌లో ప్రవేశపెట్టింది. b. ఈ పథకం జనవరి 1, 2019 నుండి అమల్లోకి వచ్చింది. c. ఈ పథకం చిన్న మరియు సన్నకారు రైతుల ఆర్థిక అవసరాలను తీర్చడానికి వివిధ ఇన్పుట్లను సేకరించడానికి సహాయం చేయడమే లక్ష్యం. d. భూమి రికార్డుల ప్రకారం 2 హెక్టార్ల వరకు సాగు భూమిని కలిగి ఉన్న భర్త, భార్య మరియు చిన్న పిల్లలతో కూడిన కుటుంబానికి సంవత్సరానికి రూ. 6,000 ల బెనిఫిట్ అందించబడుతుంది. సరైన ప్రకటనలను ఎంచుకోండి:",
+   "options": [
+    "a, c మరియు d మాత్రమే",
+    "b మరియు d మాత్రమే",
+    "a, b మరియు c మాత్రమే",
+    "b, c మరియు d మాత్రమే"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Environmental Sciences; subject=Agriculture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఈ క్రింది దేశాలలో 2015లో CO2ను అత్యధికంగా విడుదల చేసిన దేశం ఏది?",
+   "options": [
+    "చైనా",
+    "అమెరికా",
+    "భారతదేశం",
+    "ఫ్రాన్స్"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Environmental Sciences; subject=Environmental Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "భారతదేశంలో ఏ భాగం వెనుకబడిన వర్షాల కారణంగా వర్షపాతం పొందుతుంది?",
+   "options": [
+    "కోరోమాండల్ తీరప్రాంతం",
+    "కచ్",
+    "మలబార్ తీరప్రాంతం",
+    "ఇవేవీ కాదు"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Environmental Sciences; subject=Geography"
+  },
+  {
+   "type": "mcq",
+   "questionText": "క్రింది ప్రశ్నలో, ఇచ్చిన ప్రత్యామ్నాయాల నుండి సంబంధిత పదాన్ని ఎంచుకోండి. అగ్నిపర్వతం : భూమి :: సునామీ : ?",
+   "options": [
+    "సముద్రం",
+    "మరణం",
+    "తీరము",
+    "మంచు"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Environmental Sciences; subject=Earth Sciences"
+  },
+  {
+   "type": "mcq",
+   "questionText": "భారతదేశం మరియు పాకిస్తాన్ మధ్య రణ్ ఆఫ్ కచ్ సరిహద్దు రేఖను _________ అని కూడా పిలుస్తారు.",
+   "options": [
+    "13వ సమాంతర రేఖ",
+    "17వ సమాంతర రేఖ",
+    "24వ సమాంతర రేఖ",
+    "34వ సమాంతర రేఖ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Environmental Sciences; subject=Geography"
+  },
+  {
+   "type": "mcq",
+   "questionText": "మార్బుల్ ఉదాహరణగా ఏమిటి?",
+   "options": [
+    "జలరాతి",
+    "రూపాంతరిత రాతి",
+    "అవక్షేప రాతి",
+    "అగ్నిజ రాతి"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Environmental Sciences; subject=Earth Sciences"
+  },
+  {
+   "type": "mcq",
+   "questionText": "స్వచ్ఛ భారత్ అభియాన్ అమలు చేయడానికి ప్రభుత్వం అనేక చర్యలు తీసుకుంది. ఈ ఉద్యమానికి రాయబారులుగా మారేందుకు అనేక ప్రముఖులను ఆహ్వానించారు. ఇది సూచిస్తుంది:",
+   "options": [
+    "ప్రభుత్వం కంటే ప్రముఖులు మెరుగ్గా చేస్తారు",
+    "ఈ కార్యక్రమానికి ప్రముఖులు ఆర్థిక సహాయం చేస్తారు",
+    "ఈ కార్యక్రమం ప్రముఖుల ద్వారా మరింత మంది పౌరులను ప్రేరేపించగలదు",
+    "ఈ కార్యక్రమాన్ని అమలు చేయడంలో ప్రభుత్వం అంతగా ఆసక్తి చూపడం లేదు"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Environmental Sciences; subject=Environmental Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "'ఇంఫాల్ బేసిన్' మణిపూర్ కొండలచే చుట్టుముట్టబడినది ఏ దానికి మంచి ఉదాహరణ?",
+   "options": [
+    "సరోవర మైదానం",
+    "లోయెస్ మైదానం",
+    "హిమనద మైదానం",
+    "పొంగు మైదానం"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Environmental Sciences; subject=Geography"
+  },
+  {
+   "type": "mcq",
+   "questionText": "రాజస్థాన్ టూరిజం యొక్క ప్రస్తుత మార్కెటింగ్ ప్రచార ట్యాగ్‌లైన్ ఏమిటి?",
+   "options": [
+    "పధారో మ్హారే దేశ్ - రాజస్థాన్ - ది ఇన్‌క్రెడిబుల్ స్టేట్ ఆఫ్ ఇండియా",
+    "జానే క్యా దిఖ్ జాయే",
+    "కుచ్ దిన్ తో గుజారెన్ రాజస్థాన్ మే",
+    "కలర్ఫుల్ రాజస్థాన్"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Environmental Sciences; subject=Geography"
+  },
+  {
+   "type": "mcq",
+   "questionText": "జనవరి 2022లో, భారతదేశపు మొదటి ఐక్యరాజ్యసమితి అభివృద్ధి కార్యక్రమం (UNDP) యువ వాతావరణ ఛాంపియన్‌గా ఏ కంటెంట్ క్రియేటర్ మారారు?",
+   "options": [
+    "ప్రజక్తా కోలి",
+    "భువన్ బామ్",
+    "కుషా కపిలా",
+    "ఆశిష్ చంచలాని"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Environmental Sciences; subject=Environmental Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "జార్ఖండ్ యొక్క ఉప రాజధాని ఏమిటి?",
+   "options": [
+    "సీతారగంజ్",
+    "పలామూ",
+    "గఢ్వా, లతేహర్",
+    "దుమ్కా"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Environmental Sciences; subject=Geography"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఆహార భద్రత సమస్య మొదటిసారి ఎప్పుడు గుర్తించబడింది?",
+   "options": [
+    "1974 లో ఆహారం మరియు వ్యవసాయ సంస్థ యొక్క ప్రపంచ ఆహార సదస్సులో",
+    "1979 లో ఆహారం మరియు వ్యవసాయ సంస్థ యొక్క ప్రపంచ ఆహార సదస్సులో",
+    "1981 లో ఆహారం మరియు వ్యవసాయ సంస్థ యొక్క ప్రపంచ ఆహార సదస్సులో",
+    "1994 లో ఆహారం మరియు వ్యవసాయ సంస్థ యొక్క ప్రపంచ ఆహార సదస్సులో"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Environmental Sciences; subject=Agriculture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "క్రింది వాటిలో ఏది ఫోటోకెమికల్ పొగమంచు యొక్క భాగం కాదు?",
+   "options": [
+    "ఓజోన్",
+    "పెరోక్సీఅసిటైల్ నైట్రేట్",
+    "పాలీఅరోమాటిక్ హైడ్రోకార్బన్లు",
+    "నైట్రిక్ ఆక్సైడ్"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Environmental Sciences; subject=Environmental Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "కిసాన్ క్రాంతి యాత్ర 2018 అక్టోబర్‌లో భారతీయ కిసాన్ యూనియన్ నిర్వహించిన నిరసన. దీని ప్రధాన డిమాండ్/డిమాండ్లు ఏమిటి?",
+   "options": [
+    "(a) కనీస మద్దతు ధర మాత్రమే",
+    "(b) మొత్తం రుణ మాఫీ మాత్రమే",
+    "(c) స్వామినాథన్ కమిటీ నివేదిక అమలు మాత్రమే",
+    "పైవన్నీ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Environmental Sciences; subject=Agriculture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఈ క్రింది దేశాలలో ఏ దేశంలో పాంపాస్ గడ్డి భూములు ఉన్నాయి?",
+   "options": [
+    "అర్జెంటీనా",
+    "బ్రెజిల్",
+    "చిలీ",
+    "ఈక్వడార్"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Environmental Sciences; subject=Geography"
+  },
+  {
+   "type": "mcq",
+   "questionText": "విశాఖపట్నం, ఆంధ్రప్రదేశ్‌లోని ఎల్జీ పాలిమర్స్ ప్లాంట్ నుండి స్టైరిన్ గ్యాస్ లీకేజీ గురించి క్రింది ప్రకటనలను పరిగణించండి: 1. పాలిస్టైరిన్ ప్లాస్టిక్స్ మరియు రెసిన్ల ఉత్పత్తిలో ఉపయోగించే స్టైరిన్ గ్యాస్ సాధారణంగా ఫ్యాక్టరీలలో ద్రవంగా నిల్వ చేయబడుతుంది. 2. స్టైరిన్ గ్యాస్‌కు తక్కువ సమయం పాటు గురవడం వల్ల మ్యూకస్ మెంబ్రేన్ మరియు కంటి, జీర్ణాశయ ప్రభావాలు మరియు శ్వాస సమస్యలు కలుగుతాయి మరియు దీర్ఘకాలికంగా ఈ గ్యాస్‌కు గురైతే కేంద్ర నాడీ వ్యవస్థకు నష్టం మరియు మరణం కూడా సంభవిస్తుంది. పై ప్రకటనలలో ఏది/ఏవీ సరైనవి?",
+   "options": [
+    "1 మాత్రమే",
+    "2 మాత్రమే",
+    "1 మరియు 2 రెండూ",
+    "1 మరియు 2 రెండూ కాదు"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Environmental Sciences; subject=Environmental Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఏ రాష్ట్రం ఒక్క మహిళలకు నెలకు రూ.1,000/- పెన్షన్ ప్రారంభించిన మొదటి భారతీయ రాష్ట్రంగా మారింది?",
+   "options": [
+    "ఆంధ్రప్రదేశ్",
+    "గుజరాత్",
+    "హర్యానా",
+    "తెలంగాణ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Environmental Sciences; subject=Geography"
+  },
+  {
+   "type": "mcq",
+   "questionText": "భారతదేశంలో సరస్సుల నగరం ఏది:",
+   "options": [
+    "లక్నో",
+    "చండీగఢ్",
+    "బెంగళూరు",
+    "ఉదయపూర్"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Environmental Sciences; subject=Geography"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఒక భౌగోళిక ప్రాంతానికి ఈ క్రింది ప్రత్యేక లక్షణాలు ఉన్నాయి: 1. వేడి మరియు పొడి వాతావరణం 2. మితమైన మరియు తడి శీతాకాలం 3. ఎప్పుడూ పచ్చగా ఉండే ఓక్ చెట్లు పై లక్షణాలు ఈ క్రింది ఏ ప్రాంతానికి ప్రత్యేక లక్షణాలు?",
+   "options": [
+    "మెడిటరేనియన్",
+    "తూర్పు చైనా",
+    "మధ్య ఆసియా",
+    "ఉత్తర అమెరికా అట్లాంటిక్ తీరప్రాంతం"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Environmental Sciences; subject=Geography"
+  },
+  {
+   "type": "mcq",
+   "questionText": "భారత అటవీ పరిశోధనా సంస్థ (ఇండియా) గురించి క్రింది ప్రకటనలను పరిగణించండి. a. ఇది 1906 లో 'బ్రిటిష్ ఇంపీరియల్ ఫారెస్ట్ స్కూల్' గా స్థాపించబడింది. b. ఇది 1947 లో ఇంపీరియల్ ఫారెస్ట్ రీసెర్చ్ ఇన్స్టిట్యూట్ గా పునరుద్ధరించబడింది. c. ఇది డెహ్రాడూన్ (ఉత్తరాఖండ్) లో ఉంది. d. ఇది 1991 లో డీమ్ యూనివర్సిటీగా ప్రకటించబడింది. పై ప్రకటనలలో ఏది/ఏవి సరైనవి?",
+   "options": [
+    "a మరియు c మాత్రమే",
+    "b మరియు c మాత్రమే",
+    "c మరియు d మాత్రమే",
+    "a, c మరియు d మాత్రమే"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Environmental Sciences; subject=Environmental Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "జాతీయ ఆహార భద్రతా మిషన్ ఏ వస్తువు/వస్తువుల ఉత్పత్తిని పెంచడానికి ప్రారంభించబడింది?",
+   "options": [
+    "గోధుమలు",
+    "బియ్యం",
+    "పప్పులు",
+    "ఇవన్నీ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Environmental Sciences; subject=Agriculture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "క్రింది వాటిలో ఏ రోలర్‌ను మోటు ధాన్యాల మట్టిని దృఢపరచడానికి ఉపయోగిస్తారు?",
+   "options": [
+    "డ్రమ్ రోలర్",
+    "న్యూమాటిక్ టైర్డ్ రోలర్",
+    "వైబ్రేటరీ రోలర్",
+    "టాంపింగ్ రోలర్"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Environmental Sciences; subject=Agriculture"
+  }
+ ]
+}

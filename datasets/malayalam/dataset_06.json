@@ -1,0 +1,432 @@
+{
+ "name": "Malayalam MILU — Law & Governance",
+ "description": "Real benchmark MCQ from AI4Bharat MILU-1.5 (Malayalam, validation split), Law & Governance domain. Original question/options/answer unmodified.",
+ "language": "malayalam",
+ "category": "law-governance",
+ "difficulty": "medium",
+ "source": "AI4Bharat MILU-1.5 (validation split)",
+ "sourceUrl": "https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+ "license": "CC-BY-4.0",
+ "questions": [
+  {
+   "type": "mcq",
+   "questionText": "ഇന്ത്യൻ ശിക്ഷാ നിയമം ഏത് വർഷമാണ് പ്രാബല്യത്തിൽ വന്നത്?",
+   "options": [
+    "1860",
+    "1862",
+    "1865",
+    "1875"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Law & Governance; subject=Law and Ethics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "അജേയ വാരിയർ-2020 ഇന്ത്യയും ______ തമ്മിലുള്ള സംയുക്ത സൈനിക അഭ്യാസമായിരുന്നു.",
+   "options": [
+    "തായ്‌ലാൻഡ്",
+    "ദക്ഷിണ കൊറിയ",
+    "യുകെ",
+    "യുഎസ്എ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Law & Governance; subject=Defense and Security"
+  },
+  {
+   "type": "mcq",
+   "questionText": "1987-ലെ സതി (പ്രിവൻഷൻ) ആക്ട് പ്രകാരം ഒരു വ്യക്തിയെ കുറ്റം ചുമത്തുമ്പോൾ, ആ വ്യക്തി ആ വകുപ്പ് പ്രകാരം കുറ്റം ചെയ്തിട്ടില്ലെന്ന് തെളിയിക്കാനുള്ള ബാധ്യത ________-നാണ്.",
+   "options": [
+    "ഇൻക്വയറി ഓഫീസർ",
+    "പരാതിക്കാരൻ",
+    "കുറ്റം ചുമത്തപ്പെട്ട വ്യക്തി",
+    "പബ്ലിക് പ്രോസിക്യൂട്ടർ/അസിസ്റ്റന്റ് പബ്ലിക് പ്രോസിക്യൂട്ടർ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Law & Governance; subject=Law and Ethics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ആദ്യമായി ഹൈഡ്രജൻ ബോംബ് പരീക്ഷണം നടത്തിയതായി പ്രഖ്യാപിച്ച രാജ്യം ഏതാണ്?",
+   "options": [
+    "ദക്ഷിണ കൊറിയ",
+    "വടക്കൻ കൊറിയ",
+    "ചൈന",
+    "ജപ്പാൻ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Law & Governance; subject=Defense and Security"
+  },
+  {
+   "type": "mcq",
+   "questionText": "മഹാരാഷ്ട്രയിലെ നിയമസഭാ സമിതി വ്യവസ്ഥയെക്കുറിച്ചുള്ള താഴെപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരിയല്ലാത്തത്?",
+   "options": [
+    "പബ്ലിക് അക്കൗണ്ട്സ് കമ്മിറ്റി: ഈ സമിതിയിലെ അംഗങ്ങൾ പുതിയ സമിതി രൂപീകരിക്കുന്നതുവരെ പദവിയിൽ തുടരുന്നു.",
+    "എസ്റ്റിമേറ്റ് കമ്മിറ്റി: ഈ സമിതിയിലെ എല്ലാ അംഗങ്ങളും നിയമസഭയിൽ നിന്നുമാണ്.",
+    "പബ്ലിക് അണ്ടർടേക്കിംഗ്സ് കമ്മിറ്റി: ഈ സമിതിയിലെ അംഗങ്ങൾ നിയമസഭയുടെ ഇരുസഭകളിൽ നിന്നുമാണ്.",
+    "റൂൾസ് കമ്മിറ്റി: നിയമസഭാ സ്പീക്കർ ഈ സമിതിയുടെ എക്സ്ഓഫീഷ്യോ ചെയർമാനാണ്."
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2018 ഒക്ടോബറിൽ രാവണന്റെ പ്രതിമ കത്തിക്കുന്നതിനെ കാണുന്നതിനിടെ ട്രെയിൻ ഇടിച്ചുണ്ടായ ദുരന്തം നടന്നത് എവിടെയാണ്?",
+   "options": [
+    "മാലർ കോട്ട്ല",
+    "ബർണാല",
+    "ജോഡ ഫടക്",
+    "മനവാല"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ത്രീ ടയർ പഞ്ചായത് രാജ് സംവിധാനത്തിലെ മധ്യസ്ഥ ഘടകം ഏതാണ്?",
+   "options": [
+    "ഗ്രാമ പഞ്ചായത്ത്",
+    "പഞ്ചായത്ത് സമിതി",
+    "ജില്ലാ പരിഷത്ത്",
+    "ഗ്രാമസഭ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "സംഘടനകളിലെ അനീതിപരമായ പെരുമാറ്റം പലപ്പോഴും ________ മൂലമാണ് ഉണ്ടാകുന്നത്.",
+   "options": [
+    "അത്തരം പെരുമാറ്റത്തെ അംഗീകരിക്കാത്ത ഒരു സംഘടനാ അന്തരീക്ഷം മൂലം",
+    "തീവ്രമായ നൈതിക മൂല്യങ്ങളുള്ള ഒരു തൊഴിലാളി മൂലം",
+    "ഒരു മുതിർന്ന മാനേജർ തന്റെ ജീവനക്കാരുടെ പെരുമാറ്റം അടുത്തുനോക്കുമ്പോൾ",
+    "ഉന്നത മാനേജ്മെന്റിൽ നിന്ന് ലക്ഷ്യങ്ങൾ കൈവരിക്കാൻ സമ്മർദ്ദം ഉണ്ടാകുമ്പോൾ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Law & Governance; subject=Ethics and Human Rights"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഇന്ത്യൻ കോസ്റ്റ് ഗാർഡിനായി നിർമ്മിച്ച താഴെ പറയുന്നവയിൽ ഏത് ഓഫ്‌ഷോർ പട്രോൾ വെസൽ (OPV) ആണ് 2020 ഓഗസ്റ്റിൽ 'ഇന്ത്യൻ കോസ്റ്റ് ഗാർഡ് ഷിപ്പ്' എന്ന പേരിൽ വീണ്ടും നാമകരണം ചെയ്യപ്പെട്ടത്?",
+   "options": [
+    "വിക്രം",
+    "സമർത്ത്",
+    "സാഗർ",
+    "സാർഥക്"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Law & Governance; subject=Defense and Security"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഇന്ത്യൻ കോസ്റ്റ് ഗാർഡ് അക്കാദമി എവിടെ സ്ഥാപിക്കപ്പെടുന്നു?",
+   "options": [
+    "മംഗലൂരു",
+    "ഉഡുപ്പി",
+    "കാർവാർ",
+    "ഭട്കൽ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Law & Governance; subject=Defense and Security"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഇന്റർനാഷണൽ കോടതി ഓഫ് ജസ്റ്റിസിനെക്കുറിച്ചുള്ള താഴെപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരിയെന്ന്?",
+   "options": [
+    "കോടതി സ്ഥിരമായി ജെനീവയിൽ സമ്മേളിക്കുന്നു.",
+    "അതിന് മുമ്പിലുള്ള എല്ലാ ചോദ്യങ്ങളും നിലവിലുള്ള ജഡ്ജിമാരുടെ ഭൂരിപക്ഷം തീരുമാനിക്കുന്നു.",
+    "ജഡ്ജിമാരെ ആറു വർഷത്തെ കാലയളവിന് തിരഞ്ഞെടുക്കുന്നു.",
+    "വിശ്രമിക്കുന്ന ജഡ്ജിമാർ വീണ്ടും തിരഞ്ഞെടുക്കപ്പെടാൻ അർഹരല്ല."
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Law & Governance; subject=Law and Ethics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഛത്തീസ്ഗഢിലെ മുനിസിപ്പാലിറ്റികളിലെ എല്ലാ തിരഞ്ഞെടുപ്പുകളും മേൽനോട്ടം വഹിക്കാനും, നിർദ്ദേശിക്കാനും, നിയന്ത്രിക്കാനുമുള്ള വ്യവസ്ഥ ഏത് ആർട്ടിക്കിളിലാണ്?",
+   "options": [
+    "ആർട്ടിക്കിൾ 243 (ഖ)",
+    "ആർട്ടിക്കിൾ 243 (ക)",
+    "ആർട്ടിക്കിൾ 241 (ഗ)",
+    "ഇവയിലൊന്നുമല്ല"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ലണ്ടൻ ആസ്ഥാനമായ മനുഷ്യാവകാശ സംഘടന നടത്തിയ സർവേ പ്രകാരം, താഴെ പറയുന്ന രാജ്യങ്ങളിൽ ഏതാണ് ലോകത്തിലെ ഏറ്റവും വലിയ സംസ്ഥാന വധശിക്ഷ നടപ്പാക്കുന്ന രാജ്യം?",
+   "options": [
+    "ഇറാൻ",
+    "ഇറാഖ്",
+    "ചൈന",
+    "പാക്കിസ്ഥാൻ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Law & Governance; subject=Ethics and Human Rights"
+  },
+  {
+   "type": "mcq",
+   "questionText": "എന്ത് നിയമപ്രകാരം, നിയമസഭയിലെ അംഗങ്ങൾക്ക് ബജറ്റ് വിമർശിക്കാൻ കഴിയില്ലായിരുന്നു?",
+   "options": [
+    "ഇന്ത്യൻ കൗൺസിൽ ആക്റ്റ്-1892",
+    "ഇന്ത്യൻ കൗൺസിൽ ആക്റ്റ്-1861",
+    "ഇന്ത്യൻ കൗൺസിൽ ആക്റ്റ്-1909",
+    "ഇന്ത്യൻ ഗവൺമെന്റ് ആക്റ്റ്-1919"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "താഴെ നൽകിയിരിക്കുന്ന പ്രസ്താവന പഠിച്ച് പ്രസ്താവനയുമായി ബന്ധപ്പെട്ട് ഏത് വാദ(ങ്ങൾ) ശക്തമാണെന്ന് തിരഞ്ഞെടുക്കുക- ചോദ്യം: സിംഹങ്ങളെ വേട്ടയാടുന്നത് പൂർണ്ണമായും നിരോധിക്കണോ? വാദം: 1. അതെ, സിംഹങ്ങളെ വേട്ടയാടാൻ വളരെ പണം ചെലവാകുന്നു. 2. ഇല്ല, സിംഹ വേട്ട നിരോധിക്കുന്നതിൽ യാതൊരു പ്രയോജനവും ഇല്ല.",
+   "options": [
+    "വാദം 1 മാത്രമാണ് ശക്തം.",
+    "വാദം 2 മാത്രമാണ് ശക്തം.",
+    "വാദങ്ങൾ 1 ഉം 2 ഉം ശക്തമാണ്.",
+    "1 ഉം 2 ഉം ശക്തമല്ല."
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Law & Governance; subject=Ethics and Human Rights"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഹിലാരി ക്ലിന്റന്റെ 2014 ജൂണിൽ പുറത്തിറങ്ങിയ പുതിയ പുസ്തകം ഏതാണ്?",
+   "options": [
+    "ലിവിംഗ് ഹിസ്റ്ററി",
+    "ഹാർഡ് ചോയ്സസ്",
+    "എ ടെറിബിൾ ബ്യൂട്ടി",
+    "ദ ഗേൾ ഓൺ ദ ട്രെയിൻ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഇനിപ്പറയുന്നവയിൽ ഏതാണ് ഇന്ത്യൻ നാവികസേനയുടെ ഒരു സബ്മറൈൻ?",
+   "options": [
+    "ഐ.എൻ.എസ്. വിരാട്",
+    "ഐ.എൻ.എസ്. സിന്ധുരക്ഷക്",
+    "ഐ.എൻ.എസ്. രാജാലി",
+    "ഐ.എൻ.എസ്. വിക്രാന്ത്"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Law & Governance; subject=Defense and Security"
+  },
+  {
+   "type": "mcq",
+   "questionText": "1882-ൽ ഇന്ത്യയിൽ പ്രാദേശിക സ്വയംഭരണ സംവിധാനം ആരാണ് അവതരിപ്പിച്ചത്?",
+   "options": [
+    "ലോർഡ് കർസൺ",
+    "ലോർഡ് വെല്ലസ്ലി",
+    "ലോർഡ് റിപ്പൺ",
+    "ലോർഡ് ഹാസ്റ്റിംഗ്"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ലോക്പാലിന്റെ ലോഗോയിൽ ജാഗ്രതയെ പ്രതിനിധീകരിക്കുന്നത് എന്താണ്?",
+   "options": [
+    "ത്രിവർണ പതാക",
+    "അശോക ചക്രം",
+    "ന്യായാധിപരുടെ ബെഞ്ച്",
+    "രണ്ട് കൈകൾ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഭാരതീയ ഭരണഘടനയിലെ സംസ്ഥാന നയപരമായ മാർഗ്ഗനിർദ്ദേശങ്ങൾ സൂചിപ്പിക്കുന്ന ശരിയായ ജോഡിയെ കണ്ടെത്തുക -",
+   "options": [
+    "സമാന നീതി, സൗജന്യ നിയമ സഹായം – ആർട്ടിക്കിൾ 42",
+    "കൃഷിയും മൃഗസംരക്ഷണവും – ആർട്ടിക്കിൾ 43",
+    "ഗ്രാമ പഞ്ചായത്ത് സ്ഥാപനം – ആർട്ടിക്കിൾ 41",
+    "പുരുഷന്മാർക്കും സ്ത്രീകൾക്കും സമാന ജോലിക്ക് സമാന വേതനം – ആർട്ടിക്കിൾ 39"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Law & Governance; subject=Law and Ethics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "നിങ്ങളുടെ സത്യസന്ധതയ്ക്ക് പേരുകേട്ട ഒരു മുതിർന്ന സർക്കാർ ഉദ്യോഗസ്ഥനാണ് നിങ്ങൾ. നിങ്ങളുടെ അധികാര പരിധിയിലുള്ള ജില്ലയിലെ മിക്ക ഗ്രാമങ്ങളിലും മറ്റ് കൂട്ടായ്മകൾ താഴ്ന്ന ജാതിക്കാരായി കണക്കാക്കുന്ന ജനങ്ങൾക്ക് സാമൂഹിക നീതി ലഭ്യമാക്കാൻ പ്രവർത്തിക്കുന്ന ഒരു പ്രവർത്തക കൂട്ടായ്മ നിങ്ങൾക്കരികിൽ എത്തുന്നു. ഈ ഗ്രാമങ്ങളിൽ നിന്നുള്ള ബുദ്ധിസ്റ്റ് കുടുംബങ്ങൾ സാമൂഹിക ബഹിഷ്കരണത്തിന് വിധേയരായി ദയനീയമായ സാഹചര്യങ്ങളിൽ ജീവിക്കുന്നു. നിങ്ങൾക്ക് സാമൂഹിക പദവിവ്യവസ്ഥയോട് എതിർപ്പുള്ളതിനാൽ പ്രവർത്തകർ ഈ പ്രസ്ഥാനത്തെ പിന്തുണയ്ക്കാനും സജീവമായി പങ്കെടുക്കാനും നിങ്ങളോട് ആഗ്രഹിക്കുന്നു. ഈ ജനങ്ങളുടെ അവസ്ഥയെ കുറിച്ച് സർക്കാർ വിമർശിക്കുന്ന പ്രവർത്തനങ്ങളിൽ സർക്കാർ ഉദ്യോഗസ്ഥർ പങ്കെടുക്കുന്നത് സർക്കാർ പെരുമാറ്റ ചട്ടങ്ങൾ വിലക്കുന്നു. ഈ സാഹചര്യത്തിൽ, താഴെ കൊടുത്തിരിക്കുന്ന ഓപ്ഷനുകളിൽ നിന്ന് നിങ്ങൾ തിരഞ്ഞെടുക്കുന്ന അനുയോജ്യമായ പ്രവർത്തനമാർഗ്ഗം ഏതാണ്?",
+   "options": [
+    "നിങ്ങൾക്ക് അറിയാം, സ്വയം പ്രഖ്യാപിത ഉയർന്ന ജാതിക്കാരുടെ ആധിപത്യത്തെ തുടർന്ന് വലിയൊരു വിഭാഗം ജനങ്ങൾക്ക് നീതി നിഷേധിക്കപ്പെടുന്നു, അതിനാൽ നിങ്ങൾ ഈ കൂട്ടായ്മയ്ക്ക് പൂർണ്ണ പിന്തുണ നൽകുകയും ഈ പ്രശ്നവുമായി ബന്ധപ്പെട്ട ദീർഘകാല മാറ്റങ്ങൾ ആസൂത്രണം ചെയ്യാൻ അവരെ മാർഗ്ഗനിർദ്ദേശം നൽകുകയും ചെയ്യുന്നു, ഇത് വളരെ പ്രയാസകരമായ ഒരു ജോലി ആയിരുന്നാലും.",
+    "സാമൂഹിക നീതി പ്രശ്നവുമായി ബന്ധപ്പെട്ട ഏതെങ്കിലും പ്രവർത്തനങ്ങൾ ചെയ്യുന്നതിൽ നിന്ന് ഈ കൂട്ടായ്മയെ നിരുത്സാഹപ്പെടുത്തുക, കാരണം ഇത് ബന്ധപ്പെട്ട ജനങ്ങളുടെ പ്രശ്നം കൂടുതൽ വഷളാക്കും.",
+    "പെരുമാറ്റ ചട്ടങ്ങൾ നിങ്ങളെ ഇത് ചെയ്യുന്നതിൽ നിന്ന് വിലക്കുന്നതിനാൽ നിങ്ങൾക്ക് ഇത്തരത്തിലുള്ള പ്രവർത്തനങ്ങളിൽ പങ്കെടുക്കാൻ കഴിയില്ലെന്ന് ഈ കൂട്ടായ്മയെ വിശദീകരിക്കുക, കൂടാതെ വളരെ വിദ്യാഭ്യാസമുള്ള ആളുകൾക്ക് പോലും ഈ ജനങ്ങളോടുള്ള സഹാനുഭൂതി ഇല്ലെന്ന് നിങ്ങൾക്ക് അറിയാം.",
+    "സ്വയം പ്രഖ്യാപിത ഉയർന്ന ജാതിക്കാരും ഉയർന്ന തലത്തിലുള്ള സർക്കാർ ഉദ്യോഗസ്ഥരും ഈ ജനങ്ങളോടുള്ള സാമൂഹിക ബഹിഷ്കാരത്തെ പിന്തുണയ്ക്കുന്നതിനാൽ ഈ പ്രശ്നവുമായി ബന്ധപ്പെട്ട ഏതെങ്കിലും തരത്തിലുള്ള അക്രമം ഒഴിവാക്കാൻ വ്യക്തിപരമായി പരിപാടിയിൽ പങ്കെടുക്കാതെ ഈ കൂട്ടായ്മയ്ക്ക് പൂർണ്ണമായ നൈതിക പിന്തുണയും ആവശ്യമായ സഹായവും നൽകുമെന്ന് ഉറപ്പുനൽകുക."
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Law & Governance; subject=Ethics and Human Rights"
+  },
+  {
+   "type": "mcq",
+   "questionText": "‘ഭരണത്തിന്റെ ജനാധിപത്യവൽക്കരണം’ പ്രധാന ലക്ഷ്യം ആയിരുന്നത് ഏത്?",
+   "options": [
+    "പ്രജാ മണ്ടൽ പ്രസ്ഥാനം",
+    "മണ്ടി ഗൂഢാലോചന",
+    "ബിലാസ്പുർ സമരം",
+    "ചമ്പാ പ്രക്ഷോഭം"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ദേശീയ അടിയന്തരാവസ്ഥ പ്രഖ്യാപിക്കാൻ 'സായുധ കലാപം' എന്ന പദം ഭരണഘടനയിൽ ചേർത്തത് എപ്പോൾ?",
+   "options": [
+    "44-ാമത് ഭരണഘടനാ ഭേദഗതി നിയമം വഴി",
+    "42-ാമത് ഭരണഘടനാ ഭേദഗതി നിയമം വഴി",
+    "40-ാമത് ഭരണഘടനാ ഭേദഗതി നിയമം വഴി",
+    "38-ാമത് ഭരണഘടനാ ഭേദഗതി നിയമം വഴി"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Law & Governance; subject=Law and Ethics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ലോക ബൗദ്ധിക സ്വത്തവകാശ ദിനം _______ ആചരിക്കുന്നു.",
+   "options": [
+    "25-ഏപ്രിൽ",
+    "24-ഏപ്രിൽ",
+    "26-ഏപ്രിൽ",
+    "27-ഏപ്രിൽ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Law & Governance; subject=Law and Ethics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഒരു വ്യക്തി നഗരത്തിൽ നിന്ന് വളരെ ദൂരെയുള്ള ഒരു ഗ്രാമത്തിൽ താമസിക്കുന്നു, ബസ് സ്റ്റോപ്പും ആ ഗ്രാമത്തിൽ നിന്ന് മൂന്ന് മണിക്കൂർ അകലെയാണ്. ഗ്രാമവാസിയുടെ ഭൂമി ബലമായി കൈവശപ്പെടുത്താൻ ഗ്രാമവാസിയുടെ ഭൂമിയുടമ ശ്രമിക്കുന്നു. നിങ്ങൾ ജില്ലാ മജിസ്ട്രേറ്റാണ്, സംസ്ഥാന മന്ത്രിയുടെ വിളിപ്പിച്ച യോഗത്തിൽ തിരക്കിലാണ്. ഗ്രാമവാസി ബസിലും കാൽനടയിലും യാത്ര ചെയ്ത് നിങ്ങളെ കാണാൻ എത്തിയിരിക്കുന്നു, ശക്തനായ ഭൂമിയുടമയിൽ നിന്ന് സംരക്ഷണം തേടുന്ന അപേക്ഷ നൽകാൻ. ഗ്രാമവാസി ഒരു മണിക്കൂർ യോഗ ഹാളിന് പുറത്തു കാത്തിരിക്കുന്നു. നിങ്ങൾ യോഗത്തിൽ നിന്ന് പുറത്തു വരുന്നു, മറ്റൊരു യോഗത്തിലേക്ക് പോകാൻ. ഗ്രാമവാസി അപേക്ഷ സമർപ്പിക്കാൻ നിങ്ങളെ പിന്തുടരുന്നു. നിങ്ങൾ എന്ത് ചെയ്യും?",
+   "options": [
+    "ഇത് ഒരു ജൂനിയർ ഓഫീസർ കൈകാര്യം ചെയ്യേണ്ട വിഷയമാണെന്ന് അവനോട് പറഞ്ഞ്, അപേക്ഷ അവനു നൽകാൻ പറയുക.",
+    "നിങ്ങളുടെ ഒരു മുതിർന്ന ഉപോഫീസറെ വിളിച്ച്, ഗ്രാമവാസിയുടെ പ്രശ്നം പരിഹരിക്കാൻ അവനോട്/അവളോട് ആവശ്യപ്പെടുക.",
+    "നിങ്ങളുടെ അടുത്ത യോഗത്തിൽ നിന്ന് മടങ്ങിയെത്തുന്നതുവരെ രണ്ട് മണിക്കൂർ കൂടി കാത്തിരിക്കണമെന്ന് അവനോട് പറയുക.",
+    "വേഗത്തിൽ അവനിൽ നിന്ന് അപേക്ഷ വാങ്ങി, അവന്റെ പ്രശ്നത്തെക്കുറിച്ച് കുറച്ച് പ്രസക്തമായ ചോദ്യങ്ങൾ ചോദിച്ച്, യോഗത്തിലേക്ക് പോകുക."
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Law & Governance; subject=Ethics and Human Rights"
+  },
+  {
+   "type": "mcq",
+   "questionText": "സമാധാനകാലത്തെ ഏറ്റവും ഉയർന്ന വീരതാരം _______ ആണ്.",
+   "options": [
+    "വീർ ചക്ര",
+    "പരം വീർ ചക്ര",
+    "മഹാവീർ ചക്ര",
+    "അശോക ചക്ര"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Law & Governance; subject=Defense and Security"
+  },
+  {
+   "type": "mcq",
+   "questionText": "പബ്ലിക് ഇന്ററസ്റ്റ് ലിറ്റിഗേഷൻ എന്ന ആശയം ഉത്ഭവിച്ചത് എവിടെ?",
+   "options": [
+    "യുണൈറ്റഡ് കിംഗ്ഡം",
+    "യു.എസ്.എസ്.ആർ",
+    "ഓസ്ട്രേലിയ",
+    "യുണൈറ്റഡ് സ്റ്റേറ്റ്സ്"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Law & Governance; subject=Law and Ethics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഇന്ത്യൻ ഭരണഘടനയിൽ അടിസ്ഥാനാവകാശങ്ങൾ ഏത് ഭാഗത്തിലാണ് നൽകിയിരിക്കുന്നത്?",
+   "options": [
+    "ഭാഗം I",
+    "ഭാഗം II",
+    "ഭാഗം III",
+    "ഭാഗം IV"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Law & Governance; subject=Law and Ethics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഒരു ഇന്ത്യൻ സംസ്ഥാനത്തിലെ നിയമസഭാ കൗൺസിലിന്റെ ആകെ അംഗത്വത്തിന്റെ പരമാവധി പരിധി _______ ആണ്.",
+   "options": [
+    "നിയമസഭയുടെ ആകെ അംഗത്വത്തിന്റെ 1/2",
+    "നിയമസഭയുടെ ആകെ അംഗത്വത്തിന്റെ 1/3",
+    "നിയമസഭയുടെ ആകെ അംഗത്വത്തിന്റെ 1/4",
+    "നിയമസഭയുടെ ആകെ അംഗത്വത്തിന്റെ 1/5"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഇനിപ്പറയുന്നവയിൽ ഏതാണ് ഒരു കേന്ദ്ര സായുധ പൊലീസ് സേന (CAPF)?",
+   "options": [
+    "CBI",
+    "NIA",
+    "CISF",
+    "NPA"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Law & Governance; subject=Defense and Security"
+  }
+ ]
+}

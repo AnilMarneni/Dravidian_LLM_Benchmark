@@ -1,0 +1,432 @@
+{
+ "name": "Malayalam MILU — Environmental Sciences",
+ "description": "Real benchmark MCQ from AI4Bharat MILU-1.5 (Malayalam, validation split), Environmental Sciences domain. Original question/options/answer unmodified.",
+ "language": "malayalam",
+ "category": "environmental-sciences",
+ "difficulty": "medium",
+ "source": "AI4Bharat MILU-1.5 (validation split)",
+ "sourceUrl": "https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+ "license": "CC-BY-4.0",
+ "questions": [
+  {
+   "type": "mcq",
+   "questionText": "സ്വർണരേഖയും _______ നദികളും ഉദ്ഭവിക്കുന്നതുകൊണ്ട് പ്രശസ്തമായ ഗ്രാമം ഏതാണ്?",
+   "options": [
+    "നോർത്ത് കോയൽ",
+    "സൗത്ത് കോയൽ",
+    "ചാനൻ",
+    "ഇവയെല്ലാം"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Environmental Sciences; subject=Geography"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഫ്ലൂറസിംഗ് കാൽസൈറ്റ് അടങ്ങിയ ഒരു കല്ല് അൾട്രാവയലറ്റ് വെളിച്ചം ഉപയോഗിച്ച് പ്രകാശിപ്പിക്കപ്പെടുന്നു. അപ്പോൾ, കല്ലിന്റെ നിറം ______ ആയി തോന്നുന്നു.",
+   "options": [
+    "വയലറ്റ്",
+    "നീല",
+    "പച്ച",
+    "ചുവപ്പ്"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Environmental Sciences; subject=Earth Sciences"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഇന്ത്യയിലെ രാസവളങ്ങളെ സംബന്ധിച്ചിടത്തോളം, താഴെക്കൊടുത്തിരിക്കുന്ന പ്രസ്താവനകൾ പരിഗണിക്കുക: 1. നിലവിൽ, രാസവളങ്ങളുടെ ചെറുകിട വില വിപണി നിയന്ത്രിതമാണ്, സർക്കാർ നിയന്ത്രിതമല്ല. 2. യൂറിയയുടെ ഒരു ഇൻപുട്ടായ അമോണിയ പ്രകൃതിവാതകത്തിൽ നിന്നാണ് നിർമ്മിക്കുന്നത്. 3. ഫോസ്ഫോറിക് ആസിഡ് വളത്തിനുള്ള ഒരു അസംസ്കൃത വസ്തുവായ സൾഫർ എണ്ണശുദ്ധീകരണശാലകളുടെ ഉപോൽപ്പന്നമാണ്. മുകളിൽ നൽകിയ പ്രസ്താവനകളിൽ ഏതാണ് ശരിയായത്?",
+   "options": [
+    "1 മാത്രം",
+    "2യും 3യും മാത്രം",
+    "2 മാത്രം",
+    "1, 2, 3"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Environmental Sciences; subject=Agriculture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "രാജസ്ഥാൻ ടൂറിസത്തിന്റെ മാർക്കറ്റിംഗ് ക്യാമ്പെയിനിന്റെ നിലവിലെ ടാഗ്‌ലൈൻ എന്താണ്?",
+   "options": [
+    "പധാരോ മഹാരേ ദേശ് - രാജസ്ഥാൻ - ഇന്ത്യയുടെ അത്ഭുതകരമായ സംസ്ഥാനം",
+    "ജാനേ ക്യാ ദിഖ് ജായേ",
+    "കുച് ദിൻ തോ ഗുജാരേൻ രാജസ്ഥാൻ മേ",
+    "കലർഫുൾ രാജസ്ഥാൻ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Environmental Sciences; subject=Geography"
+  },
+  {
+   "type": "mcq",
+   "questionText": "‘മൺസൂൺ’ എന്ന പദം എവിടെ നിന്നാണ് ഉത്ഭവിച്ചത്?",
+   "options": [
+    "അറബിക് ഭാഷ",
+    "സ്പാനിഷ്",
+    "ഹിന്ദി",
+    "ഇംഗ്ലീഷ്"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Environmental Sciences; subject=Earth Sciences"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ധൗലാധാർയും പീർ പഞ്ചാലും തമ്മിലുള്ള താഴ്വരകളിൽ ഏതാണ്?",
+   "options": [
+    "ബാൽ താഴ്വര",
+    "ബാരാ ഭംഗാൽ താഴ്വര",
+    "കിയാരാ ഡൂൺ താഴ്വര",
+    "പബ്ബാർ താഴ്വര"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Environmental Sciences; subject=Geography"
+  },
+  {
+   "type": "mcq",
+   "questionText": "കൂർത്ത കണങ്ങളുള്ള, ഇരുണ്ട നിറമുള്ള, ആന്തരികമായ ഇഗ്നിയസ് ശിലയായ, കോൺക്രീറ്റ് അഗ്രിഗേറ്റ്, റോഡ് ബേസ് മെറ്റീരിയൽ, റെയിൽ‌റോഡ് ബാലസ്റ്റ് എന്നിവയ്ക്കായി വ്യാപകമായി ഉപയോഗിക്കുന്ന ശില ഏതാണ്?",
+   "options": [
+    "ക്വാർട്സൈറ്റ്",
+    "കോൺഗ്ലോമറേറ്റ്",
+    "ഗാബ്രോ",
+    "സാൻഡ്‌സ്റ്റോൺ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Environmental Sciences; subject=Earth Sciences"
+  },
+  {
+   "type": "mcq",
+   "questionText": "താഴെ കൊടുത്തിരിക്കുന്ന ചോദ്യത്തിൽ, നൽകിയിരിക്കുന്ന വാക്കുകളിൽ നിന്ന് ബന്ധപ്പെട്ട വാക്ക് തിരഞ്ഞെടുക്കുക. അഗ്നിപർവ്വതം : ഭൂമി :: സുനാമി : ?",
+   "options": [
+    "സമുദ്രം",
+    "മരണം",
+    "തീരം",
+    "മണൽ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Environmental Sciences; subject=Earth Sciences"
+  },
+  {
+   "type": "mcq",
+   "questionText": "മധ്യപ്രദേശിലെ ഏത് ജില്ലയിലാണ് വ്യാവസായിക വികസന കേന്ദ്രമായ ബൻമോർ സ്ഥിതിചെയ്യുന്നത്?",
+   "options": [
+    "മൊറേന",
+    "ഭിന്ദ്",
+    "ശിവ്പുരി",
+    "ഗുന"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Environmental Sciences; subject=Geography"
+  },
+  {
+   "type": "mcq",
+   "questionText": "രാജസ്ഥാൻ ശാസ്ത്ര സാങ്കേതിക വകുപ്പിന് കീഴിൽ പ്രവർത്തിക്കുന്ന സ്റ്റേറ്റ് റിമോട്ട് സെൻസിംഗ് ആപ്ലിക്കേഷൻ സെന്റർ സ്ഥിതി ചെയ്യുന്നത് എവിടെയാണ്?",
+   "options": [
+    "ജലാവാർ",
+    "അജ്മീർ",
+    "ജോധ്പൂർ",
+    "ജയ്പൂർ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Environmental Sciences; subject=Geography"
+  },
+  {
+   "type": "mcq",
+   "questionText": "താഴെ പറയുന്നവയിൽ ഫോട്ടോ കെമിക്കൽ സ്മോഗിന്റെ ഘടകമല്ലാത്തത് ഏതാണ്?",
+   "options": [
+    "ഓസോൺ",
+    "പെറോക്സി അസിറ്റൈൽ നൈട്രേറ്റ്",
+    "പോളിയറോമാറ്റിക് ഹൈഡ്രോകാർബണുകൾ",
+    "നൈട്രിക് ഓക്സൈഡ്"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Environmental Sciences; subject=Environmental Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഇന്ത്യ ആഫ്രിക്കൻ രാജ്യങ്ങൾക്ക് വേണ്ടി ഒരു രണ്ടാം ഘട്ട കോട്ടൺ ടെക്നിക്കൽ അസിസ്റ്റൻസ് പ്രോഗ്രാം അടുത്തിടെ പ്രഖ്യാപിച്ചു. താഴെ പറയുന്നവയിൽ ശരിയായ പ്രസ്താവനകൾ തിരഞ്ഞെടുക്കുക: 1. മാലി, ബെനിൻ, ബുർക്കിന ഫാസോ, ചാഡ് എന്നിവയുടെ കൂട്ടായ്മയെ സാധാരണയായി കോട്ടൺ-4 എന്ന് വിളിക്കുന്നു. 2. ഇന്ത്യയിൽ ചുവപ്പ് മണ്ണിലും ലാറ്ററൈറ്റിക് മണ്ണിലും വാണിജ്യാടിസ്ഥാനത്തിൽ കോട്ടൺ വിളവ് ഏറ്റവും മികച്ചതായാണ് വളരുന്നത്. 3. ഇന്ത്യയിലെ കോട്ടൺ കോർപ്പറേഷൻ ലിമിറ്റഡ് കപ്പാസിന്റെ ഫെയർ അവറേജ് ക്വാളിറ്റി ഗ്രേഡിന് എം.എസ്.പി. വാങ്ങൽ സീസൺ ആരംഭിക്കുന്നതിന് മുമ്പ് പ്രഖ്യാപിക്കുന്നു.",
+   "options": [
+    "ഒന്നേ 1",
+    "ഒന്നും 1, 3",
+    "ഒന്നും 2, 3",
+    "1, 2, 3"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Environmental Sciences; subject=Agriculture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "വിശാഖപട്ടണത്തെ എൽജിപോളിമേഴ്‌സ് പ്ലാന്റിൽ നിന്നുള്ള സ്റ്റൈറീൻ വാതക ചോർച്ചയെ കുറിച്ചുള്ള താഴെ പറയുന്ന പ്രസ്താവനകളെ പരിഗണിക്കുക: 1. പോളിസ്റ്റൈറീൻ പ്ലാസ്റ്റിക്‌സും റെസിനുകളും നിർമ്മിക്കാൻ ഉപയോഗിക്കുന്ന സ്റ്റൈറീൻ വാതകം സാധാരണയായി ഫാക്ടറികളിൽ ദ്രാവക രൂപത്തിൽ സൂക്ഷിക്കുന്നു. 2. സ്റ്റൈറീൻ വാതകത്തെ കുറച്ച് നേരം ശ്വസിക്കുന്നത് മൂക്കിന്റെ ശ്ലേഷ്മകലം, കണ്ണ് എന്നിവയിൽ ചൊറിച്ചിൽ, ജീർണസംബന്ധമായ പ്രശ്നങ്ങൾ, ശ്വസന സംബന്ധമായ പ്രശ്നങ്ങൾ എന്നിവ ഉണ്ടാക്കുന്നു, കൂടാതെ ദീർഘകാലം ശ്വസിക്കുന്നത് മസ്തിഷ്കത്തെ ബാധിക്കുകയും മരണത്തിന് കാരണമാകുകയും ചെയ്യുന്നു. മുകളിൽ നൽകിയിരിക്കുന്ന പ്രസ്താവനകളിൽ ഏത് ശരിയാണ്?",
+   "options": [
+    "1 മാത്രം",
+    "2 മാത്രം",
+    "1 ഉം 2 ഉം",
+    "1 ഉം 2 ഉം അല്ല"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Environmental Sciences; subject=Environmental Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഇനിപ്പറയുന്നവയിൽ ഏത് റോളർ ആണ് കട്ടിയുള്ള മണ്ണിനെ അടിച്ചിരിപ്പിക്കാൻ ഉപയോഗിക്കുന്നത്?",
+   "options": [
+    "ഡ്രം റോളർ",
+    "പ്ന്യുമാറ്റിക് ടയർഡ് റോളർ",
+    "വൈബ്രേറ്ററി റോളർ",
+    "ടാമ്പിംഗ് റോളർ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Environmental Sciences; subject=Agriculture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "മാർബിൾ ഉദാഹരണമാണ്",
+   "options": [
+    "ജലധാര ശില",
+    "രൂപാന്തര ശില",
+    "അവസാദ ശില",
+    "അഗ്നിമയ ശില"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Environmental Sciences; subject=Earth Sciences"
+  },
+  {
+   "type": "mcq",
+   "questionText": "താഴെ പറയുന്നവയിൽ ഭൂമിയിലെ ആവാസവ്യവസ്ഥയുടെ ഉദാഹരണമല്ലാത്തത് ഏതാണ്?",
+   "options": [
+    "കാടുകൾ",
+    "പുല്മേടുകൾ",
+    "മരുഭൂമികൾ",
+    "ചതുപ്പുനിലങ്ങൾ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Environmental Sciences; subject=Environmental Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "താഴെ പറയുന്ന ഖനിജങ്ങളിൽ ഏതാണ് ഉത്തർപ്രദേശിൽ കാണപ്പെടാത്തത്?",
+   "options": [
+    "ലൈംസ്റ്റോൺ",
+    "മൈക്ക",
+    "ബോക്സൈറ്റ്",
+    "ജിപ്സം"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Environmental Sciences; subject=Earth Sciences"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഇവയിൽ ഏതാണ് ഇരുമ്പ് ധാതുവിന്റെ ഒരു ധാതുകം?",
+   "options": [
+    "മാലചൈറ്റ്",
+    "ബോക്സൈറ്റ്",
+    "ഹീമറ്റൈറ്റ്",
+    "ക്രോമൈറ്റ്"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Environmental Sciences; subject=Earth Sciences"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ശബ്ദം അധികമായി ഉണ്ടാകുമ്പോൾ ശബ്ദ മലിനീകരണം ഉണ്ടാകുന്നു,",
+   "options": [
+    "70-75 ഡിബി",
+    "50-60 ഡിബി",
+    "80-99 ഡിബി",
+    "40-65 ഡിബി"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Environmental Sciences; subject=Environmental Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ജനുവരി 2022-ൽ ഇന്ത്യയുടെ ആദ്യ ഐക്യരാഷ്ട്രസഭ വികസന പരിപാടി (UNDP) യുവ കാലാവസ്ഥ ചാമ്പ്യൻ ആയി മാറിയ ഉള്ളടക്ക സ്രഷ്ടാവ് ആരാണ്?",
+   "options": [
+    "പ്രാജക്ത കോലി",
+    "ഭുവന ബാം",
+    "കുഷ കപില",
+    "ആശിഷ് ചഞ്ചലാനി"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Environmental Sciences; subject=Environmental Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "കന്നുകാലികൾക്ക്, പ്രത്യേകിച്ച് പാൽകറക്കുന്ന മൃഗങ്ങൾക്ക്, അധികാഹാരമായി ഉപയോഗിക്കുന്ന ജൈവ വളം ഏതാണ്?",
+   "options": [
+    "അസോട്ടോബാക്റ്റർ",
+    "അസോസ്പിരില്ലം",
+    "റൈസോബിയം",
+    "അസോള"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Environmental Sciences; subject=Agriculture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "രാജസ്ഥാൻ സംസ്ഥാനത്ത് കാണപ്പെടുന്ന പ്രധാന കൽക്കരി തരം ഏതാണ്?",
+   "options": [
+    "പീറ്റ്",
+    "ആന്ത്രസൈറ്റ്",
+    "ബിറ്റുമിനസ്",
+    "ലിഗ്നൈറ്റ്"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Environmental Sciences; subject=Earth Sciences"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ടൈഗ ഏത് തരം പരിസ്ഥിതിയുടെ ഉദാഹരണമാണ്?",
+   "options": [
+    "പുല്മേടു പരിസ്ഥിതി",
+    "വന പരിസ്ഥിതി",
+    "ടുണ്ട്ര പരിസ്ഥിതി",
+    "മരുഭൂമി പരിസ്ഥിതി"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Environmental Sciences; subject=Environmental Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "താഴെ പറയുന്ന പർവതനിരകളിൽ ഏതാണ് യൂറോപ്പിനെയും ഏഷ്യയെയും വേർതിരിക്കുന്നത്?",
+   "options": [
+    "റോക്കി മൗണ്ടൻ റേഞ്ച്",
+    "ഹിമാലയൻ മൗണ്ടൻ റേഞ്ച്",
+    "യൂറൽ മൗണ്ടൻ റേഞ്ച്",
+    "അപ്പലാച്ചിയൻ മൗണ്ടൻ റേഞ്ച്"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Environmental Sciences; subject=Geography"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഇനിപ്പറയുന്നവയിൽ ഭൂമിയുടെ പുറംപാളി ഏതാണ്, ഇത് ജിഗ്സോ പസിലിനെപ്പോലെ ഒത്തുചേരുന്ന പ്ലേറ്റുകൾകൊണ്ട് നിർമ്മിതമാണ്?",
+   "options": [
+    "മെസോസ്ഫിയർ",
+    "അസ്തേനോസ്ഫിയർ",
+    "ബയോസ്ഫിയർ",
+    "ലിതോസ്ഫിയർ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Environmental Sciences; subject=Earth Sciences"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ആഹാര സുരക്ഷാ പ്രശ്നം ആദ്യമായി എപ്പോഴാണ് തിരിച്ചറിഞ്ഞത്?",
+   "options": [
+    "1974-ലെ ഫുഡ് ആൻഡ് അഗ്രികൾച്ചർ ഓർഗനൈസേഷന്റെ ലോക ആഹാര സമ്മേളനത്തിൽ",
+    "1979-ലെ ഫുഡ് ആൻഡ് അഗ്രികൾച്ചർ ഓർഗനൈസേഷന്റെ ലോക ആഹാര സമ്മേളനത്തിൽ",
+    "1981-ലെ ഫുഡ് ആൻഡ് അഗ്രികൾച്ചർ ഓർഗനൈസേഷന്റെ ലോക ആഹാര സമ്മേളനത്തിൽ",
+    "1994-ലെ ഫുഡ് ആൻഡ് അഗ്രികൾച്ചർ ഓർഗനൈസേഷന്റെ ലോക ആഹാര സമ്മേളനത്തിൽ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Environmental Sciences; subject=Agriculture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "രാജസ്ഥാനിലെ താഴെ പറയുന്ന ജില്ലകളിൽ ഏതാണ് 'ബജ്ജു' സംരക്ഷിത പ്രദേശം സ്ഥിതിചെയ്യുന്നത്?",
+   "options": [
+    "ഭരത്പൂർ",
+    "ബീകാനേർ",
+    "ബാരാൻ",
+    "ബാർമേർ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Environmental Sciences; subject=Geography"
+  },
+  {
+   "type": "mcq",
+   "questionText": "താഴെ പറയുന്നവയിൽ ഏതാണ് ഇടിമിന്നലിന് അനുയോജ്യമായ സാഹചര്യം അല്ലാത്തത്?",
+   "options": [
+    "കണ്ടീഷണൽ, കോൺവെക്റ്റീവ് അസ്ഥിരത",
+    "താഴത്തെ അന്തരീക്ഷത്തിൽ മതിയായ ഈർപ്പം ലഭ്യമാകുക",
+    "താഴത്തെ ട്രോപോസ്ഫിയറിൽ തണുത്ത വരണ്ട വായുവും മുകളിലെ ട്രോപോസ്ഫിയറിൽ ചൂടുള്ള ഈർപ്പമുള്ള വായുവും എത്തിച്ചേരൽ",
+    "താഴ്ന്ന തലത്തിൽ ഏകീകരണവും മുകളിലെ തലത്തിൽ വ്യത്യാസവും ഉള്ള സിനോപ്റ്റിക് സ്ഥിതി"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Environmental Sciences; subject=Earth Sciences"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഇന്ത്യൻ സ്റ്റാൻഡേർഡ് മെറിഡിയൻ അഞ്ചു സംസ്ഥാനങ്ങളിലൂടെ കടന്നുപോകുന്നു. അവയിൽ മൂന്ന് ഉത്തർപ്രദേശ്, മധ്യപ്രദേശ്, ഛത്തീസ്ഗഡ് എന്നിവയാണ്. ബാക്കി രണ്ട് സംസ്ഥാനങ്ങൾ ഏതാണ്?",
+   "options": [
+    "ആന്ധ്രാപ്രദേശ്, കര്‍ണാടക",
+    "ഒഡീഷ, ആന്ധ്രാപ്രദേശ്",
+    "കര്‍ണാടക, തമിഴ്നാട്",
+    "ആന്ധ്രാപ്രദേശ്, തമിഴ്നാട്"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Environmental Sciences; subject=Geography"
+  },
+  {
+   "type": "mcq",
+   "questionText": "താഴെപ്പറയുന്നവയിൽ ഏത് വ്യവസായമാണ് വൻതോതിൽ കൃഷി ഉപകരണങ്ങൾ നിർമ്മിക്കുന്നത്?",
+   "options": [
+    "റാൻബാക്സി",
+    "പയനിയർ",
+    "ബജാജ്",
+    "കിർലോസ്‌കർ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Environmental Sciences; subject=Agriculture"
+  }
+ ]
+}

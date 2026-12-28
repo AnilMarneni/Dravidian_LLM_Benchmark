@@ -1,0 +1,432 @@
+{
+ "name": "Tamil MILU — Science",
+ "description": "Real benchmark MCQ from AI4Bharat MILU-1.5 (Tamil, validation split), Science domain. Original question/options/answer unmodified.",
+ "language": "tamil",
+ "category": "science",
+ "difficulty": "medium",
+ "source": "AI4Bharat MILU-1.5 (validation split)",
+ "sourceUrl": "https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+ "license": "CC-BY-4.0",
+ "questions": [
+  {
+   "type": "mcq",
+   "questionText": "வகைப்பாட்டியல் கோணத்தில் சரியான குழு எது?",
+   "options": [
+    "கடல்-விசிறி, கடல்-நட்சத்திரம், கடல்-பேனா",
+    "ஜெல்லி-மீன், வெள்ளி மீன், நட்சத்திர மீன்",
+    "போலாஸ், பிலா, கடல்-விலங்கு",
+    "மண்-புழு, ஏகார்ன்-புழு, கிளாம்-புழு"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Science; subject=Biology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "முழு நிலா நாளுக்குப் பிறகு, நிலாவின் பிரகாசமான பகுதி ஒவ்வொரு இரவும் மெல்ல மெல்ல குறைந்து கொண்டே போகிறது. பதினைந்தாவது நாளில், நிலா தெரியவில்லை. இந்த நாள் __________ என்று அழைக்கப்படுகிறது.",
+   "options": [
+    "அமாவாசை நாள்",
+    "நிலா நாள்",
+    "முழு நிலா நாள்",
+    "அரை நிலா நாள்"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Science; subject=Astronomy and Astrophysics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "கீழ்க்கண்ட அமிலங்களில் எது கிருமிநாசினியாக பயன்படுத்தப்படுகிறது?",
+   "options": [
+    "பாஸ்போரிக் அமிலம்",
+    "சிட்ரிக் அமிலம்",
+    "சல்பியூரிக் அமிலம்",
+    "போரிக் அமிலம்"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Science; subject=Chemistry"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ஒரு பத்தியின் வாக்கியங்கள் கீழே கொடுக்கப்பட்டுள்ளன. முதல் மற்றும் கடைசி வாக்கியங்கள் (S1 மற்றும் S6) சரியான வரிசையில் உள்ளன, மத்தியில் உள்ள வாக்கியங்கள் குழப்பமாக உள்ளன. ஒரு அர்த்தமுள்ள மற்றும் தெளிவான பத்தியை உருவாக்க வாக்கியங்களை சரியான வரிசையில் அமைக்கவும். S1. வண்டி வண்டியாக குமுறுகிறது A. மற்றும் பல இரவுகளில், கண்கள் மூடுவதற்கு முன் B. நாம் காணும் கடைசி விளக்குகள் வண்டிகளின் வரிசையின் விளக்குகளாகும், C. நாம் கேட்கும் கடைசி குரல் வண்டியாளரின் குரலாகும் D. காந்தபுரா சாலைகளில் S6. இரவின் பள்ளங்களில் பாடும்.,",
+   "options": [
+    "DABC",
+    "CABD",
+    "ABCD",
+    "BACD"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Science; subject=Logical Reasoning"
+  },
+  {
+   "type": "mcq",
+   "questionText": "கணினி சொற்களஞ்சியத்தில், VIRUS என்பதன் விரிவாக்கம் என்ன?",
+   "options": [
+    "முக்கிய தகவல் வளம் கைப்பற்றப்பட்ட நிலையில்",
+    "முக்கிய தகவல் வளம் அல்ட்ரா ஸ்கேன்",
+    "முக்கிய தகவல் வளம் ஸ்கேன் நிலையில்",
+    "முக்கிய புத்திசாலி பதிவுகள் கைப்பற்றப்பட்ட நிலையில்"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Science; subject=Computer Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ஒரு குறியீட்டு முறையில், GODREJ என்பதற்கு KFSEPH என்று எழுதப்பட்டுள்ளது. அந்த குறியீட்டு முறையில், RED என்பதற்கு எப்படி எழுதப்படும்?",
+   "options": [
+    "EPH",
+    "ESF",
+    "SFE",
+    "EFS"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Science; subject=Computer Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ஒரு குறிப்பிட்ட குறியீட்டு மொழியில், MUSICAL என்பதற்கு NATODEM என்று எழுதப்படுகிறது மற்றும் CREATE என்பதற்கு DSIEUI என்று எழுதப்படுகிறது. அந்த மொழியில் STEROID என்பதற்கு எப்படி எழுதப்படும்?",
+   "options": [
+    "TRISAOE",
+    "TUFSNOE",
+    "TUIQIOE",
+    "TUISUOE"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Science; subject=Computer Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "உடலின் மிகப்பெரிய சீரஸ் உறை எது?",
+   "options": [
+    "பெரிட்டோனியம்",
+    "முகோசா",
+    "சீரோசா",
+    "சப்முகோசா"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Science; subject=Biology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "கொலஸ்ட்ரால் என்பது என்ன?",
+   "options": [
+    "ஒரு வகை குளோரோபில்",
+    "விலங்குகளின் கொழுப்பில் காணப்படும் கொழுப்பு ஆல்கஹால்",
+    "குளோரோஃபாரத்தின் உற்பத்தி",
+    "குரோமியம் உப்பு"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Science; subject=Biology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "கோள மண்டலத்தில் பின்வரும் எது ஒரு ஜோவியன் கோள் (வாயு கோள்) அல்ல?",
+   "options": [
+    "ஜூபிடர்",
+    "சனி",
+    "வீனஸ்",
+    "நெப்டியூன்"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Science; subject=Astronomy and Astrophysics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ஒரு குறிப்பிட்ட குறியீட்டு மொழியில், PRIEST என்பது AVJMOK என்று எழுதப்படுகிறது மற்றும் FULL என்பது XYQQ என்று எழுதப்படுகிறது. அந்த மொழியில் FLIRT எப்படி எழுதப்படும்?",
+   "options": [
+    "XQJVK",
+    "RQJVK",
+    "XQJYK",
+    "XSJVK"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Science; subject=Computer Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "கீழ்க்கண்ட எந்த கோளின் சுழற்சி அச்சு மிகவும் சாய்ந்துள்ளது?",
+   "options": [
+    "பூமி",
+    "யுரேனஸ்",
+    "நெப்டியூன்",
+    "வியாழன்"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Science; subject=Astronomy and Astrophysics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ஹார்மோன்கள் மற்றும் அவற்றின் உடலின் செயல்பாடு தொடர்பான சூழலில், பின்வருவனவற்றில் எது சரியாக இணைக்கப்படவில்லை?",
+   "options": [
+    "ப்ரொஜெஸ்டிரோன் – கர்ப்பத்தை ஆதரிக்கிறது",
+    "அட்ரினலின் – இதய வெளியீட்டை அதிகரிக்கிறது",
+    "ஆக்ஸிடோசின் – பால் உறிஞ்சும் போது வெளியேற்றுகிறது",
+    "ப்ரோலாக்டின் – பெண்களின் பாலியல் நடத்தை கட்டுப்படுத்துகிறது"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Science; subject=Biology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "வெள்ளி காற்றில் நிறம் மாறுவதற்கு காரணம் என்ன?",
+   "options": [
+    "ஆக்சிஜன்",
+    "ஹைட்ரஜன் சல்பைடு",
+    "கார்பன் டை ஆக்சைடு",
+    "நைட்ரஜன்"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Science; subject=Chemistry"
+  },
+  {
+   "type": "mcq",
+   "questionText": "தண்ணீர் கலவையான செம்பு சல்பேட் ________.",
+   "options": [
+    "லிட்மஸ் காகிதத்தை பாதிக்காது",
+    "நீல லிட்மஸை சிவப்பாக மாற்றும்",
+    "சிவப்பு மற்றும் நீல லிட்மஸை இரண்டையும் பாதிக்கும்",
+    "சிவப்பு லிட்மஸை நீலமாக மாற்றும்"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Science; subject=Chemistry"
+  },
+  {
+   "type": "mcq",
+   "questionText": "மெண்டலீவின் கால அட்டவணையில் நிலையான இடம் பெற முடியாத கூறு எது?",
+   "options": [
+    "சல்பர்",
+    "ஹைட்ரஜன்",
+    "நைட்ரஜன்",
+    "ஆக்சிஜன்"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Science; subject=Chemistry"
+  },
+  {
+   "type": "mcq",
+   "questionText": "கொடுக்கப்பட்ட வாக்கியங்களையும் முடிவுகளையும் கவனமாக வாசித்து, எந்த முடிவுகள் வாக்கியத்திலிருந்து தர்க்கரீதியாக பின்பற்றுகின்றன என்பதைத் தேர்ந்தெடுக்கவும். வாக்கியங்கள்: I. அனைத்து கோப்பைகளும் செராமிக்காகும். II. சில செராமிக்கா வெள்ளையாக இருக்கும். முடிவு: 1. சில வெள்ளை செராமிக்கா ஆகும். 2. எந்த கோப்பையும் வெள்ளையாக இல்லை.",
+   "options": [
+    "முடிவு 2 மட்டுமே பின்பற்றுகிறது.",
+    "முடிவு 1 மற்றும் 2 இரண்டும் பின்பற்றுகின்றன.",
+    "முடிவு 1 மட்டுமே பின்பற்றுகிறது.",
+    "முடிவு 1 மற்றும் 2 இரண்டும் பின்பற்றவில்லை."
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Science; subject=Logical Reasoning"
+  },
+  {
+   "type": "mcq",
+   "questionText": "நீரின் அமிலத்தன்மை மற்றும் தாராளத்தன்மையை அளவிட பயன்படுத்தப்படும் pH அளவுகோல் ஹைட்ரஜன் அயன்களின் (H+) கச்சிதமான அளவை அடிப்படையாகக் கொண்டது. கீழ்க்கண்டவற்றில் எது அமிலமல்ல?",
+   "options": [
+    "வாழைப்பழம்",
+    "இரத்தம்",
+    "பால்",
+    "தக்காளி"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Science; subject=Chemistry"
+  },
+  {
+   "type": "mcq",
+   "questionText": "மின்அயனிப்பான் (Electrostatic Precipitator) பல ஆயிரம் வோல்ட் மின்தேக்கத்தில் பராமரிக்கப்படும் மின்தூண்டல் கம்பிகளை கொண்டுள்ளது, இது எவற்றில் எதை உண்டாக்கி மின்மின்னிகளை வெளியிடுகிறது?",
+   "options": [
+    "ஒரு தீப்பொறி",
+    "ஒரு மின்துறை",
+    "ஒரு கொரோனா",
+    "மின்காந்த அலைகள்"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Science; subject=Physics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "1010101 இன் 2 கம்ப்ளிமெண்ட் ______.",
+   "options": [
+    "0101010",
+    "1110011",
+    "0101011",
+    "1101010"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Science; subject=Computer Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "செவ்வாய் கிரகத்தின் பின்வாங்கும் இயக்கத்தின் காலம் (ஆண்டுகளில்) எவ்வளவு?",
+   "options": [
+    "4",
+    "2",
+    "3",
+    "5"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Science; subject=Astronomy and Astrophysics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "கீழே உள்ள இடத்தை பொருத்தமான வார்த்தையால் நிரப்பவும். பழம் ∶ அறுவடை∶∶ பூ ∶ _____",
+   "options": [
+    "வளர",
+    "மணம்",
+    "மலர",
+    "விழ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Science; subject=Logical Reasoning"
+  },
+  {
+   "type": "mcq",
+   "questionText": "சார்ஜ் செய்யும் போது லெட் ஆசிட் எலக்ட்ரோலைட்டின் குறிப்பிட்ட கனவிகிதம் என்ன ஆகிறது?",
+   "options": [
+    "அது அதிகரிக்கிறது",
+    "அது மாறாமல் இருக்கும்",
+    "அது ஆவியாகிறது",
+    "அது குறைகிறது"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Science; subject=Chemistry"
+  },
+  {
+   "type": "mcq",
+   "questionText": "'ஆந்தை' 'கூவல்' என்பதற்கு எப்படி தொடர்புடையதோ, அதேபோல 'தவளை' '______' என்பதற்கு தொடர்புடையது.",
+   "options": [
+    "குரல்",
+    "காகா",
+    "குவாக்",
+    "கிக்கல்"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Science; subject=Biology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "இரண்டு கூற்றுகள் கொடுக்கப்பட்டுள்ளன, அதன்பின் மூன்று முடிவுகள் I, II மற்றும் III என எண் குறிக்கப்பட்டுள்ளன. கூற்றுகள் உண்மையாக இருக்கின்றன என்று கருதுக, அவை பொதுவாக அறியப்பட்ட உண்மைகளுடன் முரண்படினாலும், கூற்றுகளிலிருந்து தர்க்கரீதியாக எந்த முடிவுகள் பின்பற்றுகின்றன என்பதை தீர்மானிக்கவும். \\nகூற்றுகள்: \\nI. அனைத்து போஸ்டர்களும் பிரசுரங்களாகும். \\nII. அனைத்து உறைகளும் பிரசுரங்களாகும். \\nமுடிவுகள்: \\nI. அனைத்து பிரசுரங்களும் உறைகளாகும். \\nII. சில பிரசுரங்கள் போஸ்டர்களாகும். \\nIII. சில போஸ்டர்கள் உறைகளாகும்.",
+   "options": [
+    "மட்டும் முடிவு II பின்பற்றுகிறது",
+    "முடிவுகள் I மற்றும் II பின்பற்றுகின்றன",
+    "முடிவுகள் II மற்றும் III பின்பற்றுகின்றன",
+    "மட்டும் முடிவு III பின்பற்றுகிறது"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Science; subject=Logical Reasoning"
+  },
+  {
+   "type": "mcq",
+   "questionText": "21ஆம் நூற்றாண்டின் நீண்ட சூரிய கிரகணம் எப்போது நடந்தது?",
+   "options": [
+    "ஜூலை 29, 2009",
+    "ஜூலை 18, 2009",
+    "ஜூலை 22, 2009",
+    "ஜூன் 22, 2009"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Science; subject=Astronomy and Astrophysics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ஒரு உடலின் நிலை ஓய்வில் அல்லது ஒரே வேகத்தில் இருந்தால், அந்த உடல் ________ இல் உள்ளது என்று கூறப்படும்.",
+   "options": [
+    "ஓய்வு",
+    "ஒரே வேகம்",
+    "சுழற்சி இயக்கம்",
+    "சமநிலை"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Science; subject=Physics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "குரோமோநேமா ஒரு சுருளான அமைப்பு, இது எளிதில் பிரிக்கப்படக்கூடியது, எந்த நிலையில்?",
+   "options": [
+    "பரனேமிக் சுருள்",
+    "பிளெக்டோநேமிக் சுருள்",
+    "குரோமோநேமிக் சுருள்",
+    "டெலோநேமிக் சுருள்"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Science; subject=Biology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "கீழ்க்கண்ட கோள்களில் எது ஜோவியன் கோள் அல்ல?",
+   "options": [
+    "யுரேனஸ்",
+    "செவ்வாய்",
+    "சனி",
+    "வியாழன்"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Science; subject=Astronomy and Astrophysics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ஒரு குறிப்பிட்ட குறியீட்டில், 'SUMMIT' 'KSQRGK' என்று எழுதப்பட்டால், 'UMPIRE' அந்த குறியீட்டில் எப்படி எழுதப்படும்?",
+   "options": [
+    "NKSCPG",
+    "NKCSPG",
+    "NKSPCG",
+    "NKSCGP"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Science; subject=Computer Science"
+  }
+ ]
+}

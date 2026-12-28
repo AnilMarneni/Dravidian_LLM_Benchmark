@@ -1,0 +1,432 @@
+{
+ "name": "Telugu MILU — Social Sciences",
+ "description": "Real benchmark MCQ from AI4Bharat MILU-1.5 (Telugu, validation split), Social Sciences domain. Original question/options/answer unmodified.",
+ "language": "telugu",
+ "category": "social-sciences",
+ "difficulty": "medium",
+ "source": "AI4Bharat MILU-1.5 (validation split)",
+ "sourceUrl": "https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+ "license": "CC-BY-4.0",
+ "questions": [
+  {
+   "type": "mcq",
+   "questionText": "ఈ క్రింది క్రీడల్లో ఏదితో సందీప్ మైఖేల్ సంబంధం కలిగి ఉన్నారు?",
+   "options": [
+    "ఫుట్‌బాల్",
+    "హాకీ",
+    "బ్యాడ్మింటన్",
+    "టెన్నిస్"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Social Sciences; subject=Sports and Recreation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "భారతీయ విదేశీ పౌరుల (OCI) సందర్భంలో, క్రింది ప్రకటనలలో ఏది సరైనది కాదు?",
+   "options": [
+    "పాకిస్తాన్ లేదా బంగ్లాదేశ్ పౌరులు లేదా వారి తల్లిదండ్రులు లేదా తాతలు లేదా ముత్తాతలు భారత పౌరులుగా ఉన్న లేదా ఉన్న విదేశీ పౌరులు దీనికి అర్హులు కాదు.",
+    "OCI కి పది సంవత్సరాల పాటు బహుళ ప్రవేశ వీసా మంజూరు చేయబడుతుంది.",
+    "OCI కి ప్రత్యేక అనుమతి అవసరమయ్యే పరిశోధన పనిని తప్పించి అన్ని కార్యకలాపాలు చేయడానికి అనుమతి ఉంది.",
+    "1950 జనవరి 26 న భారత పౌరుడిగా మారడానికి అర్హత ఉన్న ఏ విదేశీ పౌరుడైనా దీనికి అర్హుడు."
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Social Sciences; subject=International Relations"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ప్రధాన్ మంత్రి గ్రామ సడక్ యోజన యొక్క లక్ష్యం/లక్ష్యాలు ఏమిటి?",
+   "options": [
+    "గ్రామాలను ప్రధాన రహదారికి కలపడం",
+    "కాంక్రీట్ రహదారి నిర్మాణం",
+    "A మరియు B రెండూ",
+    "పైవాటిలో ఏదీ కాదు"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Social Sciences; subject=Public Administration"
+  },
+  {
+   "type": "mcq",
+   "questionText": "P $ Q * R # S అంటే ఏమిటి అంటే, A $ B అంటే A, B యొక్క చెల్లెలు, A # B అంటే A, B యొక్క భర్త మరియు A * B అంటే A, B యొక్క కూతురు అయితే?",
+   "options": [
+    "S, P యొక్క తల్లి.",
+    "S, P యొక్క అత్త.",
+    "S, P యొక్క అమ్మమ్మ.",
+    "S, P యొక్క చెల్లెలు."
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Social Sciences; subject=Sociology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "హర్యానా షహరి వికాస్ ప్రాధికరణ (HSVP) వద్ద:",
+   "options": [
+    "4 జోనల్ అడ్మినిస్ట్రేటర్లు, 6 ఎస్టేట్ ఆఫీసర్లు మరియు 11 అసిస్టెంట్ ఆఫీసర్లు",
+    "6 జోనల్ అడ్మినిస్ట్రేటర్లు, 8 ఎస్టేట్ ఆఫీసర్లు మరియు 13 అసిస్టెంట్ ఆఫీసర్లు",
+    "5 జోనల్ అడ్మినిస్ట్రేటర్లు, 7 ఎస్టేట్ ఆఫీసర్లు మరియు 13 అసిస్టెంట్ ఆఫీసర్లు",
+    "3 జోనల్ అడ్మినిస్ట్రేటర్లు, 5 ఎస్టేట్ ఆఫీసర్లు మరియు 7 అసిస్టెంట్ ఆఫీసర్లు"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Social Sciences; subject=Public Administration"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఒక వ్యక్తిని చూపిస్తూ, ఒక మహిళ ఇలా అన్నారు “ఆ వ్యక్తి తండ్రి కుమార్తె నా తల్లి యొక్క ఏకైక కుమార్తె”. ఆ మహిళ భర్త ఆ వ్యక్తికి ఎలా సంబంధం కలిగి ఉన్నారు?",
+   "options": [
+    "చెల్లెలు భర్త",
+    "తండ్రి",
+    "అల్లుడు",
+    "కొడుకు"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Social Sciences; subject=Psychology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "A $ B అంటే A, B యొక్క కుమారుడు, A # B అంటే A, B యొక్క చెల్లెలు మరియు A * B అంటే A, B యొక్క తండ్రి అయితే, X $ Y * Z # W అంటే ఏమిటి?",
+   "options": [
+    "X, W యొక్క తండ్రి",
+    "X, W యొక్క అన్న",
+    "W, X యొక్క తండ్రి",
+    "X, W యొక్క తాత"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Social Sciences; subject=Sociology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "క్రింది వారిలో ఎవరు 2020 ఆస్ట్రేలియన్ ఓపెన్ టెన్నిస్ టోర్నమెంట్ మహిళల విభాగంలో గెలిచారు?",
+   "options": [
+    "సిమోనా హలెప్",
+    "సోఫియా కెనిన్",
+    "కరోలైన్ వోజ్నియాకి",
+    "నయోమీ ఒసాకా"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Social Sciences; subject=Sports and Recreation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ చైర్‌పర్సన్ మరియు సభ్యులను ఎవరు నియమిస్తారు?",
+   "options": [
+    "గవర్నర్",
+    "ముఖ్యమంత్రి",
+    "రాష్ట్రపతి",
+    "యూనియన్ పబ్లిక్ సర్వీస్ కమిషన్ చైర్మన్"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Social Sciences; subject=Public Administration"
+  },
+  {
+   "type": "mcq",
+   "questionText": "కిందివారిలో ఎవరు ఖెర్వార్ ఉద్యమానికి నాయకత్వం వహించారు?",
+   "options": [
+    "సిద్ధో మరియు కాను ముర్ము",
+    "భగీరథ్ మాంఝి",
+    "షేక్ భిఖారి",
+    "పాండే గణపత్ రాయ్"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Social Sciences; subject=Sociology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "A అనేది B యొక్క కుమారుడు, B మరియు C ఒకరికి ఒకరు అక్కాచెల్లెళ్లు. E అనేది C యొక్క తల్లి. D అనేది E యొక్క కుమారుడు అయితే, కింది వాక్యాలలో ఏది సరైనది?",
+   "options": [
+    "D అనేది A యొక్క మామయ్య",
+    "D అనేది A యొక్క మరిది",
+    "E అనేది B యొక్క అన్న",
+    "B మరియు D అన్నదమ్ములు"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Social Sciences; subject=Sociology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "భారతదేశంలో అతిపెద్ద తెగ ఏది?",
+   "options": [
+    "గోండ్",
+    "ఇరులా",
+    "పనియన్",
+    "రాజి"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Social Sciences; subject=Anthropology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "అంతర్జాతీయ ఫుట్‌బాల్‌లో భారతదేశం తరపున ఇప్పటివరకు అత్యధిక గోల్స్ చేసిన ఆటగాడు ఎవరు (అక్టోబర్ 2018 నాటి రికార్డు)?",
+   "options": [
+    "గురుప్రీత్ సింగ్ సందు",
+    "భైచుంగ్ భుతియా",
+    "సునీల్ ఛెత్రి",
+    "సుబ్రత పాల్"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Social Sciences; subject=Sports and Recreation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "'హోమో ఎరెక్టస్' యొక్క ఖోపి క్రింది ప్రాచీన భారతీయ ప్రదేశాలలో ఏదిలో కనుగొనబడింది?",
+   "options": [
+    "పచ్మర్హి",
+    "హత్నోరా",
+    "పట్నే",
+    "సంగనకళ్ళు"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Social Sciences; subject=Anthropology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఇచ్చిన ఎంపికల నుండి అత్యంత అనుకూలమైన పదాన్ని ఎంచుకోండి. అనేక తరాలుగా సముదాయాల సంప్రదాయ జ్ఞానాన్ని ఉత్తమంగా వివరించే పదం ఏది?",
+   "options": [
+    "జనజ్ఞానం",
+    "అనుభవం",
+    "దూరదృష్టి",
+    "మేధస్సు"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Social Sciences; subject=Anthropology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఫోటోను చూపిస్తూ, నేహా చెప్పింది, “ఈ మహిళ నా తండ్రి తాత మామగారి ఏకైక కుమారుడి భార్య.” ఫోటోలో ఉన్న అమ్మాయి నేహాకు ఎలా సంబంధించింది?",
+   "options": [
+    "తండ్రి తల్లి",
+    "తండ్రి సోదరి",
+    "సోదరి",
+    "తల్లి"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Social Sciences; subject=Sociology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఒక క్రికెట్ శిక్షణ శిబిరంలో 1200 మంది పిల్లలు శిక్షణ పొందుతారు, అందులో 900 మంది ఎంపిక చేయబడతారు. ఎంపిక చేయబడని పిల్లల సంఖ్య నుండి మొత్తం పిల్లల సంఖ్యకు నిష్పత్తి ఎంత?",
+   "options": [
+    "300 : 120",
+    "4 : 1",
+    "1 : 4",
+    "120 : 300"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Social Sciences; subject=Sports and Recreation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఇటలీ UEFA యూరో-2020 ను తుది పోరులో ఏ దేశాన్ని ఓడించి గెలిచింది?",
+   "options": [
+    "డెన్మార్క్",
+    "పోర్చుగల్",
+    "జర్మనీ",
+    "ఇంగ్లాండ్"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Social Sciences; subject=Sports and Recreation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "A + B అంటే 'A, B యొక్క తండ్రి'; A - B అంటే 'A, B యొక్క భార్య'; A × B అంటే 'A, B యొక్క కుమార్తె'; A ÷ B అంటే 'A, B యొక్క కుమారుడు'. J × K + L ÷ M అయితే, M, J కి ఎలా సంబంధం కలిగి ఉంటారు?",
+   "options": [
+    "తండ్రి",
+    "చెల్లెలు",
+    "అన్న",
+    "తల్లి"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Social Sciences; subject=Sociology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "మహారాష్ట్రలో మహిళల హక్కుల మెరుగుదలలో ముఖ్య పాత్ర పోషించినది ఎవరు?",
+   "options": [
+    "లక్ష్మీ బాయి",
+    "తార బాయి",
+    "కస్తూర్ బాయి",
+    "సావిత్రి బాయి ఫూలే"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Social Sciences; subject=Anthropology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "రియో పారా-ఒలింపిక్స్‌లో భారత స్థానం ఏమిటి?",
+   "options": [
+    "42వ",
+    "43వ",
+    "44వ",
+    "32వ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Social Sciences; subject=Sports and Recreation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ప్రతీ సంవత్సరం 'అంతర్జాతీయ మహిళా దినోత్సవం' ________ న జరుపుకుంటారు.",
+   "options": [
+    "మార్చి 8",
+    "డిసెంబర్ 9",
+    "మే 9",
+    "జూలై 8"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Social Sciences; subject=Anthropology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఇచ్చిన పదబంధానికి సరైన ఒక పదం ఎంపిక చేయండి. దొంగతనం చేయాలనే బలవంతం.",
+   "options": [
+    "మెగలోమానియా",
+    "పైరోమానియా",
+    "క్లెప్టోమానియా",
+    "నింఫోమానియా"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Social Sciences; subject=Psychology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2017లో అంతర్జాతీయ శాంతి దినోత్సవం ఏ అంశంపై జరుపుకున్నారు?",
+   "options": [
+    "‘టుగెదర్ ఫర్ పీస్ : రిస్పెక్ట్, సేఫ్టీ అండ్ డిగ్నిటీ ఫర్ ఆల్.’",
+    "‘యునైటెడ్ ఫర్ పీస్ : రిస్పెక్ట్, సేఫ్టీ అండ్ డిగ్నిటీ ఫర్ ఆల్.’",
+    "‘టుగెదర్ ఫర్ పీస్ : రిస్పెక్ట్, డిగ్నిటీ అండ్ సేఫ్టీ ఫర్ ఆల్.’",
+    "‘టుగెదర్ ఫర్ పీస్ : డిగ్నిటీ, రిస్పెక్ట్ అండ్ సేఫ్టీ ఫర్ ఆల్.’"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Social Sciences; subject=International Relations"
+  },
+  {
+   "type": "mcq",
+   "questionText": "టిఆర్ఎస్ 'తెలంగాణ సోయి' అవగాహన కార్యక్రమాన్ని ఎవరికోసం నిర్వహించింది?",
+   "options": [
+    "విద్యార్థులు",
+    "యువత",
+    "మహిళలు",
+    "పార్టీ కార్యకర్తలు"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Social Sciences; subject=Social Welfare and Development"
+  },
+  {
+   "type": "mcq",
+   "questionText": "'FIFA' ప్రధాన కార్యాలయం ________ లో ఉంది.",
+   "options": [
+    "పారిస్, ఫ్రాన్స్",
+    "మాంటేవిడియో, ఉరుగ్వే",
+    "జ్యూరిచ్, స్విట్జర్లాండ్",
+    "బుడాపెస్ట్, హంగేరీ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Social Sciences; subject=Sports and Recreation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఇటీవల USA రష్యాతో INF ఒప్పందం నుండి తన ఉపసంహరణను ప్రకటించింది. ఈ ఒప్పందం ఎప్పుడు కుదిరింది?",
+   "options": [
+    "1977",
+    "1987",
+    "1981",
+    "1975"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Social Sciences; subject=International Relations"
+  },
+  {
+   "type": "mcq",
+   "questionText": "బ్యాడ్మింటన్‌లో కొరియా ఓపెన్ సిరీస్‌ను గెలిచిన తొలి భారతీయ మహిళ ఎవరు?",
+   "options": [
+    "సైనా నెహ్వాల్",
+    "జ్వాలా గుత్తా",
+    "అశ్విని పొన్నప్ప",
+    "పీ. వి. సింధు"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Social Sciences; subject=Sports and Recreation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఆధునిక మనోవిజ్ఞాన శాస్త్రానికి స్థాపకుడు ఎవరు?",
+   "options": [
+    "సిగ్మండ్ ఫ్రాయిడ్",
+    "గిరాల్డ్ కల్పన్",
+    "ఎరిక్సన్",
+    "యుగో కార్లెట్టి"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Social Sciences; subject=Psychology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "క్రింది వారిలో ఎవరు మెల్బోర్న్‌లోని రాడ్ లావర్ అరేనాలో 2020 ఆస్ట్రేలియన్ ఓపెన్‌లో తన రికార్డు 8వ పురుషుల సింగిల్స్ టైటిల్ గెలుచుకున్నారు?",
+   "options": [
+    "రాఫెల్ నాదల్",
+    "ఆండీ ముర్రే",
+    "నోవాక్ జోకోవిచ్",
+    "రాజర్ ఫెదరర్"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Social Sciences; subject=Sports and Recreation"
+  }
+ ]
+}

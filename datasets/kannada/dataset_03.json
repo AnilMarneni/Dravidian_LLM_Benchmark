@@ -1,0 +1,432 @@
+{
+ "name": "Kannada MILU — Engineering & Tech",
+ "description": "Real benchmark MCQ from AI4Bharat MILU-1.5 (Kannada, validation split), Engineering & Tech domain. Original question/options/answer unmodified.",
+ "language": "kannada",
+ "category": "engineering-tech",
+ "difficulty": "medium",
+ "source": "AI4Bharat MILU-1.5 (validation split)",
+ "sourceUrl": "https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+ "license": "CC-BY-4.0",
+ "questions": [
+  {
+   "type": "mcq",
+   "questionText": "ಕೆಳಗಿನ ಹೇಳಿಕೆಗಳನ್ನು ಪರಿಗಣಿಸಿ: ಸಮೀಕ್ಷೆಯ ಸಾಮಾನ್ಯ ತತ್ವಗಳು ಇವು: 1. ಭಾಗದಿಂದ ಸಂಪೂರ್ಣಕ್ಕೆ ಕೆಲಸ ಮಾಡುವುದು 2. ಈಗಾಗಲೇ ಸ್ಥಾಪಿತ ಮತ್ತು/ಅಥವಾ ಗುರುತಿಸಬಹುದಾದ ಕನಿಷ್ಠ ಎರಡು ಸ್ಥಿರ ಉಲ್ಲೇಖ ಬಿಂದುಗಳಿಂದ ಅಳತೆಗಳಿಂದ ಹೊಸ ಸ್ಟೇಷನ್ ಅನ್ನು ಗುರುತಿಸುವುದು. ಮೇಲಿನ ಹೇಳಿಕೆಗಳಲ್ಲಿ ಯಾವುದು ಸರಿಯಾದವು?",
+   "options": [
+    "1 ಮಾತ್ರ",
+    "2 ಮಾತ್ರ",
+    "1 ಮತ್ತು 2 ಎರಡೂ",
+    "1 ಅಥವಾ 2 ಎರಡೂ ಅಲ್ಲ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Engineering & Tech; subject=Engineering"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಡಾಕ್ಯುಮೆಂಟ್ ಪ್ರೊಸೆಸಿಂಗ್ ಸಾಫ್ಟ್‌ವೇರ್ ಅಲ್ಲ?",
+   "options": [
+    "ಮೈಕ್ರೋಸಾಫ್ಟ್ ವರ್ಡ್",
+    "ನೋಟ್ಪ್ಯಾಡ್",
+    "ವರ್ಡ್‌ಪ್ಯಾಡ್",
+    "ಓಪನ್ ಆಫೀಸ್ ಇಂಪ್ರೆಸ್"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Engineering & Tech; subject=Technology and Innovation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ನೀಡಿದ RC ವಿಭಾಗದ ತಿರುಗುಮುಟ್ಟುವ ಪ್ರತಿರೋಧ ಸಾಮರ್ಥ್ಯ:",
+   "options": [
+    "ಸ್ಟಿರಪ್ ಅಂತರವನ್ನು ಕಡಿಮೆ ಮಾಡಿದಾಗ ಕಡಿಮೆಯಾಗುತ್ತದೆ.",
+    "ಉದ್ದದ ಬಾರ್‌ಗಳನ್ನು ಹೆಚ್ಚಿಸಿದಾಗ ಕಡಿಮೆಯಾಗುತ್ತದೆ.",
+    "ಸ್ಟಿರಪ್ ಮತ್ತು ಉದ್ದದ ಉಕ್ಕಿನ ಮೇಲೆ ಅವಲಂಬಿತವಾಗಿರುವುದಿಲ್ಲ.",
+    "ಸ್ಟಿರಪ್ ಮತ್ತು ಉದ್ದದ ಉಕ್ಕಿನ ಹೆಚ್ಚಳದೊಂದಿಗೆ ಹೆಚ್ಚುತ್ತದೆ."
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Engineering & Tech; subject=Engineering"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ನಿಲ್ಲಿಸುವ ಚಿಹ್ನೆ ಯಾವ ವಿಭಾಗಕ್ಕೆ ಬರುತ್ತದೆ:",
+   "options": [
+    "ಎಚ್ಚರಿಕೆ ಚಿಹ್ನೆಗಳು",
+    "ನಿಯಂತ್ರಣ ಚಿಹ್ನೆಗಳು",
+    "ಮಾಹಿತಿ ಚಿಹ್ನೆಗಳು",
+    "ಅಗತ್ಯವಿಲ್ಲದ ಚಿಹ್ನೆಗಳು"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Engineering & Tech; subject=Transportation and Logistics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಭಾರತದಲ್ಲಿ ಸೌರಶಕ್ತಿಯಿಂದ ಕಾರ್ಯನಿರ್ವಹಿಸುವ ಮೊದಲ ವಿಮಾನ ನಿಲ್ದಾಣ ಯಾವುದು?",
+   "options": [
+    "ಚೆನ್ನೈ",
+    "ಕೊಚ್ಚಿ",
+    "ಅಹಮದಾಬಾದ್",
+    "ನವದೆಹಲಿ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Engineering & Tech; subject=Energy and Power"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಭಾರತದ ಮೊದಲ ಬಯೋ-ಇಂಧನ ವಿಮಾನವನ್ನು ಯಾವ ಮಾರ್ಗದಲ್ಲಿ ನಡೆಸಲಾಯಿತು?",
+   "options": [
+    "ದೆಹ್ರಾಡೂನ್ ರಿಂದ ದೆಹಲಿ",
+    "ದೆಹ್ರಾಡೂನ್ ರಿಂದ ಮುಂಬೈ",
+    "ದೆಹ್ರಾಡೂನ್ ರಿಂದ ಕೊಲ್ಕತ್ತಾ",
+    "ದೆಹ್ರಾಡೂನ್ ರಿಂದ ಚೆನ್ನೈ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Engineering & Tech; subject=Transportation and Logistics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಎಎಂ (AM) ನ ಬ್ಯಾಂಡ್‌ವಿಡ್ತ್ _________.",
+   "options": [
+    "455 ಕಿಲೋಹೆರ್ಟ್ಜ್",
+    "540 ಕಿಲೋಹೆರ್ಟ್ಜ್",
+    "600 ಕಿಲೋಹೆರ್ಟ್ಜ್",
+    "1110 ಕಿಲೋಹೆರ್ಟ್ಜ್"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Engineering & Tech; subject=Technology and Innovation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಅನಧಿಕೃತ ಬಳಕೆದಾರರಿಂದ ಡೇಟಾಬೇಸ್‌ಗೆ ಪ್ರವೇಶವನ್ನು ತಡೆಯುವುದು ಎಂದು ಕರೆಯಲ್ಪಡುವುದು:",
+   "options": [
+    "ಅಖಂಡತೆ",
+    "ಉತ್ಪಾದಕತೆ",
+    "ಭದ್ರತೆ",
+    "ವಿಶ್ವಾಸಾರ್ಹತೆ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Engineering & Tech; subject=Information Technology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಹೀಟಿಂಗ್ ಎಲೆಮೆಂಟ್‌ನಲ್ಲಿ ಬಳಸುವ ನಿಕಲ್-ತಾಮ್ರದ ಮಿಶ್ರಲೋಹದ ವ್ಯಾಪಾರ ಹೆಸರು ಯಾವುದು:",
+   "options": [
+    "ಕಾಂಥಾಲ್",
+    "ಯೂರೇಕಾ",
+    "ನಿಕ್ರೋಮ್",
+    "ಸ್ಟೀಲ್"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Engineering & Tech; subject=Materials Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಕೆಳಗಿನ ಯಾವ ಶಕ್ತಿ ಮೂಲಗಳು ವಾತಾವರಣದ ಮಾಲಿನ್ಯವನ್ನು ಉಂಟುಮಾಡುವುದಿಲ್ಲ?",
+   "options": [
+    "ಅಣುಶಕ್ತಿ",
+    "ಸೌರಶಕ್ತಿ",
+    "ಪೆಟ್ರೋಲಿಯಂ ಶಕ್ತಿ",
+    "ಕಲ್ಲಿದ್ದಲು ಶಕ್ತಿ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Engineering & Tech; subject=Energy and Power"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಮುಂದಿನ ಬಾಯಸ್‌ನಲ್ಲಿ ಸಿಲಿಕಾನ್ ಡಯೋಡ್‌ನ ತಡೆ ಶಕ್ತಿ ಎಷ್ಟು?",
+   "options": [
+    "0.5 ವೋಲ್ಟ್",
+    "0.3 ವೋಲ್ಟ್",
+    "0.7 ವೋಲ್ಟ್",
+    "1.1 ವೋಲ್ಟ್"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Engineering & Tech; subject=Technology and Innovation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "1 ಕಿಲೋವಾಟ್ ಗಂಟೆ (kWh) ಶಕ್ತಿಯು = ______ ಜೌಲ್.",
+   "options": [
+    "3.6 × 10^6",
+    "1.8 × 10^4",
+    "1.8 × 10^6",
+    "3.6 × 10^4"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Engineering & Tech; subject=Energy and Power"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಸಿಂಕ್ರೋನಸ್ ಯಂತ್ರದ ವೋಲ್ಟೇಜ್ ನಿಯಂತ್ರಣವನ್ನು ಪಡೆಯುವ ಕೆಳಗಿನ ವಿಧಾನಗಳಲ್ಲಿ ಯಾವುದನ್ನು 'ಸಾಮಾನ್ಯ ವಿಧಾನ' ಎಂದೂ ಕರೆಯಲಾಗುತ್ತದೆ?",
+   "options": [
+    "ಇ.ಎಂ.ಎಫ್. ವಿಧಾನ",
+    "ಎಂ.ಎಂ.ಎಫ್. ವಿಧಾನ",
+    "ಶೂನ್ಯ ವಿದ್ಯುತ್ ಘಟಕ ವಿಧಾನ",
+    "ಸಂತೃಪ್ತ ಸಿಂಕ್ರೋನಸ್ – ಪ್ರತಿಕ್ರಿಯಾ ವಿಧಾನ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Engineering & Tech; subject=Engineering"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಒಂದು ಆಯತಾಕಾರದ ಕಿರಣ ವಿಭಾಗವು 120 mm ಅಗಲ ಮತ್ತು 500 mm ಆಳವನ್ನು ಹೊಂದಿದೆ. ಅಗಲಕ್ಕೆ ಸಮಾಂತರವಾಗಿ ಮಧ್ಯ ಆಳದಲ್ಲಿ ಇರುವ ಅಕ್ಷದ ಬಗ್ಗೆ ಜಡತ್ವ ಕ್ಷಣವು ಎಷ್ಟು?:",
+   "options": [
+    "15 × 1010 mm4",
+    "12 × 1010 mm4",
+    "125 × 106 mm4",
+    "125 × 107 mm4"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Engineering & Tech; subject=Engineering"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಡೀಸೆಲ್ ಲೋಕೊಮೋಟಿವ್‌ನ ಹಾರ್ಸ್‌ಪವರ್ ಶ್ರೇಣಿ _____.",
+   "options": [
+    "100 – 500",
+    "1500 – 2500",
+    "3000 – 4500",
+    "4500 – 5000"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Engineering & Tech; subject=Transportation and Logistics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಸಾಮಾನ್ಯವಾಗಿ ನಾರುಗಳ ಉದ್ದದೊಂದಿಗೆ ಮರದ ಊತವು ಎಷ್ಟು ಶ್ರೇಣಿಯಲ್ಲಿದೆ:",
+   "options": [
+    "6 ರಿಂದ 12%",
+    "3 ರಿಂದ 5%",
+    "0.1 ರಿಂದ 0.8%",
+    "13 ರಿಂದ 15%"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Engineering & Tech; subject=Materials Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಭಾರತದಲ್ಲಿ ರಸ್ತೆ ವಿಭಾಗದ ವರ್ಗವನ್ನು ಒಳಗೊಂಡಿರುವ ಕೆಳಗಿನ ರಸ್ತೆ ಪ್ರಕಾರಗಳಲ್ಲಿ ಯಾವುದು?",
+   "options": [
+    "ರಾಷ್ಟ್ರೀಯ ಹೆದ್ದಾರಿಗಳು, ರಾಜ್ಯ ಹೆದ್ದಾರಿಗಳು, ನಗರ ರಸ್ತೆಗಳು",
+    "ರಾಷ್ಟ್ರೀಯ ಹೆದ್ದಾರಿಗಳು, ಜಿಲ್ಲಾ ಹೆದ್ದಾರಿಗಳು, ನಗರ ಮತ್ತು ಗ್ರಾಮೀಣ ಪ್ರದೇಶಗಳ ರಸ್ತೆಗಳು",
+    "ರಾಷ್ಟ್ರೀಯ ಹೆದ್ದಾರಿಗಳು, ರಾಜ್ಯ ಹೆದ್ದಾರಿಗಳು, ಜಿಲ್ಲಾ ಮತ್ತು ಗ್ರಾಮೀಣ ಪ್ರದೇಶಗಳ ರಸ್ತೆಗಳು",
+    "ರಾಷ್ಟ್ರೀಯ ಹೆದ್ದಾರಿಗಳು, ಗ್ರಾಮೀಣ ಪ್ರದೇಶಗಳ ರಸ್ತೆಗಳು, ನಗರ ಸತತ ಹೆದ್ದಾರಿಗಳು"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Engineering & Tech; subject=Transportation and Logistics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "0-5 V 8-ಬಿಟ್ DAC ನ ರೆಸೊಲ್ಯೂಶನ್ ಏನು?",
+   "options": [
+    "0.0196",
+    "0.0039",
+    "0.0078",
+    "0.0156"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Engineering & Tech; subject=Technology and Innovation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಭಾರತದಲ್ಲಿ ಇತ್ತೀಚೆಗೆ ಯಾವ ಸಂಸ್ಥೆಯ ವಿಜ್ಞಾನಿಗಳು ಶಕ್ತಿಯನ್ನು ಬಳಸದೇ ನೀರಿನಿಂದ ವಿದ್ಯುತ್ ಉತ್ಪಾದಿಸಿದ್ದಾರೆ?",
+   "options": [
+    "ಎನ್‌ಪಿಎಲ್, ನವದೆಹಲಿಯ",
+    "ಐಐಎಸ್‌ಸಿ, ಬೆಂಗಳೂರು",
+    "ಐಐಎಸ್‌ಇಆರ್, ಕೊಲ್ಕತ್ತಾ",
+    "ಐಐಟಿ, ಚೆನ್ನೈ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Engineering & Tech; subject=Technology and Innovation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಕೆಳಗಿನ ಇಂಧನಗಳಲ್ಲಿ ಯಾವುದು ಕಡಿಮೆ ಕ್ಯಾಲೊರಿಫಿಕ್ ಮೌಲ್ಯವನ್ನು ಹೊಂದಿದೆ?",
+   "options": [
+    "ಮಣ್ಣೆಣ್ಣೆ",
+    "ಹೈಡ್ರೋಜನ್",
+    "ಎಲ್‌ಪಿಜಿ",
+    "ಮರ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Engineering & Tech; subject=Energy and Power"
+  },
+  {
+   "type": "mcq",
+   "questionText": "______ ಎಂಬುದು CRT ಗೆ ಹೋಲಿಸಿದರೆ ಕಡಿಮೆ ಪ್ರಮಾಣ, ತೂಕ ಮತ್ತು ವಿದ್ಯುತ್ ಅವಶ್ಯಕತೆಯನ್ನು ಹೊಂದಿರುವ ವಿಡಿಯೋ ಸಾಧನಗಳ ವರ್ಗವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+   "options": [
+    "ವಿಜುವಲ್ ಡಿಸ್ಪ್ಲೇ ಯುನಿಟ್",
+    "ಡಿಸ್ಪ್ಲೇ ಮಾನಿಟರ್",
+    "ಕ್ಯಾಥೋಡ್ ರೇ ಟ್ಯೂಬ್ ಮಾನಿಟರ್",
+    "ಫ್ಲಾಟ್ ಪ್ಯಾನೆಲ್ ಡಿಸ್ಪ್ಲೇ ಮಾನಿಟರ್"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Engineering & Tech; subject=Technology and Innovation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಪುನಃಶಕ್ತಿ ಉತ್ಪಾದನೆ ಯಾವಿಂದ ಆಗುತ್ತದೆ?",
+   "options": [
+    "ನೈಸರ್ಗಿಕ ಸಂಪತ್ತುಗಳಿಂದ",
+    "ಮಾನವ ನಿರ್ಮಿತ ಸಂಪತ್ತುಗಳಿಂದ",
+    "ನೈಸರ್ಗಿಕ ಮತ್ತು ಮಾನವ ನಿರ್ಮಿತ ಸಂಪತ್ತುಗಳಿಂದ",
+    "ಮೇಲಿನ ಯಾವುದು ಅಲ್ಲ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Engineering & Tech; subject=Energy and Power"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಕಂಪ್ಯೂಟರ್ ಬಳಕೆದಾರನಿಗೆ ತಿಳಿಯದೆ ಅಪ್ರಯೋಜಕ ಸಾಫ್ಟ್‌ವೇರ್ ಅನ್ನು ಸ್ಥಾಪಿಸಿ, ಇಂಟರ್ನೆಟ್ ಬಳಕೆ ಡೇಟಾ ಮತ್ತು ಇತರ ಸಂವೇದನಾಶೀಲ ಮಾಹಿತಿಯನ್ನು ಕದಿಯುವುದನ್ನು ಏನೆಂದು ಕರೆಯಲಾಗುತ್ತದೆ-",
+   "options": [
+    "ರ್ಯಾನ್ಸಮ್‌ವೇರ್",
+    "ಸ್ಪೈವೇರ್",
+    "ಟ್ರೋಜನ್",
+    "ಕೀ ಲಾಗರ್"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Engineering & Tech; subject=Information Technology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಯಾವ ಭಾರತೀಯ ಬಂದರು ಟ್ರಸ್ಟ್ ಶ್ಯಾಮಾ ಪ್ರಸಾದ್ ಮುಖರ್ಜಿ ಬಂದರು ಟ್ರಸ್ಟ್ ಎಂದು ಮರುನಾಮಕರಣಗೊಂಡಿದೆ?",
+   "options": [
+    "ಕೋಲ್ಕತ್ತಾ ಬಂದರು ಟ್ರಸ್ಟ್",
+    "ಪರದೀಪ್ ಬಂದರು ಟ್ರಸ್ಟ್",
+    "ಜವಾಹರಲಾಲ್ ನೆಹರು ಬಂದರು ಟ್ರಸ್ಟ್",
+    "ವಿಶಾಖಪಟ್ಟಣ ಬಂದರು ಟ್ರಸ್ಟ್"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Engineering & Tech; subject=Transportation and Logistics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಅತ್ಯಂತ ಬಗ್ಗಿಸಬಹುದಾದ ಲೋಹ ಯಾವುದು?",
+   "options": [
+    "ಬೆಳ್ಳಿ",
+    "ಚಿನ್ನ",
+    "ಕಬ್ಬಿಣ",
+    "ಪ್ಲಾಟಿನಮ್"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Engineering & Tech; subject=Materials Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಸೌರ ಕೋಶಗಳು ಯಾವ ತತ್ವದ ಮೇಲೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತವೆ?",
+   "options": [
+    "ಫೋಟೋವೋಲ್ಟಾಯಿಕ್ ಪರಿಣಾಮ",
+    "ಫೋಟೋಎಲೆಕ್ಟ್ರಿಕ್ ಪರಿಣಾಮ",
+    "ಫೋಟೋಕಂಡಕ್ಟಿವ್ ಪರಿಣಾಮ",
+    "ಫೋಟೋಸಿಂಥೆಸಿಸ್"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Engineering & Tech; subject=Energy and Power"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಉರ್ಜಾ ಗಂಗಾ ಜಗದೀಶ್ಪುರ್ - ಹಾಲ್ದಿಯಾ ಅನಿಲ ಪೈಪ್ ಲೈನ್ ಜಾರ್ಖಂಡ್‌ನ ಯಾವ ಜಿಲ್ಲೆ ಮೂಲಕ ಹಾದು ಹೋಗುವುದಿಲ್ಲ?",
+   "options": [
+    "ಧನಬಾದ್",
+    "ಬೊಕಾರೋ",
+    "ಪೂರ್ವ ಸಿಂಹಭೂಮ್",
+    "ಪಶ್ಚಿಮ ಸಿಂಹಭೂಮ್"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Engineering & Tech; subject=Energy and Power"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಹೈಡ್ರೋ ವಿದ್ಯುತ್ ಸ್ಥಾವರಗಳಲ್ಲಿ,",
+   "options": [
+    "ಪ್ರಾರಂಭಿಕ ವೆಚ್ಚ ಹೆಚ್ಚು ಮತ್ತು ಕಾರ್ಯಾಚರಣಾ ವೆಚ್ಚ ಕಡಿಮೆ",
+    "ಪ್ರಾರಂಭಿಕ ವೆಚ್ಚ ಮತ್ತು ಕಾರ್ಯಾಚರಣಾ ವೆಚ್ಚ ಎರಡೂ ಹೆಚ್ಚು",
+    "ಪ್ರಾರಂಭಿಕ ವೆಚ್ಚ ಕಡಿಮೆ ಮತ್ತು ಕಾರ್ಯಾಚರಣಾ ವೆಚ್ಚ ಹೆಚ್ಚು",
+    "ಪ್ರಾರಂಭಿಕ ವೆಚ್ಚ ಮತ್ತು ಕಾರ್ಯಾಚರಣಾ ವೆಚ್ಚ ಎರಡೂ ಕಡಿಮೆ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Engineering & Tech; subject=Energy and Power"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಸಿಮೆಂಟ್ ಕಟ್ಟಡಗಳ ನಿರ್ಮಾಣದಲ್ಲಿ ವ್ಯಾಪಕವಾಗಿ ಬಳಸಲಾಗುತ್ತದೆ. ಇದರಲ್ಲಿ ಒಳಗೊಂಡಿರುವವು:",
+   "options": [
+    "ಕ್ಯಾಲ್ಸಿಯಂ ಸಿಲಿಕೇಟ್",
+    "ಕ್ಯಾಲ್ಸಿಯಂ ಅಲ್ಯೂಮಿನೇಟ್",
+    "ಕ್ಯಾಲ್ಸಿಯಂ ಸಲ್ಫೋಅಲ್ಯೂಮಿನೇಟ್",
+    "ಮೇಲಿನ ಎಲ್ಲಾ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Engineering & Tech; subject=Materials Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಭಾರತದ ಮೊದಲ ಅರ್ಧ-ಉಚ್ಚ ವೇಗದ ರೈಲು 'ತೇಜಸ್' ಎಲ್ಲಿ ಓಡುತ್ತದೆ:",
+   "options": [
+    "ದಾದರ್ ಮತ್ತು ಕಮಥೆ",
+    "ಥಾಣೆ ಮತ್ತು ಕೊಲಾಡ್",
+    "ಮುಂಬೈ ಮತ್ತು ಕಾರ್ಮಾಲಿ",
+    "ಮುಂಬೈ ಮತ್ತು ಪುಣೆ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Engineering & Tech; subject=Transportation and Logistics"
+  }
+ ]
+}

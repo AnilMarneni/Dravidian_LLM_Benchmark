@@ -1,0 +1,16 @@
+{
+ "seedVersion": "2026-12-28-real-v1",
+ "sources": [
+  {
+   "source": "AI4Bharat MILU-1.5 (validation split)",
+   "sourceUrl": "https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+   "license": "CC-BY-4.0"
+  },
+  {
+   "source": "Meta Belebele",
+   "sourceUrl": "https://huggingface.co/datasets/facebook/belebele",
+   "license": "CC-BY-SA-4.0"
+  }
+ ],
+ "totalQuestions": 1160
+}

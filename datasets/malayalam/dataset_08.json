@@ -1,0 +1,432 @@
+{
+ "name": "Malayalam MILU — Social Sciences",
+ "description": "Real benchmark MCQ from AI4Bharat MILU-1.5 (Malayalam, validation split), Social Sciences domain. Original question/options/answer unmodified.",
+ "language": "malayalam",
+ "category": "social-sciences",
+ "difficulty": "medium",
+ "source": "AI4Bharat MILU-1.5 (validation split)",
+ "sourceUrl": "https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+ "license": "CC-BY-4.0",
+ "questions": [
+  {
+   "type": "mcq",
+   "questionText": "സഹകാർ പ്രജ്ഞാ സംരംഭത്തെക്കുറിച്ചുള്ള പ്രസ്താവനകൾ പരിഗണിക്കുക. 1. ഇത് നാഷണൽ കോഓപ്പറേറ്റീവ് ഡെവലപ്മെന്റ് കോർപ്പറേഷൻ (NCDC) ആരംഭിച്ച ഒരു സംരംഭമാണ്. 2. ഇത് കേന്ദ്ര, സംസ്ഥാന സർക്കാരുകൾ ഉൾപ്പെടുന്ന പ്രോ-ആക്റ്റീവ് ഗവർണൻസ്, സമയബന്ധിത നടപ്പാക്കൽ എന്നിവയ്ക്കുള്ള ഐസിടി അടിസ്ഥാനമാക്കിയുള്ള മൾട്ടി-മോഡൽ പ്ലാറ്റ്ഫോമാണ്. താഴെ കൊടുത്തിരിക്കുന്ന കോഡ് ഉപയോഗിച്ച് ശരിയായ ഉത്തരം തിരഞ്ഞെടുക്കുക.",
+   "options": [
+    "1 ഉം 2 ഉം",
+    "1 മാത്രം",
+    "2 മാത്രം",
+    "1 ഉം 2 ഉം അല്ല"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Social Sciences; subject=Social Welfare and Development"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഒരു പുരുഷനിലേക്കു വിരൽ ചൂണ്ടി ഒരു സ്ത്രീ പറഞ്ഞു, “അവന്റെ അച്ഛന്റെ മകൾ എന്റെ അമ്മയുടെ ഏക മകളാണ്”. ആ സ്ത്രീയുടെ ഭർത്താവിന് ആ പുരുഷനുമായി എന്ത് ബന്ധമാണ്?",
+   "options": [
+    "ചേച്ചിയുടെ ഭർത്താവ്",
+    "അച്ഛൻ",
+    "മരുമകൻ",
+    "മകൻ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Social Sciences; subject=Psychology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഹെൻലി പാസ്‌പോർട്ട് ഇൻഡക്സ് 2021-ൽ ഏത് രാജ്യം പട്ടികയിൽ ഒന്നാമതാണ്?",
+   "options": [
+    "ജപ്പാൻ",
+    "ദക്ഷിണ കൊറിയ",
+    "ഫിൻലാൻഡ്",
+    "ഓസ്ട്രേലിയ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Social Sciences; subject=International Relations"
+  },
+  {
+   "type": "mcq",
+   "questionText": "പ്രധാനമന്ത്രി ആവാസ് യോജന ഗ്രാമീൺ എപ്പോഴാണ് സ്ഥാപിതമായത്?",
+   "options": [
+    "ഏപ്രിൽ 2016",
+    "ഏപ്രിൽ 2017",
+    "ഏപ്രിൽ 2018",
+    "ഏപ്രിൽ 2015"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Social Sciences; subject=Public Administration"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഭാരതം പൂർണ്ണ അംഗമായി ചേർന്നിട്ടില്ലാത്ത പ്രാദേശിക കൂട്ടായ്മ ഏതാണ്?",
+   "options": [
+    "ബേസിക്",
+    "ജി - 4",
+    "ബ്രിക്സ്",
+    "ഷാങ്ഹായ് സഹകരണ സംഘടന"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Social Sciences; subject=International Relations"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഒരു ക്രിക്കറ്റ് പരിശീലന ക്യാമ്പിൽ 1200 കുട്ടികളെ പരിശീലിപ്പിക്കുന്നു, അതിൽ 900 കുട്ടികളെ തിരഞ്ഞെടുക്കുന്നു. തിരഞ്ഞെടുക്കപ്പെടാത്ത കുട്ടികളുടെ എണ്ണം ആകെ കുട്ടികളുടെ എണ്ണത്തോടുള്ള അനുപാതം എന്താണ്?",
+   "options": [
+    "300 : 120",
+    "4 : 1",
+    "1 : 4",
+    "120 : 300"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Social Sciences; subject=Sports and Recreation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "മുണ്ട ജനതയുടെ പൂർവ്വികരുടെ കഥകൾ ഏതെന്നു വിളിക്കുന്ന വായ്പ്പാരമ്പര്യത്തിന്റെ ഭാഗമാണ്?",
+   "options": [
+    "നാഗവംശാവലി",
+    "സഹിയ ഗീത",
+    "സോസോബോംഗ",
+    "ഹോർ സംബാദ്"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Social Sciences; subject=Anthropology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "വരുമാനവുമായി ബന്ധപ്പെട്ട കാര്യങ്ങൾ ഒഴികെ, പഞ്ചായത്തുതലത്തിൽ പൊതുശ്രവണ ഉദ്യോഗസ്ഥനായി രാജസ്ഥാൻ സർക്കാർ ആരെയാണ് അറിയിച്ചിരിക്കുന്നത്?",
+   "options": [
+    "ഗ്രാമസേവകൻ",
+    "പട്ടുവാരി",
+    "സർപ്പഞ്ച്",
+    "വാർഡ് പഞ്ച്"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Social Sciences; subject=Public Administration"
+  },
+  {
+   "type": "mcq",
+   "questionText": "'ഹോമോ ഇറെക്റ്റസ്' എന്ന മനുഷ്യന്റെ തലയോട്ടി താഴെ പറയുന്ന ഏത് ചരിത്രപൂർവ ഇന്ത്യൻ സൈറ്റിൽ കണ്ടെത്തിയതാണ്?",
+   "options": [
+    "പാച്മാർഹി",
+    "ഹാത്നോറ",
+    "പാറ്റ്നെ",
+    "സംഗനകല്ലു"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Social Sciences; subject=Anthropology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "സമൂഹത്തിന് അംഗീകരിക്കാനാകാത്ത ശക്തമായ ഒരു പ്രേരണയെ അല്ലെങ്കിൽ ആവേശത്തെ സമൂഹത്തിന് അംഗീകരിക്കാവുന്ന രൂപത്തിലേക്ക് മാറ്റുന്നത് എന്താണ് വിളിക്കുന്നത്?",
+   "options": [
+    "മാറ്റിസ്ഥാപനം",
+    "സബ്ലിമേഷൻ",
+    "റിഗ്രഷൻ",
+    "ഐഡന്റിഫിക്കേഷൻ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Social Sciences; subject=Psychology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "എ.പി.എസ്.സി.എച്ച്.ഇയുടെ സ്വത്തുക്കളുടെ പങ്കിടൽ സംബന്ധിച്ച കേന്ദ്ര ആഭ്യന്തര മന്ത്രാലയത്തിന്റെ പുതിയ ഉത്തരവ് എന്താണ് വ്യക്തമാക്കുന്നത്?",
+   "options": [
+    "സ്വത്തുക്കളും ബാധ്യതകളും 52 ∶ 48 അനുപാതത്തിൽ പങ്കിടണം",
+    "സ്വത്തുക്കൾ അവ സ്ഥിതി ചെയ്യുന്ന സംസ്ഥാനത്തിന്റേതാണ്, പക്ഷേ നിക്ഷേപങ്ങൾ/ബാലൻസ് 58 ∶ 42 അനുപാതത്തിൽ പങ്കിടണം",
+    "സ്വത്തുക്കൾ അവ സ്ഥിതി ചെയ്യുന്ന സംസ്ഥാനത്തിന്റേതാണ്, പക്ഷേ നിക്ഷേപങ്ങൾ/ബാലൻസ് തുല്യ അനുപാതത്തിൽ പങ്കിടണം",
+    "എല്ലാ സ്വത്തുക്കളും തെലങ്കാന സംസ്ഥാനത്തിന്റേതാണ്"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Social Sciences; subject=Public Administration"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ദിശ: ഏറ്റവും അനുയോജ്യമായ വാക്ക് ഉപയോഗിച്ച് ശൂന്യസ്ഥലം പൂരിപ്പിക്കുക. മിസിസ് പംഫ്രേയ് അവരുടെ വളർത്തുനായയായ ട്രിക്കിയെ ആശുപത്രിയിൽ പ്രവേശിപ്പിക്കാനുള്ള തീരുമാനം എടുക്കേണ്ടി വന്നപ്പോൾ ______ ആയിരുന്നു.",
+   "options": [
+    "അപമാനിത",
+    "അനുമതിയില്ലാത്ത",
+    "വിഷണ്ണ",
+    "സ്ഥലചലിത"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Social Sciences; subject=Psychology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഇന്ത്യയിലെ വിദേശ പൗരന്മാരുടെ (OCI) സാഹചര്യത്തിൽ, താഴെ പറയുന്നവയിൽ ഏത് പ്രസ്താവന ശരിയല്ല?",
+   "options": [
+    "പാകിസ്ഥാൻ അല്ലെങ്കിൽ ബംഗ്ലാദേശ് പൗരൻ ആയിരുന്നോ അല്ലെങ്കിൽ അവരുടെ മാതാപിതാക്കൾ, മുത്തച്ഛൻമാർ, വലിയ മുത്തച്ഛൻമാർ എന്നിവരിൽ ഒരാൾ പാകിസ്ഥാൻ അല്ലെങ്കിൽ ബംഗ്ലാദേശ് പൗരൻ ആയിരുന്നോ ആയ വിദേശ പൗരന്മാർക്ക് OCI ലഭ്യമല്ല.",
+    "ഒരു OCI-ക്ക് പത്ത് വർഷത്തേക്ക് മാത്രം പലവട്ടം പ്രവേശന വിസ അനുവദിക്കുന്നു.",
+    "ഒരു OCI-ക്ക് പ്രത്യേക അനുമതി ആവശ്യമായ ഗവേഷണ പ്രവർത്തനങ്ങൾ ഒഴികെ എല്ലാ പ്രവർത്തനങ്ങളും നടത്താൻ അനുവാദമുണ്ട്.",
+    "1950 ജനുവരി 26-ന് ഇന്ത്യൻ പൗരത്വം നേടാൻ അർഹതയുള്ള ഏതെങ്കിലും വിദേശ പൗരൻ OCI-ക്ക് അർഹനാണ്."
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Social Sciences; subject=International Relations"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഗ്രാമീണ സ്ത്രീകളിൽ നിക്ഷേപം പ്രോത്സാഹിപ്പിക്കുന്നതിനുള്ള പരിപാടി ഏതാണ്?",
+   "options": [
+    "ജവഹർ റോസ്ഗാർ യോജന",
+    "പ്രധാനമന്ത്രി മഹിളാ യോജന",
+    "രാഷ്ട്രിയ മഹിളാ കോശ്",
+    "മഹിളാ സമൃദ്ധി"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Social Sciences; subject=Social Welfare and Development"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2015 ഫെബ്രുവരി 24-ന് ജാർഖണ്ഡിന്റെ പൊലീസ് ഡയറക്ടർ ജനറലായി മുഖ്യമന്ത്രി രഘുബർ ദാസ് ആരെയാണ് നിയമിച്ചത്?",
+   "options": [
+    "ഡി.കെ. പാണ്ഡേ",
+    "ആർ.കെ. പാണ്ഡേ",
+    "എസ്.കെ. പാണ്ഡേ",
+    "രാജ് സിംഗ്"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Social Sciences; subject=Public Administration"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ടോഡാ ഗോത്രത്തിന്റെ ആവാസവ്യവസ്ഥ എവിടെയാണ്:",
+   "options": [
+    "അരവല്ലി നിര",
+    "ശിവാലിക് നിര",
+    "കൈമൂർ നിര",
+    "നീലഗിരി മലകൾ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Social Sciences; subject=Anthropology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "നെയ്തൽ പ്രദേശത്തെ ആളുകളുടെ തൊഴിൽ തിരിച്ചറിയുക",
+   "options": [
+    "കിഴങ്ങ് കുഴിക്കുക",
+    "ഉപ്പ് ഉത്പാദനം",
+    "പുല്ല് പിഴുക",
+    "കന്നുകാലികളെ മോഷ്ടിക്കുക"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Social Sciences; subject=Sociology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "പ്രാർത്ഥനാ സമാജ് ബോംബെയിൽ സ്ഥാപിതമായ വർഷം ഏത്?",
+   "options": [
+    "1897",
+    "1900",
+    "1867",
+    "1907"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Social Sciences; subject=Sociology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2018 ഏഷ്യൻ ഗെയിംസിൽ സ്വർണ്ണ മെഡൽ നേടിയ ഇന്ത്യൻ ബോക്സർ ആരാണ്?",
+   "options": [
+    "മനോജ് കുമാർ",
+    "അമിത് പംഗാൽ",
+    "ഗൗരവ് സോളങ്കി",
+    "ശിവ താപ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Social Sciences; subject=Sports and Recreation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "അഞ്ജലി ക്ലാസിൽ വളരെ മിടുക്കിയായ വിദ്യാർത്ഥിനിയായിരുന്നു, പക്ഷേ അടുത്ത പരീക്ഷയിൽ അവൾ വളരെ മോശമായി പ്രകടനം കാഴ്ചവെച്ചു. അവൾ ക്ലാസിലും സുഹൃത്തുക്കളോടും നന്നായി പെരുമാറുന്നില്ല. അവളുടെ പിതാവ് ഒരു കാർ അപകടത്തിൽ മരിച്ചതിനാൽ അവൾ ഒരു ദുഃഖകരമായ ഘട്ടത്തിലൂടെ കടന്നുപോകുകയാണെന്ന് നിങ്ങൾക്കറിയാം. സ്കൂൾ പ്രിൻസിപ്പൽ അവളുടെ മോശം പ്രകടനം അറിയിക്കാൻ അമ്മയെ വിളിക്കാൻ നിങ്ങളോട് ആവശ്യപ്പെട്ടു. ഇത്തരമൊരു സാഹചര്യത്തിൽ നിങ്ങൾ എന്ത് ചെയ്യും?",
+   "options": [
+    "അവളുടെ ഉത്തരപത്രത്തിന്റെ പുനർമൂല്യനിർണ്ണയം ആവശ്യപ്പെടും.",
+    "അവളുടെ മോശം പ്രകടനം അമ്മയോട് പറയും.",
+    "അഞ്ജലിക്ക് കൗൺസലിംഗ് നടത്താൻ ഒരു അധ്യാപകനെ അഭ്യർത്ഥിക്കും.",
+    "അഞ്ജലിയുടെ മോശം പ്രകടനം പിതാവിന്റെ മരണത്തിന്റെ ഫലമാണെന്ന് അമ്മയോട് പറയും, കൂടാതെ കുട്ടിയെ സഹായിക്കാൻ അമ്മയെ കൗൺസൽ ചെയ്യും."
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Social Sciences; subject=Psychology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഇന്ത്യയെ അടുത്തിടെ ഐക്യരാഷ്ട്രസഭയുടെ സാമ്പത്തിക സാമൂഹിക കൗൺസിലിലേക്ക് (ECOSOC) വീണ്ടും തിരഞ്ഞെടുക്കപ്പെട്ടു. ഇതുമായി ബന്ധപ്പെട്ട് താഴെ കൊടുത്തിരിക്കുന്ന പ്രസ്താവനകൾ പരിഗണിക്കുക: 1. ഇന്ത്യ 2018 ജനുവരി 1 മുതൽ 5 വർഷത്തെ കാലാവധി വഹിക്കും. 2. ECOSOC അംഗമാകാൻ ഒരു രാജ്യത്തിന് മൊത്തം വോട്ടുകളുടെ മൂന്നിലൊന്ന് വേണം. മുകളിൽ നൽകിയിരിക്കുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരിയായത്?",
+   "options": [
+    "1 മാത്രം",
+    "2 മാത്രം",
+    "1 ഉം 2 ഉം",
+    "1 ഉം 2 ഉം അല്ല"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Social Sciences; subject=International Relations"
+  },
+  {
+   "type": "mcq",
+   "questionText": "മനുഷ്യന്റെ മാംസം തിന്നുന്നവനെ എന്താണ് വിളിക്കുന്നത്?",
+   "options": [
+    "മാംസഭോജി",
+    "കാനിബൽ",
+    "ദാനവ്",
+    "അമാംസഭോജി"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Social Sciences; subject=Anthropology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഭ്രൂണം സംരക്ഷിക്കുന്നതിന് ഉത്തരവാദിത്വമുള്ള ഘടന ഏതാണ്?",
+   "options": [
+    "ഡെസിഡുവ",
+    "ആംനിയോട്ടിക് ദ്രാവകം",
+    "കോർപസ് ലൂട്ടിയം",
+    "യോൾക്ക് സാക്ക്"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Social Sciences; subject=Social Welfare and Development"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഇനിപ്പറയുന്നവയിൽ ഏതാണ് വന്യജീവികളുടെയും സസ്യങ്ങളുടെയും സാമ്പത്തിക ഇടപാടുകൾ അവയുടെ നിലനിൽപ്പിന് ഭീഷണിയാകാതിരിക്കാൻ ലക്ഷ്യമിടുന്ന രാജ്യങ്ങൾ തമ്മിലുള്ള അന്താരാഷ്ട്ര കരാർ?",
+   "options": [
+    "CITES",
+    "OPEC",
+    "BRICS",
+    "GATS"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Social Sciences; subject=International Relations"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ചൈനയും മ്യാൻമറും 2018 സെപ്റ്റംബറിൽ സി.എം.ഇ.സി (ചൈന മ്യാൻമർ എക്കണോമിക് കോറിഡോർ) സ്ഥാപിക്കാൻ ഒരു ധാരണാപത്രത്തിൽ ഒപ്പുവച്ചു. നിർദ്ദേശിച്ചിരിക്കുന്ന കോറിഡോർ ചൈനയ്ക്ക് മറ്റൊരു പ്രവേശനം നൽകുന്നു,",
+   "options": [
+    "ഇന്ത്യൻ സമുദ്രം",
+    "പസഫിക് സമുദ്രം",
+    "അറ്റ്ലാന്റിക് സമുദ്രം",
+    "അറേബ്യൻ സമുദ്രം"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Social Sciences; subject=International Relations"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഓർമ്മയുടെ അടയാളങ്ങൾ മനസ്സിൽ നിലവിലുള്ളത് ഏത് രൂപത്തിലാണ്?",
+   "options": [
+    "രേഖാചിത്രങ്ങൾ",
+    "എൻഗ്രാമുകൾ",
+    "ചിത്രങ്ങൾ",
+    "സിഗ്നലുകൾ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Social Sciences; subject=Psychology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "നമ്മുടെ രാജ്യത്ത് 'ബലഹീന വിഭാഗങ്ങളുടെ' ഉന്നമനം ആരുടെ കൈകളിലാണ്?",
+   "options": [
+    "സ്വമേധയാ പ്രവർത്തിക്കുന്ന സംഘടനകൾ",
+    "അടുപ്പക്കാർ",
+    "സർക്കാർ",
+    "സുഹൃത്തുക്കൾ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Social Sciences; subject=Social Welfare and Development"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഇന്ത്യയിലെ ആദിവാസി കുടിയേറ്റ തൊഴിലാളികളുമായി ബന്ധപ്പെട്ട ഡാറ്റ ശേഖരിക്കുന്നതിനായി 2021 ജനുവരി 22-ന് ആദിവാസി കാര്യ മന്ത്രാലയം ആരംഭിച്ച ഡിജിറ്റൽ പോർട്ടലുകളിൽ ഏതാണ്?",
+   "options": [
+    "ഷെഡ്യൂൾഡ് ട്രൈബ് കോംപോണന്റ് (എസ്‌ടി‌സി) മോണിറ്ററിംഗ് സിസ്റ്റം",
+    "ശ്രമ ശക്തി",
+    "ശ്രമ സുവിധ",
+    "സ്വസ്ഥ്യ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Social Sciences; subject=Social Welfare and Development"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ആഭരണങ്ങളുടെ സിദ്ധാന്തങ്ങളെ 'മിഥ്യകളും പ്രബോധവാക്യങ്ങളും' എന്ന് നിരസിച്ചത് ആര്?",
+   "options": [
+    "എഫ്.ഡബ്ല്യു. റിഗ്സ്",
+    "ഡ്വൈറ്റ് വാൾഡോ",
+    "ഹെർബർട്ട് സൈമൺ",
+    "ഫ്രാങ്ക് മറിനി"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Social Sciences; subject=Public Administration"
+  },
+  {
+   "type": "mcq",
+   "questionText": "റിയോ ഒളിമ്പിക്സ്-2016 ഉദ്ഘാടന ചടങ്ങിൽ ഇന്ത്യൻ സംഘത്തിന്റെ പതാകവാഹകൻ ആരായിരുന്നു?",
+   "options": [
+    "ശിവ് കേശവൻ",
+    "നീരജ് ചോപ്ര",
+    "ശുശീൽ കുമാർ",
+    "അഭിനവ് ബിന്ദ്ര"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Social Sciences; subject=Sports and Recreation"
+  }
+ ]
+}

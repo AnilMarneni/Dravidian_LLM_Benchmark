@@ -1,0 +1,432 @@
+{
+ "name": "Kannada MILU — Social Sciences",
+ "description": "Real benchmark MCQ from AI4Bharat MILU-1.5 (Kannada, validation split), Social Sciences domain. Original question/options/answer unmodified.",
+ "language": "kannada",
+ "category": "social-sciences",
+ "difficulty": "medium",
+ "source": "AI4Bharat MILU-1.5 (validation split)",
+ "sourceUrl": "https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+ "license": "CC-BY-4.0",
+ "questions": [
+  {
+   "type": "mcq",
+   "questionText": "2011 ಜನಗಣತಿಯ ಪ್ರಕಾರ ಕೆಳಗಿನ ಯಾವ ರಾಜ್ಯವು ಅತ್ಯಲ್ಪ ಜನಸಂಖ್ಯೆಯ ರಾಜ್ಯವಾಗಿದೆ?",
+   "options": [
+    "ಸಿಕ್ಕಿಂ",
+    "ಮಿಜೋರಾಂ",
+    "ಮೇಘಾಲಯ",
+    "ಅರುಣಾಚಲ ಪ್ರದೇಶ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Social Sciences; subject=Sociology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಡಿಸೆಂಬರ್ 2016ರಲ್ಲಿ, ಚೀನಾ ತಿಬೆಟ್ ಅನ್ನು ಸಂಪರ್ಕಿಸುವ ಹೊಸ ಸರಕು ಸೇವೆಯನ್ನು ಪ್ರಾರಂಭಿಸಿತು,",
+   "options": [
+    "ಭಾರತ",
+    "ನೇಪಾಳ",
+    "ಪಾಕಿಸ್ತಾನ",
+    "ಬಾಂಗ್ಲಾದೇಶ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Social Sciences; subject=International Relations"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಹಕ್ಕುಗಳು ಸಾಮಾಜಿಕ ಕಲ್ಯಾಣದ ಕೆಲವು ಲಾಭದಾಯಕ ಪರಿಸ್ಥಿತಿಗಳಾಗಿದ್ದು, ನಾಗರಿಕನ ನಿಜವಾದ ಅಭಿವೃದ್ಧಿಗೆ ಅವಶ್ಯಕವಾಗಿವೆ. ಈ ಹೇಳಿಕೆಯ ಬೆಳಕಿನಲ್ಲಿ, ಹಕ್ಕುಗಳ ಸರಿಯಾದ ಅರ್ಥೈಸುವಿಕೆ ಯಾವುದು?",
+   "options": [
+    "ಹಕ್ಕುಗಳು ಕೇವಲ ವೈಯಕ್ತಿಕ ಹಿತಾಸಕ್ತಿಯನ್ನು ಮಾತ್ರ ಉದ್ದೇಶಿಸುತ್ತವೆ.",
+    "ಹಕ್ಕುಗಳು ಕೇವಲ ಸಾಮಾಜಿಕ ಹಿತಾಸಕ್ತಿಯನ್ನು ಮಾತ್ರ ಉದ್ದೇಶಿಸುತ್ತವೆ.",
+    "ಹಕ್ಕುಗಳು ವೈಯಕ್ತಿಕ ಮತ್ತು ಸಾಮಾಜಿಕ ಹಿತಾಸಕ್ತಿಯನ್ನು ಉದ್ದೇಶಿಸುತ್ತವೆ.",
+    "ಹಕ್ಕುಗಳು ಸಾಮಾಜಿಕ ಕಲ್ಯಾಣವಿಲ್ಲದೆ ವೈಯಕ್ತಿಕ ಹಿತಾಸಕ್ತಿಯನ್ನು ಉದ್ದೇಶಿಸುತ್ತವೆ."
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Social Sciences; subject=Social Welfare and Development"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಶ್ರೀ ರಾಮೇಶ್ ಅವರಿಗೆ ಶ್ರೀಮತಿ ಕಮ್ಲೇಶ್ ಎಂಬ ಸಹೋದರಿ ಇದ್ದಾರೆ. ಶ್ರೀಮತಿ ಕಮ್ಲೇಶ್ ಅವರಿಗೆ ಶ್ರೀ ಲವ್ ಮತ್ತು ಶ್ರೀ ಕುಶ್ ಎಂಬ ಇಬ್ಬರು ಮಕ್ಕಳು ಇದ್ದಾರೆ. ಶ್ರೀ ಕುಶ್ ಅವರ ತಂದೆಯ ಪತ್ನಿಯ ತಾಯಿ ಶ್ರೀಮತಿ ರೂಪಾ. ಶ್ರೀಮತಿ ರೂಪಾ ಅವರ ಮಗಳು ಶ್ರೀಮತಿ ರೇಖಾ. ಶ್ರೀಮತಿ ಕಮ್ಲೇಶ್ ಅವರು ಶ್ರೀಮತಿ ರೇಖಾ ಅವರ _____.",
+   "options": [
+    "ತಾಯಿ",
+    "ತಾಯಿಯ ತಾಯಿ",
+    "ಮಗಳು",
+    "ಸಹೋದರಿ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Social Sciences; subject=Sociology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2019 ರ 7ನೇ ಸಿಐಎಸ್‌ಎಂ ಸೈನಿಕ ವಿಶ್ವ ಕ್ರೀಡಾಕೂಟವನ್ನು ಆಯೋಜಿಸಿದ ದೇಶ ಯಾವುದು?",
+   "options": [
+    "ಫ್ರಾನ್ಸ್",
+    "ಮಲೇಶಿಯಾ",
+    "ಚೀನಾ",
+    "ಅಮೆರಿಕಾ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Social Sciences; subject=Sports and Recreation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಭಾರತದ ಆದಿವಾಸಿ ವಲಸೆ ಕಾರ್ಮಿಕರ ಮಾಹಿತಿ ಸಂಗ್ರಹಿಸಲು 2021 ಜನವರಿ 22 ರಂದು ಆದಿವಾಸಿ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯವು ಯಾವ ಡಿಜಿಟಲ್ ಪೋರ್ಟಲ್ ಅನ್ನು ಪ್ರಾರಂಭಿಸಿತು?",
+   "options": [
+    "ನಿಗದಿತ ಜನಜಾತಿ ಘಟಕ (STC) ಮೇಲ್ವಿಚಾರಣಾ ವ್ಯವಸ್ಥೆ",
+    "ಶ್ರಮ ಶಕ್ತಿ",
+    "ಶ್ರಮ ಸುವಿಧಾ",
+    "ಸ್ವಾಸ್ಥ್ಯ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Social Sciences; subject=Social Welfare and Development"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2018ರ ಜಾಗೃತಿ ವಾರದ ವಿಷಯವೇನು?",
+   "options": [
+    "ಭ್ರಷ್ಟಾಚಾರ ಮುಕ್ತ ಭಾರತ",
+    "ಭ್ರಷ್ಟಾಚಾರ ನಿರ್ಮೂಲನೆ-ಹೊಸ ಭಾರತ ನಿರ್ಮಾಣ",
+    "ಜಾಗೃತ ಭಾರತ",
+    "ಮುಕ್ತ ಭಾರತ ಮುಕ್ತ ಭ್ರಷ್ಟಾಚಾರ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Social Sciences; subject=Public Administration"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಯಾವ ಭಾರತೀಯ ಬಾಕ್ಸರ್ 2018ರ ಏಷ್ಯನ್ ಗೇಮ್ಸ್‌ನಲ್ಲಿ ಚಿನ್ನದ ಪದಕ ಗೆದ್ದರು?",
+   "options": [
+    "ಮನೋಜ್ ಕುಮಾರ್",
+    "ಅಮಿತ್ ಪಂಗಾಲ್",
+    "ಗೌರವ್ ಸೋಲಂಕಿ",
+    "ಶಿವ ಠಾಪಾ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Social Sciences; subject=Sports and Recreation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ತಪ್ಪಾದ ಹೇಳಿಕೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ : 1. ಹೌಸಾ ನೈಜೀರಿಯಾದ ಪ್ರಮುಖವಾಗಿ ಪಶುಪಾಲಕರಾದ ಜನಾಂಗವಾಗಿದ್ದು, ಅವರಿಗಾಗಿ ಹಸುಗಳು ಸಂಪತ್ತಿನ ಚಿಹ್ನೆಯಾಗಿದೆ. 2. ಆಸ್ಟ್ರೇಲಿಯಾದ ಬಿಂಡಿಬು ಮೂಲಭೂತವಾಗಿ ಬೇಟೆಯಾಡುವವರು ಮತ್ತು ನೀರಿನ ಮೂಲದ ಹತ್ತಿರವೇ ಉಳಿಯಲು ಇಚ್ಛಿಸುತ್ತಾರೆ.",
+   "options": [
+    "ಮಾತ್ರ 1",
+    "ಮಾತ್ರ 2",
+    "ಎರಡೂ 1 ಮತ್ತು 2",
+    "ಯಾವುದೂ ಅಲ್ಲ 1 ಅಥವಾ 2"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Social Sciences; subject=Anthropology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಮಾತೃತ್ವ ಲಾಭ (ತಿದ್ದುಪಡಿ) ಕಾಯ್ದೆ, 2017 ರ ಅಡಿಯಲ್ಲಿ ಎರಡು ಅಥವಾ ಹೆಚ್ಚು ಜೀವಂತ ಮಕ್ಕಳನ್ನು ಹೊಂದಿರುವ ಮಹಿಳಾ ಉದ್ಯೋಗಿಗೆ ಅನುಮತಿಸಲಾದ ಮಾತೃತ್ವ ರಜೆಯ ಒಟ್ಟು ಅವಧಿ ಯಾವುದು?",
+   "options": [
+    "ಇಪ್ಪತ್ತಾರು ವಾರಗಳು",
+    "ಹದಿನಾಲ್ಕು ವಾರಗಳು",
+    "ಹನ್ನೆರಡು ವಾರಗಳು",
+    "ಹದಿನಾರು ವಾರಗಳು"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Social Sciences; subject=Social Welfare and Development"
+  },
+  {
+   "type": "mcq",
+   "questionText": "‘ಹಸಿವಿನಿಂದ ಬಳಲುವುದು’ ಎಂಬುದು ‘ಆಹಾರ’ ಗೆ ಸಂಬಂಧಿಸಿದಂತೆ ‘ಅನ್ಯಾಯ’ ಎಂಬುದು ‘________’ ಗೆ ಸಂಬಂಧಿಸಿದೆ.",
+   "options": [
+    "ನ್ಯಾಯ",
+    "ಕೋರ್ಟ್",
+    "ಸಂಪತ್ತು",
+    "ನ್ಯಾಯಾಧೀಶ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Social Sciences; subject=Sociology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2020ರಲ್ಲಿ, 'ESPN ಮಹಿಳಾ ಕ್ರೀಡಾಪಟು ಆಫ್ ದಿ ಇಯರ್' ಪ್ರಶಸ್ತಿಯನ್ನು ಮೂರನೇ ಬಾರಿ ಗೆದ್ದವರು ಯಾರು?",
+   "options": [
+    "ಅಪರ್ಣಾ ಪೋಪಟ್",
+    "ಅಂಜಲಿ ವೇದಪಾಥಕ್",
+    "ಪಿವಿ ಸಿಂಧು",
+    "ಸೈನಾ ನೆಹ್ವಾಲ್"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Social Sciences; subject=Sports and Recreation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2015 ಫೆಬ್ರವರಿ 24 ರಂದು ಮುಖ್ಯಮಂತ್ರಿ ರಘುಬರ್ ದಾಸ್ ಅವರು ಜಾರ್ಖಂಡ್‌ನ ಪೊಲೀಸ್ ಮಹಾನಿರ್ದೇಶಕರಾಗಿ ನೇಮಿಸಿದವರು ಯಾರು?",
+   "options": [
+    "ಡಿ.ಕೆ. ಪಾಂಡೆ",
+    "ಆರ್.ಕೆ. ಪಾಂಡೆ",
+    "ಎಸ್.ಕೆ. ಪಾಂಡೆ",
+    "ರಾಜ್ ಸಿಂಗ್"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Social Sciences; subject=Public Administration"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಇಟಲಿ UEFA ಯೂರೋ-2020 ಅನ್ನು ಅಂತಿಮ ಪಂದ್ಯದಲ್ಲಿ ಯಾವ ದೇಶವನ್ನು ಸೋಲಿಸಿ ಗೆದ್ದಿತು?",
+   "options": [
+    "ಡೆನ್ಮಾರ್ಕ್",
+    "ಪೋರ್ಚುಗಲ್",
+    "ಜರ್ಮನಿ",
+    "ಇಂಗ್ಲೆಂಡ್"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Social Sciences; subject=Sports and Recreation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2015 ರ ಯುಎನ್‌ಎಚ್‌ಸಿಆರ್ ನಾಮ್ಸೆನ್ ಶರಣಾರ್ಥಿ ಪ್ರಶಸ್ತಿಯನ್ನು ಗೆದ್ದವರು ಯಾರು?",
+   "options": [
+    "ಮಲಾಲಾ ಯೂಸಫ್‌ಜಾಯಿ",
+    "ಅಸೀಮ್ ಅಲಿ",
+    "ಅಕೀಲಾ ಅಸಿಫಿ",
+    "ಕಲಾಂ ಆಜಾದ್"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Social Sciences; subject=Social Welfare and Development"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಖಾಲಿ ಜಾಗವನ್ನು ಭರ್ತಿ ಮಾಡಿ. ನಿಮ್ಮ ಸ್ನೇಹಿತೆ ಯಾವಾಗಲೂ ಉತ್ತಮದ್ದೇ ಸಂಭವಿಸುತ್ತದೆ ಎಂದು ಯೋಚಿಸುತ್ತಿದ್ದರೆ, ಅವಳು _________",
+   "options": [
+    "ಹಾಸ್ಯಪ್ರಿಯ",
+    "ಆಶಾವಾದಿ",
+    "ಸೃಜನಾತ್ಮಕ",
+    "ಸ್ಪಷ್ಟವಕ್ತ್ರ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Social Sciences; subject=Psychology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಭಾರತ ಸರ್ಕಾರದ ಗೃಹ ಮತ್ತು ನಗರ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯವು 2018 ಆಗಸ್ಟ್‌ನಲ್ಲಿ ಬಿಡುಗಡೆ ಮಾಡಿದ ಜೀವನ ಸುಲಭತೆ ಸೂಚ್ಯಂಕ ವರದಿಯ ಪ್ರಕಾರ, ಭಾರತದಲ್ಲಿ ವಾಸಿಸಲು ಸುಲಭವಾದ ನಗರವಾಗಿ ಮೊದಲ ಸ್ಥಾನ ಪಡೆದ ನಗರ ಯಾವುದು?",
+   "options": [
+    "ನವೀ ಮುಂಬೈ",
+    "ಗ್ರೇಟರ್ ಮುಂಬೈ",
+    "ಪುಣೆ",
+    "ರಾಮಪುರ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Social Sciences; subject=Public Administration"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ರಾಜಸ್ಥಾನ್ ರಾಜ್ಯದ ಏಕೈಕ ವಿಶೇಷವಾಗಿ ಅಸಹಾಯಕ (ಅಸಹಾಯಕ) ಜನಜಾತಿ ಗುಂಪು ಯಾವುದು?",
+   "options": [
+    "ಭೀಲ್",
+    "ಸಹರಿಯಾ",
+    "ಮೀನಾ",
+    "ಕಥೌಡಿ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Social Sciences; subject=Anthropology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಭಾರತವು ತನ್ನ ಮೊದಲ ಕ್ರಿಕೆಟ್ ವಿಶ್ವಕಪ್ ಪ್ರಶಸ್ತಿಯನ್ನು ಗೆಲ್ಲಲು ಯಾವ ದೇಶವನ್ನು ಸೋಲಿಸಿತು?",
+   "options": [
+    "ವೆಸ್ಟ್ ಇಂಡೀಸ್",
+    "ಜಿಂಬಾಬ್ವೆ",
+    "ಇಂಗ್ಲೆಂಡ್",
+    "ಶ್ರೀಲಂಕಾ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Social Sciences; subject=Sports and Recreation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "'ಹೋಮೊ ಎರೆಕ್ಟಸ್'ನ ಕಪಾಲವು ಕೆಳಗಿನ ಯಾವ ಪೂರ್ವ-ಐತಿಹಾಸಿಕ ಭಾರತೀಯ ಸ್ಥಳಗಳಲ್ಲಿ ಕಂಡುಬಂದಿತು?",
+   "options": [
+    "ಪಚ್ಮಢಿ",
+    "ಹತ್ನೋರಾ",
+    "ಪಟ್ನೆ",
+    "ಸಂಗನಕಲ್ಲು"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Social Sciences; subject=Anthropology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ನೈಥಲ್ ಜನರ ಉದ್ಯೋಗವನ್ನು ಗುರುತಿಸಿ",
+   "options": [
+    "ಮೂಲಕಂದವನ್ನು ತೋಡುವುದು",
+    "ಉಪ್ಪು ಉತ್ಪಾದನೆ",
+    "ಮಲಗೆಯನ್ನು ತೆಗೆದುಹಾಕುವುದು",
+    "ಮೇವು ಕದ್ದೊಯ್ಯುವುದು"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Social Sciences; subject=Sociology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "A $ B ಅಂದರೆ A, B ಯ ಮಗ, A # B ಅಂದರೆ A, B ಯ ಅಕ್ಕ ಮತ್ತು A * B ಅಂದರೆ A, B ಯ ತಂದೆ ಎಂದಾದರೆ, X $ Y * Z # W ಅಂದರೆ ಏನು?",
+   "options": [
+    "X, W ಯ ತಂದೆ",
+    "X, W ಯ ಸಹೋದರ",
+    "W, X ಯ ತಂದೆ",
+    "X, W ಯ ತಂದೆಯ ತಂದೆ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Social Sciences; subject=Sociology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು 'ಬ್ರಿಕ್ಸ್' ಸದಸ್ಯ ದೇಶವಲ್ಲ?",
+   "options": [
+    "ಭೂತಾನ್",
+    "ರಷ್ಯಾ",
+    "ಭಾರತ",
+    "ದಕ್ಷಿಣ ಆಫ್ರಿಕಾ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Social Sciences; subject=International Relations"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ವಿಶ್ವ ರೆಡ್ ಕ್ರಾಸ್ ದಿನವನ್ನು ಪ್ರತಿವರ್ಷ ಯಾವ ದಿನ ಆಚರಿಸಲಾಗುತ್ತದೆ?",
+   "options": [
+    "ಜೂನ್ 08",
+    "ಜೂನ್ 18",
+    "ಮೇ 08",
+    "ಮೇ 18"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Social Sciences; subject=Social Welfare and Development"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಪ್ರಧಾನಮಂತ್ರಿ ಗ್ರಾಮ ಸಡಕ್ ಯೋಜನೆಯ ಉದ್ದೇಶ / ಉದ್ದೇಶಗಳು ಯಾವುವು?",
+   "options": [
+    "ಗ್ರಾಮಗಳನ್ನು ಮುಖ್ಯ ರಸ್ತೆಗೆ ಸಂಪರ್ಕಿಸುವುದು",
+    "ಕಾಂಕ್ರಿಟ್ ರಸ್ತೆ ನಿರ್ಮಾಣ",
+    "ಎರಡೂ (A) ಮತ್ತು (B)",
+    "ಮೇಲಿನ ಯಾವುದೂ ಅಲ್ಲ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Social Sciences; subject=Public Administration"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ರಿಯೋ ಒಲಿಂಪಿಕ್ಸ್-2016 ಉದ್ಘಾಟನಾ ಸಮಾರಂಭದಲ್ಲಿ ಭಾರತೀಯ ತಂಡದ ಧ್ವಜಧಾರಕ ಯಾರು?",
+   "options": [
+    "ಶಿವ್ ಕೇಶವನ್",
+    "ನೀರಜ್ ಚೋಪ್ರಾ",
+    "ಸುಶೀಲ್ ಕುಮಾರ್",
+    "ಅಭಿನವ್ ಬಿಂದ್ರಾ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Social Sciences; subject=Sports and Recreation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಒಬ್ಬ ವ್ಯಕ್ತಿಯನ್ನು ತೋರಿಸುತ್ತಾ, ಒಬ್ಬ ಮಹಿಳೆ ಹೇಳಿದಳು “ಅವನ ತಂದೆಯ ಮಗಳು ನನ್ನ ತಾಯಿಯ ಏಕೈಕ ಮಗಳು”. ಆ ಮಹಿಳೆಯ ಪತಿ ಆ ವ್ಯಕ್ತಿಗೆ ಹೇಗೆ ಸಂಬಂಧಿಸಿದವರು?",
+   "options": [
+    "ಅಕ್ಕನ ಗಂಡ",
+    "ತಂದೆ",
+    "ಅಳಿಯ",
+    "ಮಗ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Social Sciences; subject=Psychology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಅಂತರಾಷ್ಟ್ರೀಯ ಶಾಂತಿ ದಿನವನ್ನು 2017ರಲ್ಲಿ ಯಾವ ವಿಷಯದ ಮೇಲೆ ಆಚರಿಸಲಾಯಿತು?",
+   "options": [
+    "‘ಟುಗೆದರ್ ಫಾರ್ ಪೀಸ್ : ಎಲ್ಲರಿಗೂ ಗೌರವ, ಭದ್ರತೆ ಮತ್ತು ಘನತೆ.’",
+    "‘ಯುನೈಟೆಡ್ ಫಾರ್ ಪೀಸ್ : ಎಲ್ಲರಿಗೂ ಗೌರವ, ಭದ್ರತೆ ಮತ್ತು ಘನತೆ.’",
+    "‘ಟುಗೆದರ್ ಫಾರ್ ಪೀಸ್ : ಎಲ್ಲರಿಗೂ ಗೌರವ, ಘನತೆ ಮತ್ತು ಭದ್ರತೆ.’",
+    "‘ಟುಗೆದರ್ ಫಾರ್ ಪೀಸ್ : ಎಲ್ಲರಿಗೂ ಘನತೆ, ಗೌರವ ಮತ್ತು ಭದ್ರತೆ.’"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Social Sciences; subject=International Relations"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಭಾರತದ ಅತಿದೊಡ್ಡ ಜನಾಂಗ ಯಾವುದು?",
+   "options": [
+    "ಗೋಂಡ್",
+    "ಇರುಳ",
+    "ಪಣಿಯನ್",
+    "ರಾಜಿ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Social Sciences; subject=Anthropology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಸಾಮಾಜಿಕ ನ್ಯಾಯ ಮತ್ತು ಸಬಲೀಕರಣದ ಕೇಂದ್ರ ಸಚಿವ ______ ಡಿಸೆಂಬರ್ 13, 2021 ರಂದು ಪರಿಶಿಷ್ಟ ಜಾತಿ / ಪರಿಶಿಷ್ಟ ಪಂಗಡಗಳ ವಿರುದ್ಧದ ದೌರ್ಜನ್ಯಗಳ ವಿರುದ್ಧ ರಾಷ್ಟ್ರೀಯ ಸಹಾಯವಾಣಿ (ಎನ್‌ಎಚ್‌ಎಎ) ಅನ್ನು ಪ್ರಾರಂಭಿಸಿದ್ದಾರೆ.",
+   "options": [
+    "ಆಶಾ ಪಾಟೀಲ್",
+    "ಮೀರಾ ಕುಮಾರ್",
+    "ಡಾ. ವೀರೇಂದ್ರ ಕುಮಾರ್",
+    "ನರೇಂದ್ರ ಮೋದಿ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Social Sciences; subject=Social Welfare and Development"
+  }
+ ]
+}

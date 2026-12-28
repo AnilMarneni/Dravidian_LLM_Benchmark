@@ -1,0 +1,432 @@
+{
+ "name": "Malayalam MILU — Arts & Humanities",
+ "description": "Real benchmark MCQ from AI4Bharat MILU-1.5 (Malayalam, validation split), Arts & Humanities domain. Original question/options/answer unmodified.",
+ "language": "malayalam",
+ "category": "arts-humanities",
+ "difficulty": "medium",
+ "source": "AI4Bharat MILU-1.5 (validation split)",
+ "sourceUrl": "https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+ "license": "CC-BY-4.0",
+ "questions": [
+  {
+   "type": "mcq",
+   "questionText": "താഴെ പറയുന്നവരിൽ ആരാണ് സിതാർ വാദകൻ അല്ലാത്തത്?",
+   "options": [
+    "അമീർ ഖുസ്രു",
+    "രവി ശങ്കർ",
+    "ഉസ്താദ് അലാവുദ്ദീൻ ഖാൻ",
+    "അംജദ് അലി ഖാൻ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Arts & Humanities; subject=Music and Performing Arts"
+  },
+  {
+   "type": "mcq",
+   "questionText": "പുരാതന ഇന്ത്യയിലെ ഗുപ്ത ഭരണാധികാരികൾ പണിത ക്ഷേത്രങ്ങളിൽ, പ്രധാന ദേവതയുടെ വിഗ്രഹം സ്ഥാപിച്ചിരുന്ന ഭാഗം ഏതാണ്?",
+   "options": [
+    "ഗർഭഗൃഹം",
+    "മണ്ഡപം",
+    "ജഗതി",
+    "ശിഖരം"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Arts & Humanities; subject=Architecture and Design"
+  },
+  {
+   "type": "mcq",
+   "questionText": "മുഗൾ ഗ്രന്ഥമായ ‘മസീർ-എ-ആലംഗിരി’യുടെ സ്രഷ്ടാവ് ആരാണ്?",
+   "options": [
+    "സാക്കി മുസ്തൈദ് ഖാൻ",
+    "ഹാതിം ഖാൻ",
+    "കാസിം ഷിറാജി",
+    "ഖാഫി ഖാൻ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Arts & Humanities; subject=History"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഇനിപ്പറയുന്നവരിൽ ആരാണ് ഇന്ത്യയുടെ ഫ്രീഡ കാഹ്ലോ എന്നറിയപ്പെടുന്ന പ്രശസ്ത ഇന്ത്യൻ ചിത്രകാരി?",
+   "options": [
+    "സോനൽ മാൻസിംഗ്",
+    "ശോവന നാരായൺ",
+    "ഭീംസേൻ ജോഷി",
+    "അമൃത ഷെർ ഗിൽ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Arts & Humanities; subject=Arts and Culture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ശൂന്യമായിരിക്കുന്ന വാക്യത്തിൽ അനുയോജ്യമായ വാക്കുകൾ ചേർക്കേണ്ടതാണ്. ഓരോ ചോദ്യത്തിനും നാല് വ്യത്യസ്ത പരിഹാരങ്ങൾ നൽകപ്പെട്ടിരിക്കുന്നു. ഓരോ ചോദ്യത്തിനും ശരിയായ പരിഹാരം തിരഞ്ഞെടുക്കുക, അതിനനുസരിച്ചുള്ള ബട്ടൺ ക്ലിക്ക് ചെയ്യുക. മറ്റുള്ളവരിൽ നിന്ന് കരുണ പ്രതീക്ഷിക്കുന്നവർ അപൂർവ്വമായും സ്വയം കരുണ കാണിക്കുന്നവരാണെന്ന് _____ ആണ്.",
+   "options": [
+    "വ്യത്യാസമായ",
+    "വിചിത്രമായ",
+    "മണ്ടമായ",
+    "വികൃതമായ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Arts & Humanities; subject=Language Studies"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2017 ഡിസംബറിൽ ദേശീയ ഡിസൈൻ അവാർഡ് ലഭിച്ചത് ആരാണ്?",
+   "options": [
+    "ജി. സതീഷ് റെഡ്ഡി",
+    "ജി. ശാന്തി റെഡ്ഡി",
+    "ജി. ഗണേഷ് റെഡ്ഡി",
+    "ജി. ശങ്കർ റെഡ്ഡി"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Arts & Humanities; subject=Arts and Culture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "താഴെപ്പറയുന്നവയിൽ (ബൗരി - സ്ഥലം) ഏതാണ് ശരിയായി പൊരുത്തപ്പെടുന്നത്?",
+   "options": [
+    "ചന്ദ് ബൗരി - അഭാനേരി",
+    "ത്രിമുഖി ബൗരി - ചുരു",
+    "നുലാഖ ബൗരി - ജയ്പൂർ",
+    "ജാലിബാബ ബൗരി - സികർ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Arts & Humanities; subject=Architecture and Design"
+  },
+  {
+   "type": "mcq",
+   "questionText": "മഹാത്മാ ഗാന്ധിയുടെ അമ്മ ______________ ആയിരുന്നു.",
+   "options": [
+    "കമലാബായ്",
+    "ഹീരാബായ്",
+    "പുത്ലിബായ്",
+    "കസ്തുര്ബാബായ്"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Arts & Humanities; subject=History"
+  },
+  {
+   "type": "mcq",
+   "questionText": "പ്രശ്നം: കൂടുതൽ പ്രശസ്തമായ ഭാംഗ്രയുമായി സാമ്യമുള്ള, സ്ത്രീകൾ അവതരിപ്പിക്കുന്ന പഞ്ചാബി ജനകീയ നൃത്തം ഏതാണ്?",
+   "options": [
+    "ജുമർ",
+    "ഗിദ്ദ",
+    "ജാഗോ",
+    "ലുഡ്ഡി"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Arts & Humanities; subject=Arts and Culture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "വ്യത്യസ്തമായ ഒന്നിനെ കണ്ടെത്തുക.",
+   "options": [
+    "എ.ആർ. റഹ്മാൻ",
+    "ഇളയരാജ",
+    "എസ് എം ഗാവാസ്കർ",
+    "ശങ്കർ മഹാദേവൻ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Arts & Humanities; subject=Music and Performing Arts"
+  },
+  {
+   "type": "mcq",
+   "questionText": "സോഷ്യൽ നെറ്റ്വർക്കിംഗ് സൈറ്റ് അല്ലാത്തത് ഏതാണ്?",
+   "options": [
+    "അമസോൺ",
+    "വിങ്ക്",
+    "ഫേസ്ബുക്ക്",
+    "ഗൂഗിൾ പ്ലസ്"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Arts & Humanities; subject=Media and Communication"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2020-ലെ 65-ാമത് ഫിലിംഫെയർ അവാർഡിൽ മികച്ച ഛായാഗ്രഹണത്തിനുള്ള പുരസ്കാരം നേടിയത് ______ ആണ്.",
+   "options": [
+    "പങ്കജ് കുമാർ",
+    "ജേ ഓസ",
+    "അനുജ് ധവാൻ",
+    "ഇവാൻ മുള്ളിഗൻ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Arts & Humanities; subject=Arts and Culture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "താഴെ പറയുന്ന സംസ്ഥാനങ്ങളിൽ ഏതാണ് തനതായ രീതിയിൽ ബ്രഷ് ഉപയോഗിക്കാതെ 'കജലി ചിത്രങ്ങൾ' ഉണ്ടാക്കുന്നത്?",
+   "options": [
+    "ജാർഖണ്ഡ്",
+    "തമിഴ്‌നാട്",
+    "കേരളം",
+    "രാജസ്ഥാൻ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Arts & Humanities; subject=Arts and Culture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "നിർദ്ദേശങ്ങൾ: താഴെ നൽകിയിരിക്കുന്ന ചോദ്യത്തിൽ, നാല് വ്യത്യസ്തമായ പരിഗണനകളിൽ നിന്ന്, നൽകിയിരിക്കുന്ന വാക്കിന്റെ അർത്ഥം ഏറ്റവും നല്ല രീതിയിൽ പ്രകടിപ്പിക്കുന്ന വാക്ക് തിരഞ്ഞെടുക്കുക, അതിനനുസരിച്ച് ബട്ടൺ ക്ലിക്ക് ചെയ്യുക. Evangelize",
+   "options": [
+    "Repudiate",
+    "Eschew",
+    "Suspect",
+    "Preachify"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Arts & Humanities; subject=Language Studies"
+  },
+  {
+   "type": "mcq",
+   "questionText": "താഴെ പറയുന്ന സംസ്ഥാനങ്ങളിൽ ഏത് സംസ്ഥാനത്താണ് ശ്രീ അയ്യപ്പനു സമർപ്പിച്ച സബരിമല ശ്രീ ധാം ശാസ്താ ക്ഷേത്രം സ്ഥിതിചെയ്യുന്നത്?",
+   "options": [
+    "മഹാരാഷ്ട്ര",
+    "കർണാടക",
+    "മണിപ്പൂർ",
+    "കേരളം"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Arts & Humanities; subject=Religion and Spirituality"
+  },
+  {
+   "type": "mcq",
+   "questionText": "സംഗീതജ്ഞരും അവരുടെ വാദ്യോപകരണങ്ങളും സംബന്ധിച്ചുള്ള താഴെക്കൊടുത്തിരിക്കുന്ന പ്രസ്താവനകളെ പരിഗണിക്കുക. 1. രാമനാട് വി രാഘവൻ ചെന്നൈയിൽ അധിഷ്ഠിതനായ മൃദംഗം വായിക്കുന്ന സംഗീതജ്ഞനായിരുന്നു. 2. ഉസ്താദ് അസദ് അലി ഖാൻ പ്രശസ്തനായ സജീവ രുദ്ര വീണ വാദകനും 'ദ്രുപദ്' എന്ന നാലു പാഠശാലകളിൽ ഒന്നായ ഖണ്ഡർ പാഠശാലയുടെ ഗുരുവുമായിരുന്നു. 3. പ്രശസ്ത സന്തൂർ വാദകനായ പണ്ഡിറ്റ് ശിവകുമാർ ശർമ്മ 2005-ൽ പത്മവിഭൂഷൺ പുരസ്കാരം ലഭിച്ചു. 4. തേടകുടി ഹാർദിഹാര വിനായകറാം ഘടം വായിക്കുന്ന കർണാടക സംഗീതജ്ഞനാണ്, ഘടത്തിന്റെ ദൈവം എന്നറിയപ്പെടുന്നു. മുകളിൽ നൽകിയിരിക്കുന്ന പ്രസ്താവനകളിൽ ഏത് ശരിയാണ്?",
+   "options": [
+    "1, 2 മാത്രം",
+    "2, 3 മാത്രം",
+    "1, 2, 3 മാത്രം",
+    "1, 2, 4 മാത്രം"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Arts & Humanities; subject=Music and Performing Arts"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഇന്ത്യയിലെ ആദ്യ ടെക്നിക്കലർ ചിത്രം ഏതാണ്?",
+   "options": [
+    "രാജാ ഹരിശ്ചന്ദ്ര",
+    "മിർസാ ഗാലിബ്",
+    "ഝാൻസി കി റാണി",
+    "മുഗൾ-എ-ആസാം"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Arts & Humanities; subject=Arts and Culture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഇവയിൽ ഏതാണ് ബുദ്ധ സ്തൂപത്തിന്റെ ഘടനയുടെ ഭാഗമല്ലാത്തത്?",
+   "options": [
+    "ഹർണിക",
+    "യഷ്ടി",
+    "അണ്ട",
+    "ഗോപുരം"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Arts & Humanities; subject=Religion and Spirituality"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഹൊയ്സള സ്മാരകങ്ങൾ ഏത് സ്ഥലങ്ങളിൽ കാണപ്പെടുന്നു?",
+   "options": [
+    "ഹംപി",
+    "ഹലേബീഡു",
+    "പട്ടദക്കൽ",
+    "ശ്രവണബെളഗോള"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Arts & Humanities; subject=Architecture and Design"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ബിർജു മഹാരാജ് ഏത് നൃത്തശൈലിയിൽ പ്രശസ്തനായ വിദഗ്ധനാണ്?",
+   "options": [
+    "ഭരതനാട്യം",
+    "ഒഡിസി",
+    "മോഹിനിയാട്ടം",
+    "കഥക്"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Arts & Humanities; subject=Arts and Culture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "സമീപകാലത്ത് വീണ്ടും വിവാദത്തിൽപ്പെട്ട ജല്ലിക്കട്ട്, ഏത് ഇന്ത്യൻ സംസ്ഥാനത്തിന്റെ കാളയിടയടക്കൽ പരമ്പരാഗത കായികമാണ്?",
+   "options": [
+    "തമിഴ്‌നാട്",
+    "കേരളം",
+    "പശ്ചിമ ബംഗാൾ",
+    "കർണാടക"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Arts & Humanities; subject=Arts and Culture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഹൽഷഷ്ടി ഉത്സവം എന്തിനാണ് ആഘോഷിക്കുന്നത്?",
+   "options": [
+    "നല്ല വിളവെടുപ്പിനായി",
+    "ഭർത്താവിന്റെ ദീർഘായുസ്സിനായി",
+    "മകന്റെ ദീർഘായുസ്സിനായി",
+    "സമൃദ്ധിക്കായി"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Arts & Humanities; subject=Arts and Culture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "താജ്മഹലിന്റെ മുഖ്യ ശില്പി ആര്?",
+   "options": [
+    "മുഹമ്മദ് അക്ബർ",
+    "ഹുസൈൻ ഈസ",
+    "അബ്ദുൽ ഹസൻ",
+    "ഉസ്താദ് ഖലീൽ ഈസ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Arts & Humanities; subject=Architecture and Design"
+  },
+  {
+   "type": "mcq",
+   "questionText": "‘ദേവാനാംപിയ’യും ‘പിയദസ്സി’യും എന്നിരട്ടപ്പേരുകൾ സ്വീകരിച്ച രാജാവ് ______ ആയിരുന്നു.",
+   "options": [
+    "ചന്ദ്രഗുപ്തൻ",
+    "ബിംബിസാരൻ",
+    "അശോകൻ",
+    "കനിഷ്കൻ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Arts & Humanities; subject=History"
+  },
+  {
+   "type": "mcq",
+   "questionText": "പുഷ്ടിമാർഗം എന്ന കൃപയുടെ മതം പ്രചരിപ്പിച്ചത് ആരാണ്?",
+   "options": [
+    "ചൈതന്യ",
+    "വ്യാസരാജ",
+    "രവിദാസ്",
+    "വല്ലഭാചാര്യ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Arts & Humanities; subject=Religion and Spirituality"
+  },
+  {
+   "type": "mcq",
+   "questionText": "അമൃത ബസാർ പത്രികയുടെ സ്ഥാപകന്റെ പേര് ഏത്?",
+   "options": [
+    "ശിശിർ കുമാർ ഘോഷ്",
+    "രാജാ രാം മോഹൻ റോയ്",
+    "ഹരീഷ് ചന്ദ്ര മുഖർജി",
+    "സുരേന്ദ്രനാഥ് ബാനർജി"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Arts & Humanities; subject=Media and Communication"
+  },
+  {
+   "type": "mcq",
+   "questionText": "1971 ലെ വിമോചന യുദ്ധത്തിൽ പാകിസ്ഥാൻ കൊന്ന ഇന്ത്യൻ സൈനികർക്കായി സ്മാരകം നിർമ്മിക്കാൻ തീരുമാനിച്ച രാജ്യം ഏതാണ്?",
+   "options": [
+    "നേപ്പാൾ",
+    "ബംഗ്ലാദേശ്",
+    "ശ്രീലങ്ക",
+    "അഫ്ഗാനിസ്ഥാൻ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Arts & Humanities; subject=History"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഗജേന്ദ്ര ചൗഹാൻ ഏത് സ്ഥാപനവുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു?",
+   "options": [
+    "ഫിലിം ആൻഡ് ടെലിവിഷൻ ഇൻസ്റ്റിറ്റ്യൂട്ട്",
+    "സെൻസർ ബോർഡ്",
+    "ISRO",
+    "CBI"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Arts & Humanities; subject=Media and Communication"
+  },
+  {
+   "type": "mcq",
+   "questionText": "താഴെ നൽകിയിരിക്കുന്ന വാക്യത്തിന്റെ ശരിയായ സജീവ രൂപം തിരഞ്ഞെടുക്കുക. എല്ലാവരെയും ആകർഷിച്ചത് അവളുടെ മനോഹരമായ നൃത്തപ്രകടനമായിരുന്നു.",
+   "options": [
+    "അവളുടെ മനോഹരമായ നൃത്തപ്രകടനം എല്ലാവരെയും ആകർഷിച്ചിട്ടുണ്ട്.",
+    "അവളുടെ മനോഹരമായ നൃത്തപ്രകടനം എല്ലാവരെയും ആകർഷിച്ചു.",
+    "അവളുടെ മനോഹരമായ നൃത്തപ്രകടനം എല്ലാവർക്കും ആകർഷകമായിരുന്നു.",
+    "അവളുടെ മനോഹരമായ നൃത്തപ്രകടനം എല്ലാവരെയും ആകർഷിക്കും."
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Arts & Humanities; subject=Language Studies"
+  },
+  {
+   "type": "mcq",
+   "questionText": "പ്രശസ്തനായ കശ്മീരി കവിയെ 'കശ്മീരിന്റെ ജോൺ കീറ്റ്‌സ്' എന്ന് പൊതുവെ വിളിക്കുന്നത് ആരാണ്?",
+   "options": [
+    "റസൂൽ മിർ",
+    "അമീൻ കമില",
+    "സിന്ദ കൗൾ",
+    "അബ്ദുൽ അഹദ് ആസാദ്"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Arts & Humanities; subject=Literature and Linguistics"
+  }
+ ]
+}

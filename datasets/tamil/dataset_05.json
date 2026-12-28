@@ -1,0 +1,432 @@
+{
+ "name": "Tamil MILU — Health & Medicine",
+ "description": "Real benchmark MCQ from AI4Bharat MILU-1.5 (Tamil, validation split), Health & Medicine domain. Original question/options/answer unmodified.",
+ "language": "tamil",
+ "category": "health-medicine",
+ "difficulty": "medium",
+ "source": "AI4Bharat MILU-1.5 (validation split)",
+ "sourceUrl": "https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+ "license": "CC-BY-4.0",
+ "questions": [
+  {
+   "type": "mcq",
+   "questionText": "குருதியில் பின்வரும் எது அதிகமாக இருப்பதால் “நீலக் குழந்தை நோய்” ஏற்படுகிறது?",
+   "options": [
+    "இரும்பு",
+    "தீம்பு",
+    "மேதமோகுளோபின்",
+    "நைட்ரேட்"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "‘கார்டியாலஜிஸ்ட்’ என்பது ‘இதயம்’ உடன் தொடர்புடையது, அதேபோல் ‘கைரோபிராக்டர்’ என்பது ‘________’ உடன் தொடர்புடையது.",
+   "options": [
+    "தோல்",
+    "மார்பு",
+    "கால்",
+    "மூட்டுகள்"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "பழங்கள் மற்றும் காய்கறிகளின் என்சைமாட்டுக் கருமை ஏற்படுவதில் முக்கியமான என்சைம் எது?",
+   "options": [
+    "பெராக்சிடேஸ்",
+    "பாலிஃபெனால் ஆக்சிடேஸ்",
+    "கேட்டலேஸ்",
+    "கொலஸ்டிரால் ஆக்சிடேஸ்"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "கீழ்க்காணும் நான்கில் மூன்றும் ஒரு குறிப்பிட்ட விதத்தில் ஒரே மாதிரியானவை மற்றும் அவை ஒரு குழுவை உருவாக்குகின்றன. அந்த குழுவில் சேராத ஒன்று எது?",
+   "options": [
+    "சீஸ்",
+    "பால்",
+    "தயிர்",
+    "நெய்"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "(a) உலக சுகாதார அமைப்பின் படி: உடல், மன மற்றும் சமூக நலன் முழுமையாக உள்ள நிலை தான் சுகாதாரம், நோய் அல்லது குறைபாடு இல்லாத நிலை மட்டும் அல்ல. (b) மகாத்மா காந்தியின் படி உடல் சுகம் தான் சுகாதாரம். (c) பால் ரசலின் படி, 'பூமியில் நோய்கள் போல சர்வதேசம் எதுவும் இல்லை.' மேலே கொடுக்கப்பட்டவற்றில் எது/எவை சரியானது?",
+   "options": [
+    "மட்டும் (a)",
+    "மட்டும் (c)",
+    "(a), (b) மற்றும் (c)",
+    "மேலே எதுவும் இல்லை"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "நெப்ராலஜி எந்த உறுப்பின் ஆய்வை குறிக்கிறது?",
+   "options": [
+    "மூளை",
+    "சிறுநீரகம்",
+    "கல்லீரல்",
+    "இதயம்"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "விட்டமின் ஏ-க்கு ஒரு நல்ல மூலமாக இருப்பது எது?",
+   "options": [
+    "வாழைப்பழம்",
+    "கோதுமை",
+    "அரிசி",
+    "காரட்"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "பால் உறுதியை அதன் சார்ந்த அடர்த்தியை அளந்து பரிசோதிக்க எந்த கருவி பயன்படுத்தப்படுகிறது?",
+   "options": [
+    "லாக்டோமீட்டர்",
+    "ஓடோமீட்டர்",
+    "பாரோமீட்டர்",
+    "ஸ்பீரோமீட்டர்"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "பல் மருத்துவரின் கண்ணாடி எப்படிப்பட்டது?",
+   "options": [
+    "உருண்டை கண்ணாடி",
+    "சிலிண்டர் கண்ணாடி",
+    "சம தள கண்ணாடி",
+    "உள்ளிழுக்கும் கண்ணாடி"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "மாவு எப்படி ரொட்டிக்கு தொடர்புடையதோ அதேபோல களிமண் எதற்கு தொடர்புடையது:",
+   "options": [
+    "பானை",
+    "ஈரமானது",
+    "வட்டமானது",
+    "பழுப்பு"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "விலங்குகளில் மாஸ்டைட்டிஸ் ஏற்படுவதற்கான காரணம் என்ன?",
+   "options": [
+    "வायरஸ் மற்றும் புழுக்கள்",
+    "புழுக்கள்",
+    "பாக்டீரியா மற்றும் வைரஸ்",
+    "பூஞ்சை மற்றும் உலர்ந்த கைகளால் பால் பறிப்பு"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "எந்த மாநில அரசு மின்னணு சிகரெட் உற்பத்தி மற்றும் விற்பனை-கொள்முதல் மீது முழுமையான தடை விதித்துள்ளது?",
+   "options": [
+    "மத்திய பிரதேசம்",
+    "ராஜஸ்தான்",
+    "உத்தரப் பிரதேசம்",
+    "பீகார்"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "முட்டை' 'மஞ்சள்கரு'க்கு எப்படி தொடர்புடையதோ அதேபோல 'தேங்காய்' '_______'க்கு தொடர்புடையது.",
+   "options": [
+    "சத்தானது",
+    "தண்ணீர்",
+    "சாப்பிடுதல்",
+    "மரம்"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "கீழ்க்கண்ட மாநிலங்கள்/கூட்டாட்சி பிரதேசங்களில் எது முதல்முறையாக உணவு செயலாக்க உச்சி மாநாட்டை 2020 ஜனவரியில் முதலீட்டாளர்களை ஈர்க்க நடத்தியது?",
+   "options": [
+    "ஜம்மு மற்றும் காஷ்மீர்",
+    "கோவா",
+    "லடாக்",
+    "சிக்கிம்"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "இந்திய மருந்துக் குறிப்பேட்டை 2019 டிசம்பர் மாதத்தில் முதலில் அங்கீகரித்த நாடு எது?",
+   "options": [
+    "ரஷ்யா",
+    "பங்களாதேஷ்",
+    "பூடான்",
+    "ஆப்கானிஸ்தான்"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "‘டெங்கு’ காய்ச்சலின் போது உடலில் எது குறைவாக இருக்கும்?",
+   "options": [
+    "ஹீமோகுளோபின்",
+    "சர்க்கரை",
+    "பிளேட்லெட்ஸ்",
+    "தண்ணீர்"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "கீழ்க்கண்ட கேள்வியில், கொடுக்கப்பட்ட மாற்று வார்த்தைகளில் இருந்து தொடர்புடைய வார்த்தையைத் தேர்ந்தெடுக்கவும். வெங்காயம் : காய்கறி ∷ ஆப்பிள் : ?",
+   "options": [
+    "பழம்",
+    "சிவப்பு",
+    "வேர்",
+    "கோளம்"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "இதயத்தின் பேஸ்மேக்கர் எதனால் அடையாளம் காணப்படுகிறது?",
+   "options": [
+    "ஆர்டாவின் வளைவு",
+    "பண்டில் ஆஃப் ஹிஸ்",
+    "ஏவி நோட்",
+    "எஸ்ஏ நோட்"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ஸ்கர்வி என்பது கடுமையான மற்றும் நீண்டகால குறைபாட்டால் ஏற்படும் நோய்:",
+   "options": [
+    "விட்டமின் K",
+    "விட்டமின் A",
+    "விட்டமின் C",
+    "விட்டமின் B"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "பாசில்லஸ் செரியஸ் உணவுப் புழுக்கம் பொதுவாக எதனை உட்கொள்வதுடன் தொடர்புடையது:",
+   "options": [
+    "வறுத்த அரிசி",
+    "பச்சை பீன்ஸ்",
+    "பாட்டிலில் இருக்கும் தேன்",
+    "சுட்ட உருளைக்கிழங்கு"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "காய்கறி எண்ணெய்களில் இருந்து வனஸ்பதி நெய் தயாரிப்பில், கீழ்கண்ட எது பயன்படுத்தப்படும் வாயு?",
+   "options": [
+    "நைட்ரஜன்",
+    "கார்பன் டைஆக்சைடு",
+    "ஹைட்ரஜன்",
+    "நியான்"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "பின்வரும் வினாவிற்கு மிகச் சரியான பதிலை தேர்வு செய்யவும். பெரும்பாலான வணிக ரீதியாக கிடைக்கும் கர்ப்பத்தினை கண்டறியும் கருவிகள் ________ எதிர் உடலியை பயன்படுத்துகின்றன.",
+   "options": [
+    "எதிர் ஈஸ்ட்ரோஜன்",
+    "எதிர் மனிதக் கொரியோனிக் கோனாடோட்ரோபின்",
+    "எதிர் ஆக்ஸிடோசின்",
+    "எதிர் சோமாடோஸ்டேட்டின்"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "மாவட்ட மற்றும் பருவ நோய்கள் மற்றும் குறிப்பிட்ட பகுதிகளில் காணப்படும் நோய்களின் போக்குகளை கண்காணிக்க ராஜஸ்தான் அரசு எந்த மென்பொருளை அறிமுகப்படுத்தியுள்ளது?",
+   "options": [
+    "உப்சார்",
+    "க்யூர்",
+    "நிதான்",
+    "சேஹத்"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "நீண்டகால வயிற்றுப்போக்கு எதனால் ஏற்படுகிறது?",
+   "options": [
+    "கோரினேபாக்டீரியம் டிப்தீரியா",
+    "குடல் பராசிட்கள்",
+    "காண்டிடா ஆல்பிகன்ஸ்",
+    "மைகோபாக்டீரியம் டியூபர்குலி"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "வணிக குளிர் சேமிப்பில் வெண்ணெய் எந்த வெப்பநிலையில் சேமிக்கப்படுகிறது?",
+   "options": [
+    "0°C",
+    "-20°C",
+    "4°C",
+    "-4°C"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "பேக்கிங் பவுடரைப் பற்றிய கீழ்க்கண்ட அறிக்கைகளில் எது சரியானதல்ல?",
+   "options": [
+    "இது ஒரு கலவை ஆகும்",
+    "இது ஈரமான கலவையில் குமிழிகள் உருவாக்கும்",
+    "இதனை ஈஸ்ட் பயன்படுத்துவதற்கு பதிலாக பயன்படுத்தலாம்",
+    "இதில் சோடியம் பைக்கார்பனேட் இல்லை"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "இந்த நோய்களில் எது வைரஸால் ஏற்படுகிறது?",
+   "options": [
+    "டிப்தீரியா",
+    "காசநோய்",
+    "டைபாய்டு",
+    "காய்ச்சல்"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Health & Medicine; subject=Health and Medicine"
+  },
+  {
+   "type": "mcq",
+   "questionText": "கீழ்க்கண்ட எந்த முறைகள் இரும்பு வாணலியை கறைபடாமல் தடுக்க உகந்தது?",
+   "options": [
+    "கிரீஸ் பூசுதல்",
+    "பேன்ட் பூசுதல்",
+    "சிங்க் பூச்சு பூசுதல்",
+    "மேலே கூறிய அனைத்தும்"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "லச்சா மற்றும் குச்சி என்பவை காஷ்மீர் சமையலில் முக்கியமான மூலப்பொருளாக உள்ள எந்த மசாலாவின் வடிவங்கள்?",
+   "options": [
+    "ஏலக்காய்",
+    "குங்குமப்பூ",
+    "இலவங்கப்பட்டை",
+    "மஞ்சள்"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Health & Medicine; subject=Food Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "வல்செல்லம் ஃபோர்செப் எதைப் பிடிக்க பயன்படுத்தப்படுகிறது?",
+   "options": [
+    "பெரினியம்",
+    "குழந்தையின் தலை",
+    "கருப்பை கழுத்து",
+    "லேபியம்"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Health & Medicine; subject=Health and Medicine"
+  }
+ ]
+}

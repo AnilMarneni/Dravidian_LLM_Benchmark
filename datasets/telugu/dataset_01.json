@@ -1,0 +1,432 @@
+{
+ "name": "Telugu MILU — Arts & Humanities",
+ "description": "Real benchmark MCQ from AI4Bharat MILU-1.5 (Telugu, validation split), Arts & Humanities domain. Original question/options/answer unmodified.",
+ "language": "telugu",
+ "category": "arts-humanities",
+ "difficulty": "medium",
+ "source": "AI4Bharat MILU-1.5 (validation split)",
+ "sourceUrl": "https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+ "license": "CC-BY-4.0",
+ "questions": [
+  {
+   "type": "mcq",
+   "questionText": "భారతదేశం యొక్క 'ఐరన్ మాన్' గా ఎవరు ప్రసిద్ధి చెందారు?",
+   "options": [
+    "జవహర్‌లాల్ నెహ్రూ",
+    "భగత్ సింగ్",
+    "సర్దార్ వల్లభభాయి పటేల్",
+    "మహాత్మా గాంధీ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Arts & Humanities; subject=History"
+  },
+  {
+   "type": "mcq",
+   "questionText": "గోవాలో జరిగిన 48వ అంతర్జాతీయ చలనచిత్రోత్సవంలో ఉత్తమ దర్శకునిగా ఎవరు అవార్డు గెలుచుకున్నారు?",
+   "options": [
+    "రోబిన్ కాంపిల్లో",
+    "వివియన్ క్యూ",
+    "కిరో రుస్సో",
+    "మహేష్ నారాయణ్"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Arts & Humanities; subject=Arts and Culture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "అధై - దిన్ కా - ఝోంప్రా మొదటగా ఏమి?",
+   "options": [
+    "సంస్కృత కళాశాల",
+    "సమాధి",
+    "రాజభవనం",
+    "మసీదు"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Arts & Humanities; subject=Architecture and Design"
+  },
+  {
+   "type": "mcq",
+   "questionText": "దిశ: 'డిడాక్టిక్' అనే పదానికి అర్థం ఏమిటి?",
+   "options": [
+    "ప్రేరణాత్మకంగా ఉద్దేశించబడింది",
+    "నైతిక పాఠాన్ని బోధించడం",
+    "హాస్యంగా స్వీకరించబడింది",
+    "సమాచార అనుభవాన్ని పంచుకోవడం"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Arts & Humanities; subject=Literature and Linguistics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "యశ్‌పాల్ కమిటీ నివేదిక (1993) శీర్షిక ఏమిటి?",
+   "options": [
+    "అభివృద్ధి కోసం అభ్యాసం",
+    "ఈ-లెర్నింగ్",
+    "భారం లేకుండా అభ్యాసం",
+    "భారంతో అభ్యాసం"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Arts & Humanities; subject=Education"
+  },
+  {
+   "type": "mcq",
+   "questionText": "సాంప్రదాయ తమిళ మహాకావ్యం 'సిలప్పతికారం' రచయితగా పేరుపొందినవారు ఎవరు?",
+   "options": [
+    "అగస్త్య",
+    "ఇలంగో అదిగల్",
+    "చితలై చతనార్",
+    "తొల్కాపియార్"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Arts & Humanities; subject=Literature and Linguistics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "మోహెంజోదారో మరియు హరప్పా అవశేషాలు చూపిస్తున్నాయి ఇవి అద్భుతంగా మరియు బాగా ప్రణాళికాబద్ధంగా ఉన్న ________ అని.",
+   "options": [
+    "వ్యవసాయ నగరాలు",
+    "మతపరమైన నగరాలు",
+    "వ్యాపార నగరాలు",
+    "తీర నగరాలు"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Arts & Humanities; subject=History"
+  },
+  {
+   "type": "mcq",
+   "questionText": "క్రింది వాటిలో ఏది (బావోరి - ప్రదేశం) సరైన జతగా ఉంది?",
+   "options": [
+    "చంద్ బావోరి - అభనేరి",
+    "త్రీముఖి బావోరి - చురు",
+    "నూలఖా బావోరి - జైపూర్",
+    "ఝలిబాబ్ బావోరి - సీకర్"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Arts & Humanities; subject=Architecture and Design"
+  },
+  {
+   "type": "mcq",
+   "questionText": "క్రింది AM సంకేతాలలో ఏది టెలివిజన్ ప్రసారంలో ఉపయోగిస్తారు?",
+   "options": [
+    "DSB-WC",
+    "DSB-SC",
+    "SSB-SC",
+    "VSB"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Arts & Humanities; subject=Media and Communication"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2018 డిసెంబర్ 25న మధ్యప్రదేశ్ ప్రభుత్వం 2018 సంవత్సరానికి 'తాన్సెన్ సమ్మాన్' ఎవరికీ ప్రదానం చేసింది?",
+   "options": [
+    "ఉల్హాస్ కశాల్కర్",
+    "మంజు మెహతా",
+    "అజోయ్ చక్రవర్తి",
+    "దల్చన్ శర్మ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Arts & Humanities; subject=Music and Performing Arts"
+  },
+  {
+   "type": "mcq",
+   "questionText": "శతపథ బ్రాహ్మణం మరియు తైత్తిరీయ బ్రాహ్మణం ఏ బ్రాహ్మణ గ్రంథాలకు చెందినవి?",
+   "options": [
+    "ఋగ్వేదం",
+    "యజుర్వేదం",
+    "సామవేదం",
+    "అథర్వవేదం"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Arts & Humanities; subject=Religion and Spirituality"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఇటీవల మళ్లీ వివాదంలో ఉన్న జల్లికట్టు, ఏ భారతీయ రాష్ట్రానికి చెందిన సాంప్రదాయ ఎద్దుల పోరాట క్రీడ?",
+   "options": [
+    "తమిళనాడు",
+    "కేరళ",
+    "పశ్చిమ బెంగాల్",
+    "కర్ణాటక"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Arts & Humanities; subject=Arts and Culture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "కింది రాష్ట్రాలలో ఏదిలో, భగవాన్ అయ్యప్పకు అంకితం చేయబడిన శబరిమల శ్రీ ధామ్ శశ్థా దేవాలయం ఉంది?",
+   "options": [
+    "మహారాష్ట్ర",
+    "కర్ణాటక",
+    "మణిపూర్",
+    "కేరళ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Arts & Humanities; subject=Religion and Spirituality"
+  },
+  {
+   "type": "mcq",
+   "questionText": "సింధీ కవి మరియు రచయిత వసుదేవ్ మోహి 2019 సంవత్సరానికి సరస్వతి సమ్మాన్‌కు ఎంపికయ్యారు. ఈ అవార్డు ప్రతి సంవత్సరం ఎవరి ద్వారా ఇవ్వబడుతుంది:",
+   "options": [
+    "జెఆర్డీ & సర్ రతన్ టాటా ట్రస్టులు",
+    "అజీమ్ ప్రేమ్జీ ఫౌండేషన్",
+    "కేకే బిర్లా ఫౌండేషన్",
+    "ఇన్ఫోసిస్ ఫౌండేషన్"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Arts & Humanities; subject=Literature and Linguistics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ప్రసిద్ధమైన మరియు భారతదేశంలో అతిపెద్ద బౌద్ధ మఠం అయిన తవాంగ్ మఠం ఎక్కడ ఉంది?",
+   "options": [
+    "అరుణాచల్ ప్రదేశ్",
+    "అస్సాం",
+    "నాగాలాండ్",
+    "మణిపూర్"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Arts & Humanities; subject=Religion and Spirituality"
+  },
+  {
+   "type": "mcq",
+   "questionText": "జనశిక్షణ సంస్థను MHRD యొక్క ______ గా ప్రారంభించారు.",
+   "options": [
+    "శిక్షణ మరియు ఉపాధి కార్యక్రమం",
+    "జవహర్ రోజ్గార్ యోజన",
+    "గ్రామీణ అభివృద్ధి కార్యక్రమం",
+    "వయోజన విద్యా కార్యక్రమం"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Arts & Humanities; subject=Education"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2011 జనగణన ప్రకారం రాజస్థాన్ యొక్క మొత్తం అక్షరాస్యత సుమారు శాతం ఎంత?",
+   "options": [
+    "66.11%",
+    "56.10%",
+    "74.10%",
+    "60.10%"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Arts & Humanities; subject=Education"
+  },
+  {
+   "type": "mcq",
+   "questionText": "కింది పాలకులలో ఎవరు మిలింద పాంహ అనే ప్రసిద్ధ బౌద్ధ గ్రంథంలో మిలింద రాజుతో గుర్తించబడ్డారు?",
+   "options": [
+    "మెనాండర్",
+    "డెమెట్రియస్",
+    "అలెగ్జాండర్",
+    "యూక్రటిడ్స్"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Arts & Humanities; subject=Religion and Spirituality"
+  },
+  {
+   "type": "mcq",
+   "questionText": "వేరే దానిని గుర్తించండి.",
+   "options": [
+    "ఏ.ఆర్. రెహమాన్",
+    "ఇళయరాజా",
+    "ఎస్.ఎం. గవాస్కర్",
+    "శంకర్ మహదేవన్"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Arts & Humanities; subject=Music and Performing Arts"
+  },
+  {
+   "type": "mcq",
+   "questionText": "సింగాజీ, కబీర్, మీరా వంటి సంతులచే రచించబడిన పాటలు ఏ శైలిలో ఉంటాయి?",
+   "options": [
+    "నిర్గుణి",
+    "సాంఝా",
+    "కల్గితుర్రా",
+    "రాసలీల"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Arts & Humanities; subject=Music and Performing Arts"
+  },
+  {
+   "type": "mcq",
+   "questionText": "శ్రీనగర్ జామియా మస్జిద్, సరాసెనిక్ శిల్పకళ యొక్క ఒక మంచి ఉదాహరణ, ఎవరి సంరక్షణలో నిర్మించబడింది:",
+   "options": [
+    "సుల్తాన్ హాజీ ఖాన్",
+    "జహంగీర్",
+    "సుల్తాన్ సికందర్ బుత్షికాన్",
+    "ఔరంగజేబ్"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Arts & Humanities; subject=Architecture and Design"
+  },
+  {
+   "type": "mcq",
+   "questionText": "డిసెంబర్ 2017లో, జాతీయ డిజైన్ అవార్డు ఎవరికీ ప్రదానం చేయబడింది?",
+   "options": [
+    "జి. సతీష్ రెడ్డి",
+    "జి. శాంతి రెడ్డి",
+    "జి. గణేష్ రెడ్డి",
+    "జి. శంకర్ రెడ్డి"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Arts & Humanities; subject=Arts and Culture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "వంపు మరియు వంపు ఉన్న పైకప్పులు ఏ ప్రాంతాలకు అనుకూలంగా ఉంటాయి?",
+   "options": [
+    "తీర ప్రాంతాలు",
+    "సమతల ప్రాంతాలు",
+    "ఎడారి ప్రాంతం",
+    "పైవన్నీ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Arts & Humanities; subject=Architecture and Design"
+  },
+  {
+   "type": "mcq",
+   "questionText": "బౌద్ధం మహాయాన, హీనయానంగా విభజించబడింది, ఈ క్రింది పాలకులలో ఎవరి పాలనలో?",
+   "options": [
+    "కనిష్కుడు",
+    "చంద్రగుప్తుడు II",
+    "అశోకుడు",
+    "ఇవేవీ కాదు"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Arts & Humanities; subject=Religion and Spirituality"
+  },
+  {
+   "type": "mcq",
+   "questionText": "సంగీతకారులు మరియు వారి వాద్యపరికరాల గురించి క్రింది ప్రకటనలను పరిగణించండి. 1. రామనాడ్ వి రాఘవన్ చెన్నైకి చెందిన సంగీతకారుడు, మృదంగం వాయించేవారు. 2. ఉస్తాద్ అసద్ అలీ ఖాన్ ప్రసిద్ధ రుద్ర వీణ వాయిద్యకారుడు మరియు 'ద్రుపద్' అనే నాలుగు పాఠశాలలలో ఒకటైన ఖండర్ పాఠశాల యొక్క మాస్టర్. 3. ప్రసిద్ధ సంతూర్ వాయిద్యకారుడు పండిట్ శివకుమార్ శర్మ 2005లో పద్మ విభూషణ్ అందుకున్నారు. 4. తేతకుడి హర్దిహర వినాయకరామ్ భారతీయ తాళ వాయిద్యకారుడు, ఘటం వాయించి కర్ణాటక సంగీతం వాయిస్తారు మరియు ఘటం దేవుడిగా ప్రసిద్ధి చెందారు. పై ప్రకటనలలో ఏవి సరైనవి?",
+   "options": [
+    "కేవలం 1 మరియు 2",
+    "కేవలం 2 మరియు 3",
+    "కేవలం 1, 2 మరియు 3",
+    "కేవలం 1, 2 మరియు 4"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Arts & Humanities; subject=Music and Performing Arts"
+  },
+  {
+   "type": "mcq",
+   "questionText": " 'గ్రిమ్' అనే పదానికి పర్యాయపదం రాయండి.",
+   "options": [
+    "సెన్సిబుల్",
+    "సెలెక్టివ్",
+    "సినిస్టర్",
+    "సెన్షుయస్"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Arts & Humanities; subject=Language Studies"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఆంగ్ల విద్యావంతులైన మొదటి తరం బెంగాళీల ప్రధాన నినాదం _________.",
+   "options": [
+    "జాతీయత",
+    "వివేకవాదం",
+    "పాశ్చాత్యీకరణం",
+    "పైవేవీ కాదు"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Arts & Humanities; subject=Education"
+  },
+  {
+   "type": "mcq",
+   "questionText": "న్యాయ సంబంధిత విధులను నిర్వహించే ఋగ్వేద గిరిజన సభ ఏది?",
+   "options": [
+    "సభ",
+    "సమితి",
+    "విధాత",
+    "ఇవన్నీ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Arts & Humanities; subject=Religion and Spirituality"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఛత్తీస్‌గఢ్‌లోని కింది తిరుగుబాట్లలో ఏది 'బస్తర్ స్వాతంత్ర్య పోరాటం' అని కూడా పిలుస్తారు?",
+   "options": [
+    "కొల్ తిరుగుబాటు",
+    "లింగగిరి తిరుగుబాటు",
+    "తారాపూర్ తిరుగుబాటు",
+    "పరల్కోట్ తిరుగుబాటు"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Arts & Humanities; subject=History"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఎఫ్‌ఎం ప్రసారంలో ప్రీ-ఎమ్ఫసిస్ చేయబడుతుంది _________.",
+   "options": [
+    "సిగ్నల్ టు నాయిస్ రేషియోను మెరుగుపరచడానికి.",
+    "అవసరమైన ప్రసార శక్తిని తగ్గించడానికి.",
+    "బ్యాండ్‌విడ్త్ వినియోగాన్ని మెరుగుపరచడానికి.",
+    "అధిక ఫ్రీక్వెన్సీలలో సిగ్నల్స్‌ను మోడ్యులేట్ చేయడానికి."
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Arts & Humanities; subject=Media and Communication"
+  }
+ ]
+}

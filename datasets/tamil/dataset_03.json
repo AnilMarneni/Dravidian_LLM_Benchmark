@@ -1,0 +1,432 @@
+{
+ "name": "Tamil MILU — Engineering & Tech",
+ "description": "Real benchmark MCQ from AI4Bharat MILU-1.5 (Tamil, validation split), Engineering & Tech domain. Original question/options/answer unmodified.",
+ "language": "tamil",
+ "category": "engineering-tech",
+ "difficulty": "medium",
+ "source": "AI4Bharat MILU-1.5 (validation split)",
+ "sourceUrl": "https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+ "license": "CC-BY-4.0",
+ "questions": [
+  {
+   "type": "mcq",
+   "questionText": "பருத்தி உற்பத்தி மற்றும் துணிகள் ஏற்றுமதி செய்யப்படும் நாடு எது?",
+   "options": [
+    "அமெரிக்கா",
+    "ரஷ்யா",
+    "பிரான்ஸ்",
+    "சீனா"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Engineering & Tech; subject=Materials Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "தரவுத்தள பயனரை உருவாக்க பயன்படுத்தப்படும் கட்டளை?",
+   "options": [
+    "பயன்படுத்தவும்",
+    "பயனரை உருவாக்கவும்",
+    "பயனரை தரவுத்தளத்தில் சேர்க்கவும்",
+    "அனைத்து விருப்பங்களும் சரியானவை"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Engineering & Tech; subject=Information Technology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "பிளேன் டேபிள் சர்வேயின் பின்வரும் எந்த ஒன்று ஒரு குறைபாடாகும்?",
+   "options": [
+    "இது சிறிய அளவிலான வரைபடங்களுக்கு மிகவும் பொருத்தமானது.",
+    "இது காந்தப் பகுதிகளில் திசைகாட்டி சர்வேயை மாற்றுகிறது.",
+    "இது அடிப்படையில் ஒரு வெப்பமண்டல கருவி ஆகும்.",
+    "இது தியோடொலைட் சர்வேயை விட எளிமையானதும் மலிவானதும் ஆகும்."
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Engineering & Tech; subject=Engineering"
+  },
+  {
+   "type": "mcq",
+   "questionText": "HTTP பயனர் உலாவியில் உள்ளீடு செய்த மதிப்புகளை வலை சேவையகத்திற்கு அனுப்ப இரண்டு வழிகளை வரையறுக்கிறது. ___முறை மதிப்புகளை URL இன் ஒரு பகுதியாக குறியாக்குகிறது.",
+   "options": [
+    "போஸ்ட்",
+    "கெட்",
+    "ரீட்",
+    "ஆர்க்யூமெண்ட்"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Engineering & Tech; subject=Information Technology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "முன்னேற்ற முனைவில் சிலிகான் டையோடின் தடுப்பு மின்னழுத்தம் எவ்வளவு?",
+   "options": [
+    "0.5 வோல்ட்",
+    "0.3 வோல்ட்",
+    "0.7 வோல்ட்",
+    "1.1 வோல்ட்"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Engineering & Tech; subject=Technology and Innovation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "நிலையான மின்னோட்ட மாற்றி _______ வகையைச் சேர்ந்தது.",
+   "options": [
+    "கோர்",
+    "ஷெல்",
+    "கோர் அல்லது ஷெல்",
+    "மேலே கூறிய எதுவும் இல்லை"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Engineering & Tech; subject=Engineering"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ஆக்சிஜன் இல்லாமல் தாதுக்களை சூடுபடுத்துவது ________ என்று அழைக்கப்படுகிறது.",
+   "options": [
+    "சுருக்கல்",
+    "கல்சினேஷன்",
+    "வறுத்தல்",
+    "துருப்பிடித்தல்"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Engineering & Tech; subject=Materials Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "பொதுவாக நார்களின் நீளத்துடன் மரத்தின் வீக்கம் எவ்வளவு இருக்கும்:",
+   "options": [
+    "6 முதல் 12%",
+    "3 முதல் 5%",
+    "0.1 முதல் 0.8%",
+    "13 முதல் 15%"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Engineering & Tech; subject=Materials Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "______ என்பது CRT-க்கு ஒப்பிடும்போது குறைந்த அளவு, எடை மற்றும் மின்சார தேவையுள்ள வீடியோ சாதன வகையை குறிக்கிறது.",
+   "options": [
+    "விசுவல் டிஸ்ப்ளே யூனிட்",
+    "டிஸ்ப்ளே மானிட்டர்",
+    "கேத்தோட் ரே டியூப் மானிட்டர்",
+    "பிளாட் பேனல் டிஸ்ப்ளே மானிட்டர்"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Engineering & Tech; subject=Technology and Innovation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "_______ முதல் இந்திய நகரமாக மெட்ரோ ரயில் அமைப்பைப் பெற்றது.",
+   "options": [
+    "சென்னை",
+    "கொல்கத்தா",
+    "மும்பை",
+    "டெல்லி"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Engineering & Tech; subject=Transportation and Logistics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "கீழ்க்காணும் எந்த ஒன்று செங்கற்களின் இயந்திர பண்பாக இல்லை?",
+   "options": [
+    "மடிப்பு மாறிலி",
+    "உருவமைப்பு",
+    "இழுவை வலிமை",
+    "தீ எதிர்ப்பு"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Engineering & Tech; subject=Materials Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "அனுமதியற்ற பயனர்களால் தரவுத்தொகுப்பிற்கு அணுகலைத் தடுக்குவது எவ்வாறு குறிப்பிடப்படுகிறது:",
+   "options": [
+    "நேர்மை",
+    "உற்பத்தித்திறன்",
+    "பாதுகாப்பு",
+    "நம்பகத்தன்மை"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Engineering & Tech; subject=Information Technology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "கீழ்க்கண்ட கனிமங்களில் எது விரைவாக கெட்டியாகும் சிமெண்டில் 50% க்கும் மேற்பட்ட பங்கைக் கொண்டுள்ளது?",
+   "options": [
+    "C2S",
+    "C3S",
+    "C3A",
+    "C4AF"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Engineering & Tech; subject=Materials Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "சூரிய ஆற்றல் மேம்பாட்டிற்கான அதிக வாய்ப்பு உள்ள மாநிலம் எது?",
+   "options": [
+    "ஜார்கண்ட்",
+    "உத்தரப் பிரதேசம்",
+    "ராஜஸ்தான்",
+    "மத்தியப் பிரதேசம்"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Engineering & Tech; subject=Energy and Power"
+  },
+  {
+   "type": "mcq",
+   "questionText": "இந்தியாவில் சூரிய ஆற்றலால் இயக்கப்படும் முதல் விமான நிலையம் எது?",
+   "options": [
+    "சென்னை",
+    "கொச்சி",
+    "அகமதாபாத்",
+    "புது டெல்லி"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Engineering & Tech; subject=Energy and Power"
+  },
+  {
+   "type": "mcq",
+   "questionText": "இந்தியாவின் முதல் உயிரி எரிபொருள் விமானம் எந்த இடங்களுக்கு இடையே இயக்கப்பட்டது?",
+   "options": [
+    "தேஹ்ராடூன் முதல் டெல்லி",
+    "தேஹ்ராடூன் முதல் மும்பை",
+    "தேஹ்ராடூன் முதல் கொல்கத்தா",
+    "தேஹ்ராடூன் முதல் சென்னை"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Engineering & Tech; subject=Transportation and Logistics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "மீன் தகடு (fish plate) இரண்டு ரெயில்களை இணைக்க பயன்படும் இடம்:",
+   "options": [
+    "கூடுதலாக நீளவாக்கிலும் செங்குத்தாகவும்",
+    "சாய்ந்த நிலை மட்டும்",
+    "செங்குத்து நிலை மட்டும்",
+    "நீளவாக்கு நிலை மட்டும்"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Engineering & Tech; subject=Engineering"
+  },
+  {
+   "type": "mcq",
+   "questionText": "இந்தியாவின் முதல் அரை - அதிவேக ரயில் 'தேஜஸ்' ஓடும் இடம்:",
+   "options": [
+    "தாதார் மற்றும் காம்தே",
+    "தானே மற்றும் கோலாட்",
+    "மும்பை மற்றும் கர்மாலி",
+    "மும்பை மற்றும் புனே"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Engineering & Tech; subject=Transportation and Logistics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "கோல்டன் குவாட்ரிலாட்டரலின் கிழக்கு-மேற்கு பாதை எந்த மையங்களை (நோடுகளை) இணைக்கிறது?",
+   "options": [
+    "சில்சார் மற்றும் போர்பந்தர்",
+    "குவாஹட்டி மற்றும் அகமதாபாத்",
+    "கண்ட்லா மற்றும் டின்சுகியா",
+    "இடானகர் மற்றும் ஜாம்நகர்"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Engineering & Tech; subject=Transportation and Logistics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "சிப்பொலெட்டி தடுப்பில் வெளியேற்றத்திற்கான பிரான்சிஸ் சூத்திரம் என்ன?",
+   "options": [
+    "1.84 LH½",
+    "1.84 LH",
+    "1.84 LH3/2",
+    "1.84 LH5/2"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Engineering & Tech; subject=Engineering"
+  },
+  {
+   "type": "mcq",
+   "questionText": "டீசல் ரயில் என்ஜினின் ஹார்ஸ்பவர் வரம்பு _____ ஆகும்.",
+   "options": [
+    "100 – 500",
+    "1500 – 2500",
+    "3000 – 4500",
+    "4500 – 5000"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Engineering & Tech; subject=Transportation and Logistics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "அரைவினையியில் மின்கடத்தல் எதனால் ஏற்படுகிறது?",
+   "options": [
+    "மின்கணுக்கள் மட்டும்",
+    "வெற்றிடங்கள் மட்டும்",
+    "மின்கணுக்கள் மற்றும் வெற்றிடங்கள் இரண்டும்",
+    "மின்கணுக்கள் அல்லது வெற்றிடங்கள் இரண்டும் இல்லை"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Engineering & Tech; subject=Technology and Innovation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "எந்த இந்திய துறைமுக அறக்கட்டளை ஷ்யாமா பிரசாத் முகர்ஜி துறைமுக அறக்கட்டளையாக பெயர் மாற்றப்பட்டது?",
+   "options": [
+    "கொல்கத்தா துறைமுக அறக்கட்டளை",
+    "பரதீப் துறைமுக அறக்கட்டளை",
+    "ஜவஹர்லால் நேரு துறைமுக அறக்கட்டளை",
+    "விசாகப்பட்டினம் துறைமுக அறக்கட்டளை"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Engineering & Tech; subject=Transportation and Logistics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "தங்க்ஸ்டன் உருகும் புள்ளி ______.",
+   "options": [
+    "3,830 °C",
+    "3,308 °C",
+    "3,083 °C",
+    "3,380 °C"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Engineering & Tech; subject=Materials Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "கீழ்கண்ட எரிசக்தி மூலங்களில் எது வளிமண்டல மாசுபாட்டை ஏற்படுத்தாது?",
+   "options": [
+    "அணு சக்தி",
+    "சூரிய சக்தி",
+    "பெட்ரோலியம் சக்தி",
+    "நிலக்கரி சக்தி"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Engineering & Tech; subject=Energy and Power"
+  },
+  {
+   "type": "mcq",
+   "questionText": "மும்பையின் மடுங்கா ரயில் நிலையம் மத்திய ரயில்வேயில் சமீபத்தில் செய்திகளில் இடம்பெற்றது ஏன்?",
+   "options": [
+    "மிகவும் சுத்தமான ரயில் நிலையம்",
+    "முழுவதும் பெண்கள் பணியாளர்கள் கொண்ட முதல் ரயில் நிலையம்",
+    "மிகவும் நெரிசலான ரயில் நிலையம்",
+    "அதிக வருமானம் ஈட்டும் ரயில் நிலையம்"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Engineering & Tech; subject=Transportation and Logistics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "எந்த கனிமக் குழு இரும்பு சாராத உலோகங்களை பிரதிநிதித்துவப்படுத்துகிறது?",
+   "options": [
+    "நிக்கல், சிங்கு, செம்பு, அலுமினியம்",
+    "நிக்கல், அலுமினியம், இரும்புத் தாது, சிங்கு",
+    "செம்பு, பிக் இரும்பு, நிக்கல், எஃகு",
+    "நிக்கல், கார்பன் ஸ்டீல், அலுமினியம், சிங்கு"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Engineering & Tech; subject=Materials Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ஒரு 20 மெகாவாட் திறன் கொண்ட ஆலை ஆண்டுக்கு 7.35 × 10^6 கிலோவாட் மணி உற்பத்தி செய்து, ஆண்டுக்கு 2190 மணி நேரம் செயல்படுகிறது எனில், ஆலை பயன்பாட்டு காரகத்தை கண்டறிக.",
+   "options": [
+    "14.5%",
+    "16.7%",
+    "18.5%",
+    "25.5%"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Engineering & Tech; subject=Energy and Power"
+  },
+  {
+   "type": "mcq",
+   "questionText": "பின்வரும் அறிக்கைகளை பரிசீலிக்கவும்: பரிசோதனையின் பொது கோட்பாடுகள்: 1. பகுதியிலிருந்து முழுமையாக வேலை செய்வது 2. ஏற்கனவே நிறுவப்பட்ட மற்றும்/அல்லது அடையாளம் காணக்கூடிய குறைந்தது இரண்டு நிலையான குறிப்பு புள்ளிகளிலிருந்து அளவீடுகளால் புதிய நிலையைக் கண்டறிதல் மேலே உள்ள அறிக்கைகளில் எது சரியானது?",
+   "options": [
+    "1 மட்டும்",
+    "2 மட்டும்",
+    "1 மற்றும் 2 இரண்டும்",
+    "1 மற்றும் 2 இரண்டும் இல்லை"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Engineering & Tech; subject=Engineering"
+  },
+  {
+   "type": "mcq",
+   "questionText": "இந்தியாவில் எந்த அமைப்பின் விஞ்ஞானிகள் சமீபத்தில் எரிசக்தி பயன்படுத்தாமல் தண்ணீரில் இருந்து மின்சாரம் உற்பத்தி செய்தனர்?",
+   "options": [
+    "என்எல்பி, நியூ டெல்லி",
+    "ஐஐஎஸ்சி, பெங்களூரு",
+    "ஐஐஎஸ்இஆர், கொல்கத்தா",
+    "ஐஐடி, சென்னை"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "tamil",
+   "sourceRef": "MILU-1.5 Tamil validation; domain=Engineering & Tech; subject=Technology and Innovation"
+  }
+ ]
+}

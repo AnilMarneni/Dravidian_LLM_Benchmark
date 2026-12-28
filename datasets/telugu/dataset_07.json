@@ -1,0 +1,432 @@
+{
+ "name": "Telugu MILU — Science",
+ "description": "Real benchmark MCQ from AI4Bharat MILU-1.5 (Telugu, validation split), Science domain. Original question/options/answer unmodified.",
+ "language": "telugu",
+ "category": "science",
+ "difficulty": "medium",
+ "source": "AI4Bharat MILU-1.5 (validation split)",
+ "sourceUrl": "https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+ "license": "CC-BY-4.0",
+ "questions": [
+  {
+   "type": "mcq",
+   "questionText": "క్రింది వాటిలో ఏది స్వభావతః డిజిటల్ సిస్టమ్?",
+   "options": [
+    "PAM",
+    "PCM",
+    "PPM",
+    "PWM"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Science; subject=Computer Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "సాల్ట్‌పీటర్ అనేది ______ కు మరొక పేరు.",
+   "options": [
+    "పొటాషియం క్లోరైడ్",
+    "సోడియం క్లోరైడ్",
+    "పొటాషియం నైట్రేట్",
+    "సోడియం హైడ్రాక్సైడ్"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Science; subject=Chemistry"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఈ క్రింది జంతువులలో ఏవి ఇతర జంతువుల కంటే ఎక్కువ మెడ (సర్వైకల్) వెర్టిబ్రా కలిగి ఉంటాయి?",
+   "options": [
+    "సరీసృపాలు",
+    "జిరాఫీలు",
+    "ఎలుకలు",
+    "పక్షులు"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Science; subject=Biology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "చంద్రుడి ఉపరితలంపై ఒక బాలుడి బరువు 300 N. భూమి ఉపరితలంపై అదే బాలుడి బరువు ________ ఉంటుంది.",
+   "options": [
+    "50 N",
+    "300 N",
+    "5 N",
+    "1800 N"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Science; subject=Physics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "సౌర వ్యవస్థలో మార్పులను గమనించడానికి ఉపయోగించే పరికరం ఏమిటి:",
+   "options": [
+    "హబుల్ టెలిస్కోప్",
+    "ఎలక్ట్రాన్ టెలిస్కోప్",
+    "మైక్రోస్కోప్",
+    "రెండు 2 మరియు 3"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Science; subject=Astronomy and Astrophysics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ప్రయోగశాలల్లో సాధారణంగా ఉపయోగించే సూచిక ________.",
+   "options": [
+    "లిట్మస్",
+    "ఫీనాల్ఫ్తలీన్",
+    "యూనివర్సల్ సూచిక",
+    "మిథైల్ ఆరెంజ్"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Science; subject=Chemistry"
+  },
+  {
+   "type": "mcq",
+   "questionText": "భూమి ఉపరితలంపై పడే ఆకాశ పదార్థం ఏమని పిలుస్తారు?",
+   "options": [
+    "మీటియరైట్",
+    "షూటింగ్ స్టార్",
+    "యూఎఫ్ఓ",
+    "గెలాక్సీ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Science; subject=Astronomy and Astrophysics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "A, C, F, H, ?, M",
+   "options": [
+    "J",
+    "K",
+    "L",
+    "O"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Science; subject=Computer Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "పంక్చర్ అయిన ఫుట్‌బాల్ నుండి బయటకు వస్తున్న గాలి _____.",
+   "options": [
+    "ఎక్కువగా వేడెక్కుతుంది",
+    "చల్లబడుతుంది",
+    "అదే ఉష్ణోగ్రతలో ఉంటుంది",
+    "పరిసర గాలిలోని ఆర్ద్రతపై ఆధారపడి వేడెక్కవచ్చు లేదా చల్లబడవచ్చు"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Science; subject=Physics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "క్రింది ప్రశ్నలో, ఇచ్చిన ప్రత్యామ్నాయాల నుండి సంబంధిత అక్షరాలను ఎంచుకోండి. TIN : PKV : : MNT : ?",
+   "options": [
+    "FSB",
+    "VPO",
+    "HOA",
+    "CTS"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Science; subject=Logical Reasoning"
+  },
+  {
+   "type": "mcq",
+   "questionText": "అంతరతారక స్థలంలోని రసాయన పరీక్షలో ఏ స్పెక్ట్రోస్కోపీ ఉపయోగించబడుతుంది?",
+   "options": [
+    "మైక్రోవేవ్ స్పెక్ట్రోస్కోపీ",
+    "ఇన్‌ఫ్రారెడ్ (IR) స్పెక్ట్రోస్కోపీ",
+    "రామన్ స్పెక్ట్రోస్కోపీ",
+    "NMR స్పెక్ట్రోస్కోపీ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Science; subject=Chemistry"
+  },
+  {
+   "type": "mcq",
+   "questionText": "క్రింది వాటిలో ఏది ఉపరితల ఘటనం?",
+   "options": [
+    "మరిగించడం",
+    "కరుగడం",
+    "ఆవిరి కావడం",
+    "గడ్డకట్టడం"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Science; subject=Chemistry"
+  },
+  {
+   "type": "mcq",
+   "questionText": "21వ శతాబ్దంలోని అత్యంత దీర్ఘమైన సూర్యగ్రహణం ఎప్పుడు జరిగింది?",
+   "options": [
+    "జూలై 29, 2009",
+    "జూలై 18, 2009",
+    "జూలై 22, 2009",
+    "జూన్ 22, 2009"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Science; subject=Astronomy and Astrophysics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "అల్ట్రా హై ఫ్రీక్వెన్సీ (UHF) పరిధి తరంగాలు సాధారణంగా ఏ విధంగా వ్యాప్తి చెందుతాయి?",
+   "options": [
+    "గ్రౌండ్ తరంగాలు",
+    "ఆకాశ తరంగాలు",
+    "స్పేస్ తరంగాలు",
+    "సర్ఫేస్ తరంగాలు"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Science; subject=Physics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఎలక్ట్రోస్టాటిక్ ప్రీసిపిటేటర్‌లో ఎలక్ట్రోడ్ వైర్లు అనేక వేల వోల్ట్ల వద్ద ఉంచబడతాయి, ఇది ఎలక్ట్రాన్లను విడుదల చేయడానికి క్రింది వాటిలో ఏదిని ఉత్పత్తి చేస్తుంది?",
+   "options": [
+    "ఒక జ్వాల",
+    "ఒక విద్యుత్ క్షేత్రం",
+    "ఒక కరోన",
+    "ఎలక్ట్రోమాగ్నెటిక్ తరంగాలు"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Science; subject=Physics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఇవన్నీ మొక్కల మరియు ఆరోగ్యానికి అవసరమైన సూక్ష్మ పోషకాలు కాదు?",
+   "options": [
+    "మాంగనీస్",
+    "ఐయోడిన్",
+    "బోరాన్",
+    "జింక్"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Science; subject=Biology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "కోపర్నికస్ సిద్ధాంతాన్ని ఎవరు మెరుగుపరిచారు?",
+   "options": [
+    "జాన్ కేప్లర్",
+    "టిటియన్",
+    "మైఖేల్ ఏంజెలో",
+    "జాకట్ నుఫెర్"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Science; subject=Astronomy and Astrophysics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఒక స్థితిస్థాపక ఢీకొనడం సమయంలో, క్రింది వాటిలో ఏ పరిమాణాలు నిల్వ ఉంటాయి?",
+   "options": [
+    "కేవలం కైనేటిక్ శక్తి",
+    "కేవలం భ్రమణం",
+    "కేవలం వేగం",
+    "1 మరియు 2 రెండూ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Science; subject=Physics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "నూనె యొక్క నిర్దిష్ట గరవం 0.7 అయితే, దాని సాంద్రత kg/m3 లో ______ ఉంటుంది",
+   "options": [
+    "70",
+    "700",
+    "7",
+    "7000"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Science; subject=Physics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఒక మువింగ్-కాయిల్ ఆమిటర్‌కు 0.2 × 10^-6 Nm/డిగ్రీ నియంత్రణ స్థిరాంకం ఇచ్చే స్ప్రింగ్ ఉంది. సాధనంపై వ్యత్యాస టార్క్ 24 × 10^-6 Nm అయితే, సూచిక యొక్క కోణీయ వ్యత్యాసాన్ని కనుగొనండి.",
+   "options": [
+    "120°",
+    "40°",
+    "90°",
+    "100°"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Science; subject=Physics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "జూలై 2019లో, జపాన్ అంతరిక్ష సంస్థ యొక్క ఒక అంతరిక్ష నౌక ఒక గ్రహశకలంపై దిగింది. ఆ గ్రహశకలం పేరు ఏమిటి?",
+   "options": [
+    "ర్యుగూ",
+    "అపోఫిస్",
+    "బెన్ను",
+    "సిరీస్"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Science; subject=Physics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఒక నిర్దిష్ట కోడ్ భాషలో, MUSICAL ను NATODEM గా మరియు CREATE ను DSIEUI గా వ్రాయబడుతుంది. ఆ భాషలో STEROID ను ఎలా వ్రాయబడుతుంది?",
+   "options": [
+    "TRISAOE",
+    "TUFSNOE",
+    "TUIQIOE",
+    "TUISUOE"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Science; subject=Computer Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "కుక్కలలో పునరుత్పత్తి సమయంలో చక్రాకార మార్పులు ఏమని పిలుస్తారు?",
+   "options": [
+    "అలింగ చక్రం",
+    "ఈస్ట్రస్ చక్రం",
+    "లైంగిక చక్రం",
+    "మాసిక చక్రం"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Science; subject=Biology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఏ కణాంగం గొట్టం ఆకారంలో ఉంటుంది మరియు రైబోసోమ్స్ లేవు మరియు కొవ్వులు మరియు స్టెరాయిడ్ హార్మోన్ల ఉత్పత్తి మరియు జీవక్రియతో సంబంధం కలిగి ఉంటుంది?",
+   "options": [
+    "లైసోసోమ్",
+    "స్మూత్ ఎండోప్లాస్మిక్ రెటిక్యులమ్",
+    "వాక్యూల్స్",
+    "సైటోసోల్"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Science; subject=Biology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "కంప్యూటర్ పరిభాషలో, VIRUS అంటే ఏమిటి?",
+   "options": [
+    "వైటల్ ఇన్ఫర్మేషన్ రిసోర్స్ అండర్ సీజ్",
+    "వైటల్ ఇన్ఫర్మేషన్ రిసోర్స్ అల్ట్రా స్కాన్",
+    "వైటల్ ఇన్ఫర్మేషన్ రిసోర్స్ అండర్ స్కాన్",
+    "వైటల్ ఇంటెలిజెంట్ రికార్డ్స్ అండర్ సీజ్"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Science; subject=Computer Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "శరీరంలో అతిపెద్ద సీరస్ మెంబ్రేన్ ఏది?",
+   "options": [
+    "పెరిటోనియం",
+    "మ్యూకోసా",
+    "సీరోసా",
+    "సబ్‌మ్యూకోసా"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Science; subject=Biology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "సౌర వ్యవస్థలో క్రింది వాటిలో ఏది జోవియన్ గ్రహం (వాయువు గ్రహం) కాదు?",
+   "options": [
+    "జూపిటర్",
+    "శని",
+    "శుక్రుడు",
+    "నెప్చ్యూన్"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Science; subject=Astronomy and Astrophysics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "క్రింది మూలకాలలో ఏది మెండలీవ్ యొక్క పీరియాడిక్ పట్టికలో స్థిరమైన స్థానం పొందలేకపోయింది?",
+   "options": [
+    "సల్ఫర్",
+    "హైడ్రోజన్",
+    "నైట్రోజన్",
+    "ఆక్సిజన్"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Science; subject=Chemistry"
+  },
+  {
+   "type": "mcq",
+   "questionText": "సూర్యునిలో ప్రధానంగా ఉన్న వాయువులు ఏమిటి?",
+   "options": [
+    "హైడ్రోజన్ మరియు హీలియం",
+    "హైడ్రోజన్ మరియు ఆర్గాన్",
+    "ఆర్గాన్ మరియు హీలియం",
+    "హైడ్రోజన్ మరియు కార్బన్ డయాక్సైడ్"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Science; subject=Astronomy and Astrophysics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "లీడ్ ఆమ్ల బ్యాటరీని ఛార్జ్ చేస్తున్నప్పుడు దాని ఎలక్ట్రోలైట్ యొక్క నిర్దిష్ట గురుత్వాకర్షణకు ఏమి జరుగుతుంది?",
+   "options": [
+    "ఇది పెరుగుతుంది",
+    "అదే విధంగా ఉంటుంది",
+    "ఇది ఆవిరవుతుంది",
+    "ఇది తగ్గుతుంది"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Science; subject=Chemistry"
+  }
+ ]
+}

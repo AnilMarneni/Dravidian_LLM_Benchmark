@@ -1,0 +1,432 @@
+{
+ "name": "Malayalam MILU — Engineering & Tech",
+ "description": "Real benchmark MCQ from AI4Bharat MILU-1.5 (Malayalam, validation split), Engineering & Tech domain. Original question/options/answer unmodified.",
+ "language": "malayalam",
+ "category": "engineering-tech",
+ "difficulty": "medium",
+ "source": "AI4Bharat MILU-1.5 (validation split)",
+ "sourceUrl": "https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+ "license": "CC-BY-4.0",
+ "questions": [
+  {
+   "type": "mcq",
+   "questionText": "______ ലോഹം neither malleable nor ductile ആണ്.",
+   "options": [
+    "പ്ലാറ്റിനം",
+    "അലുമിനിയം",
+    "സിങ്ക്",
+    "ചുവര്"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Engineering & Tech; subject=Materials Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഇടപാട് ത്രൂപ്പുട്ട് എന്നത്:",
+   "options": [
+    "ഒരു ഇടപാട് സമർപ്പിക്കുകയും അതിന്റെ മറുപടി ലഭിക്കുകയും ചെയ്യുന്ന സമയത്തിനിടയിലെ വ്യത്യാസം.",
+    "ഒരു സെക്കൻഡിൽ പ്രോസസ്സ് ചെയ്യുന്ന ഇടപാടുകളുടെ ശരാശരി എണ്ണം.",
+    "ഒരു ഇടപാട് ഉപയോഗിക്കുന്ന വിഭവങ്ങളുടെ എണ്ണം.",
+    "ഇവയിൽ ഒന്നുമല്ല"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Engineering & Tech; subject=Information Technology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "അന്താരാഷ്ട്ര സമുദ്ര ഗതാഗത സംഘടന (IMO) അടുത്തിടെ ഇന്ത്യൻ പ്രാദേശിക നാവിഗേഷൻ സാറ്റലൈറ്റ് സിസ്റ്റം (IIRNSS) നെ ലോകവ്യാപക റേഡിയോ നാവിഗേഷൻ സിസ്റ്റത്തിന്റെ (WWRNS) ഭാഗമായി അംഗീകരിച്ചു. താഴെ പറയുന്നവയിൽ ശരിയായ പ്രസ്താവന(കൾ) തിരഞ്ഞെടുക്കുക: 1. IMO അംഗീകരിച്ച സ്വതന്ത്ര നാവിഗേഷൻ സാറ്റലൈറ്റ് സിസ്റ്റം ഉള്ള ലോകത്തിലെ നാലാമത്തെ രാജ്യമാകുകയാണ് ഇന്ത്യ. 2. IRNSS സ്റ്റാൻഡേർഡ് പോസിഷനിംഗ് സർവീസ് (SPS) ഉം നിയന്ത്രിത സേവനം (RS) ഉം നൽകുന്നു. 3. GLONASS, GPS എന്നിവ പോലെ IRNSS ഒരു ആഗോള നാവിഗേഷൻ സിസ്റ്റമാണ്.",
+   "options": [
+    "ഒന്നേ 1",
+    "ഒന്നും 1 ഉം 2 ഉം",
+    "ഒന്നും 2 ഉം 3 ഉം",
+    "ഒന്നും 1, 2, 3 ഉം"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Engineering & Tech; subject=Technology and Innovation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "താഴെ പറയുന്നവയിൽ, ഏതിനാണ് ഏറ്റവും ഉയർന്ന കാലോരിഫിക് മൂല്യം?",
+   "options": [
+    "ബയോഗ്യാസ്",
+    "ഹൈഡ്രജൻ",
+    "മീഥേൻ",
+    "എൽ.പി.ജി"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Engineering & Tech; subject=Energy and Power"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഒരു ഡി.സി സീരീസ് മോട്ടോർ ലോഡ് ഇല്ലാതെ പ്രവർത്തിക്കുമ്പോൾ:",
+   "options": [
+    "മോട്ടോർ വേഗം വളരെ കുറഞ്ഞതാണ്",
+    "മോട്ടോർ വേഗം വളരെ കൂടുതലാണ്",
+    "മോട്ടോർ പ്രവർത്തിക്കില്ല",
+    "മോട്ടോർ റേറ്റഡ് വേഗത്തിൽ പ്രവർത്തിക്കുന്നു"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Engineering & Tech; subject=Engineering"
+  },
+  {
+   "type": "mcq",
+   "questionText": "മുംബൈയും അഹമ്മദാബാദും തമ്മിൽ ഹൈസ്പീഡ് റെയിൽ ലിങ്ക് സ്ഥാപിക്കാൻ ഇന്ത്യ ഏത് രാജ്യവുമായി സഹകരിക്കുന്നു?",
+   "options": [
+    "ജർമ്മനി",
+    "ചൈന",
+    "ജപ്പാൻ",
+    "ബ്രിട്ടൻ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Engineering & Tech; subject=Transportation and Logistics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "പുനരുപയോഗ ഊർജ്ജം എവിടെ നിന്നാണ് ഉൽപ്പാദിപ്പിക്കുന്നത്?",
+   "options": [
+    "സ്വാഭാവിക വിഭവങ്ങൾ",
+    "മനുഷ്യനിർമ്മിത വിഭവങ്ങൾ",
+    "സ്വാഭാവികവും മനുഷ്യനിർമ്മിതവും ആയ വിഭവങ്ങൾ",
+    "മുകളിൽ പറയുന്നവ ഒന്നുമല്ല"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Engineering & Tech; subject=Energy and Power"
+  },
+  {
+   "type": "mcq",
+   "questionText": "_______ മിനുസമുള്ള ഗ്ലാസ് അല്ലെങ്കിൽ പ്ലാസ്റ്റിക് നൂലുകൾ ആണ്, ഡാറ്റാ ട്രാൻസ്മിഷൻ മീഡിയമായി ഉപയോഗിക്കുന്നത്.",
+   "options": [
+    "ട്വിസ്റ്റഡ് പേയർ വയർ",
+    "ഓപ്റ്റിക്കൽ ഫൈബർ",
+    "കാപ്പർ വയർ",
+    "കോആക്സിയൽ കേബിൾ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Engineering & Tech; subject=Information Technology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "അലുമിനിയം ഷീറ്റുകൾ റിവറ്റ് ചെയ്യുന്നതിനായി, റിവറ്റിന്റെ മെറ്റീരിയൽ _____ ആയിരിക്കണം.",
+   "options": [
+    "ചുവപ്പ്",
+    "പിത്തള",
+    "വ്രോട്ട് ഇരുമ്പ്",
+    "അലുമിനിയം"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Engineering & Tech; subject=Materials Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "സിലിക്കൺ ഡയോഡിന്റെ ഫോർവേഡ് ബയാസിൽ ബാരിയർ പൊട്ടൻഷ്യൽ എത്രയാണ്?",
+   "options": [
+    "0.5 വോൾട്ട്",
+    "0.3 വോൾട്ട്",
+    "0.7 വോൾട്ട്",
+    "1.1 വോൾട്ട്"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Engineering & Tech; subject=Technology and Innovation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "കിഴക്കോട്ട് നോക്കി നിൽക്കുന്ന മിസ്റ്റർ Z ഇടത്തേക്ക് തിരിഞ്ഞ് 5 കിലോമീറ്റർ നടന്ന് A പോയിന്റിൽ എത്തുന്നു. തുടർന്ന്, അവൻ വീണ്ടും ഇടത്തേക്ക് തിരിഞ്ഞ് 4 കിലോമീറ്റർ നടന്ന് B പോയിന്റിൽ എത്തുന്നു. അതിനുശേഷം അവൻ വലത്തേക്ക് തിരിഞ്ഞ് 3 കിലോമീറ്റർ യാത്ര ചെയ്ത് C പോയിന്റിൽ എത്തുന്നു. വീണ്ടും വലത്തേക്ക് തിരിഞ്ഞ് 10 കിലോമീറ്റർ യാത്ര ചെയ്ത് D പോയിന്റിൽ എത്തുന്നു. മിസ്റ്റർ Z തന്റെ ആരംഭസ്ഥാനം മുതൽ ഏത് ദിശയിലാണ്?",
+   "options": [
+    "പടിഞ്ഞാറ്",
+    "വടക്കുപടിഞ്ഞാറ്",
+    "വടക്ക്",
+    "വടക്കുകിഴക്ക്"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Engineering & Tech; subject=Transportation and Logistics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "MS-Word-ൽ, നിങ്ങളുടെ ടെക്സ്റ്റിലെ ഒരു വാക്കിന്റെ അർത്ഥം അവസാന പേജിന്റെ അടിയിൽ പ്രദർശിപ്പിക്കാൻ നിങ്ങൾ ആഗ്രഹിക്കുന്നുവെങ്കിൽ, ഏത് ഫീച്ചർ നിങ്ങളെ സഹായിക്കും?",
+   "options": [
+    "എൻഡ്നോട്ട്",
+    "ഫൂട്ട്നോട്ട്",
+    "ബോട്ടംനോട്ട്",
+    "ഫൂട്ടർനോട്ട്"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Engineering & Tech; subject=Technology and Innovation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "സോളാർ സെല്ലുകൾ പ്രവർത്തിക്കുന്നത് ഏത് സിദ്ധാന്തത്തിന്റെ അടിസ്ഥാനത്തിലാണ്?",
+   "options": [
+    "ഫോട്ടോവോൾട്ടായിക് ഇഫക്റ്റ്",
+    "ഫോട്ടോഇലക്ട്രിക് ഇഫക്റ്റ്",
+    "ഫോട്ടോ കണ്ടക്റ്റീവ് ഇഫക്റ്റ്",
+    "ഫോട്ടോസിന്തസിസ്"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Engineering & Tech; subject=Energy and Power"
+  },
+  {
+   "type": "mcq",
+   "questionText": "താഴെ പറയുന്ന ഊർജ്ജ സ്രോതസ്സുകളിൽ ഏതാണ് അന്തരീക്ഷ മലിനീകരണം ഉണ്ടാക്കാത്തത്?",
+   "options": [
+    "ആണവ ഊർജ്ജം",
+    "സൗര ഊർജ്ജം",
+    "പെട്രോളിയം ഊർജ്ജം",
+    "കൽക്കരി ഊർജ്ജം"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Engineering & Tech; subject=Energy and Power"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഡാറ്റാ നൽകുന്ന എക്സൽ സ്പ്രെഡ്‌ഷീറ്റിന്റെ അടിസ്ഥാന ഘടകങ്ങളെ എന്താണ് വിളിക്കുന്നത്?",
+   "options": [
+    "ടാബ്",
+    "ബോക്സ്",
+    "സെൽ",
+    "ഇവയിലേതുമല്ല"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Engineering & Tech; subject=Information Technology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഒരു ട്രാൻസ്ഫർ മെഷീൻ,",
+   "options": [
+    "ഫീഡ് സ്റ്റേഷനിൽ നിന്ന് ഔട്ട്പുട്ട് സ്റ്റേഷനിലേക്ക് വർക്ക്‌പീസ് മാറ്റുന്ന ജോലി ചെയ്യുന്ന ഒരു സ്വയമേവ പ്രവർത്തിക്കുന്ന മെഷീൻ ആണ്",
+    "വർക്ക്പീസ്, ഫിക്സ്ചർ എന്നിവ ഒരു സ്റ്റേഷനിൽ നിന്ന് മറ്റൊരു സ്റ്റേഷനിലേക്ക് മാറ്റുകയും അതേസമയം അതിൽ പല പ്രവർത്തനങ്ങളും നടത്തുകയും ചെയ്യുന്ന ഒരു സ്വയമേവ പ്രവർത്തിക്കുന്ന മെഷീൻ ആണ്",
+    "സംഖ്യാപരമായി നിയന്ത്രിക്കുന്ന സാങ്കേതിക വിദ്യകളിലൂടെ മെക്കാനിക്കൽ ചലനങ്ങൾ മാറ്റുന്നതിനുള്ള ഒരു ഉപകരണം ആണ്",
+    "ജോബ് ടേബിളും അതിനെ സ്വയമേവ നിയന്ത്രിക്കുന്ന മെഷീനും തമ്മിലുള്ള ഏകോപന മെഷീൻ ആണ്"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Engineering & Tech; subject=Technology and Innovation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "1951-ൽ, ആദ്യമായി, ______ ഇലക്ട്രോ-ന്യൂമാറ്റിക് ബ്രേക്ക് സിസ്റ്റം ഉള്ള EMU സ്റ്റോക്ക് മുംബൈയിൽ അവതരിപ്പിച്ചു.",
+   "options": [
+    "11 അടി വീതിയുള്ള",
+    "10 അടി വീതിയുള്ള",
+    "13 അടി വീതിയുള്ള",
+    "12 അടി വീതിയുള്ള"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Engineering & Tech; subject=Transportation and Logistics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "അനധികൃത ഉപയോക്താക്കൾ ഡാറ്റാബേസിലേക്ക് പ്രവേശിക്കുന്നത് തടയുന്നത് എന്താണ് വിളിക്കപ്പെടുന്നത്:",
+   "options": [
+    "അഖണ്ഡത",
+    "ഉൽപ്പാദനക്ഷമത",
+    "സുരക്ഷ",
+    "വിശ്വാസ്യത"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Engineering & Tech; subject=Information Technology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഒരു പ്രത്യേക റെക്കോർഡ് ആക്സസ് ചെയ്യാൻ ഉപയോഗിക്കുന്ന ഫീൽഡിനെ എന്താണ് വിളിക്കുന്നത്:",
+   "options": [
+    "കീ",
+    "ആട്രിബ്യൂട്ട്",
+    "ഡൊമെയ്ൻ",
+    "ഇവയിലൊന്നുമല്ല"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Engineering & Tech; subject=Information Technology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "കമ്പ്യൂട്ടർ ഉപയോക്താവിന്റെ അറിവില്ലാതെ അനാവശ്യ സോഫ്റ്റ്വെയർ ഇൻസ്റ്റാൾ ചെയ്ത് ഇന്റർനെറ്റ് ഉപയോഗ ഡാറ്റയും മറ്റ് സെൻസിറ്റീവ് വിവരങ്ങളും മോഷ്ടിക്കുന്നതിനെ എന്താണ് വിളിക്കുന്നത്-",
+   "options": [
+    "റാൻസംവെയർ",
+    "സ്പൈവെയർ",
+    "ട്രോജൻ",
+    "കീ ലോഗർ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Engineering & Tech; subject=Information Technology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "K-FON എന്ന പേരിലുള്ള പദ്ധതിയുടെ ഭാഗമായി സ്വന്തം ഇന്റർനെറ്റ് സേവനം ആരംഭിക്കുന്നതായി പ്രഖ്യാപിച്ച സംസ്ഥാനങ്ങളിൽ ഏതാണ്?",
+   "options": [
+    "ഗോവ",
+    "കേരളം",
+    "ഗുജറാത്ത്",
+    "കർണാടക"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Engineering & Tech; subject=Information Technology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഇന്ത്യയിലെ ആദ്യത്തെ ബയോ-ഫ്യുവൽ ഫ്ലൈറ്റ് പ്രവർത്തിച്ച റൂട്ടുകൾ ഏതാണ്?",
+   "options": [
+    "ദെഹ്രാദൂൺ മുതൽ ഡൽഹി വരെ",
+    "ദെഹ്രാദൂൺ മുതൽ മുംബൈ വരെ",
+    "ദെഹ്രാദൂൺ മുതൽ കൊൽക്കത്ത വരെ",
+    "ദെഹ്രാദൂൺ മുതൽ ചെന്നൈ വരെ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Engineering & Tech; subject=Transportation and Logistics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ബാബിറ്റ് എന്നത് ഒരു അലോയ് ആണ്, അതിൽ അടങ്ങിയിരിക്കുന്നവയാണ്",
+   "options": [
+    "Sn, Cu, Sb, Pb",
+    "Sn, Cu",
+    "Sn, Cu, Pb",
+    "Sn, Cu, Sb"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Engineering & Tech; subject=Materials Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "സൗരോർജ്ജം എന്താണ്:",
+   "options": [
+    "പരമ്പരാഗത ഊർജ്ജ സ്രോതസ്സ്",
+    "അപരമ്പരാഗത ഊർജ്ജ സ്രോതസ്സ്",
+    "അപുനരാവർത്തനീയ ഊർജ്ജ സ്രോതസ്സ്",
+    "ക്ഷയിക്കാവുന്ന ഊർജ്ജ സ്രോതസ്സ്"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Engineering & Tech; subject=Energy and Power"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഇന്ത്യയിലെ ആദ്യ സെമി - ഹൈ സ്പീഡ് ട്രെയിൻ 'തേജസ്' ഓടുന്നത് എവിടെയ്ക്കാണ്?",
+   "options": [
+    "ദാദർ - കംഥെ",
+    "താനെ - കോലാദ്",
+    "മുംബൈ - കർമാലി",
+    "മുംബൈ - പൂനെ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Engineering & Tech; subject=Transportation and Logistics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ഒരു ഫിഷ് പ്ലേറ്റിന്റെ പ്രവർത്തനം രണ്ട് റെയിലുകളെ ഒന്നിച്ച് പിടിച്ചിരുത്തുന്നതാണ്:",
+   "options": [
+    "തിരശ്ചീനവും ലംബവുമായ സമതലങ്ങളിൽ",
+    "ചായ്വുള്ള സമതലത്തിൽ മാത്രം",
+    "ലംബ സമതലത്തിൽ മാത്രം",
+    "തിരശ്ചീന സമതലത്തിൽ മാത്രം"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Engineering & Tech; subject=Engineering"
+  },
+  {
+   "type": "mcq",
+   "questionText": "സാധാരണയായി ഇമെയിൽ വിലാസം ഏത് രൂപത്തിലാണ്?",
+   "options": [
+    "ലോവർ കേസ്",
+    "അപ്പർ കേസ്",
+    "പ്രോപ്പർ കേസ്",
+    "ഇവയെല്ലാം"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Engineering & Tech; subject=Information Technology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "20 മെഗാവാട്ട് സ്ഥാപിത ശേഷിയുള്ള ഒരു പ്ലാന്റ് പ്രതിവർഷം 7.35 × 10^6 kWh ഉൽപാദനം നടത്തുകയും ഒരു വർഷത്തിൽ 2190 മണിക്കൂർ പ്രവർത്തിക്കുകയും ചെയ്യുന്നു. പ്ലാന്റ് ഉപയോഗ ഘടകം കണ്ടെത്തുക.",
+   "options": [
+    "14.5%",
+    "16.7%",
+    "18.5%",
+    "25.5%"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Engineering & Tech; subject=Energy and Power"
+  },
+  {
+   "type": "mcq",
+   "questionText": "താഴെ പറയുന്നവയിൽ ഏതാണ് ഡോക്യുമെന്റ് പ്രോസസ്സിംഗ് സോഫ്റ്റ്വെയർ അല്ലാത്തത്?",
+   "options": [
+    "മൈക്രോസോഫ്റ്റ് വേഡ്",
+    "നോട്ട്പാഡ്",
+    "വേഡ്‌പാഡ്",
+    "ഓപ്പൺ ഓഫീസ് ഇംപ്രസ്"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Engineering & Tech; subject=Technology and Innovation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "താഴെ പറയുന്നവയിൽ ഏതാണ് ശരിയായ പ്രസ്താവന?",
+   "options": [
+    "നാനോയർ -120 ഡിബി വരെ കുറഞ്ഞ ശബ്ദനിലകൾ കണ്ടെത്താൻ കഴിയും",
+    "നാനോയർ -60 ഡിബി വരെ കുറഞ്ഞ ശബ്ദം കണ്ടെത്താൻ കഴിയും",
+    "നാനോയർ ഒരു സിലിക്ക നാനോ കണികയാൽ നിർമ്മിതമാണ്",
+    "നാനോയർ ഒരു വെള്ളി നാനോ കണികയാൽ നിർമ്മിതമാണ്"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "malayalam",
+   "sourceRef": "MILU-1.5 Malayalam validation; domain=Engineering & Tech; subject=Technology and Innovation"
+  }
+ ]
+}

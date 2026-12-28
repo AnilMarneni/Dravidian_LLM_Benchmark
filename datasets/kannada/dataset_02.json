@@ -1,0 +1,432 @@
+{
+ "name": "Kannada MILU — Business Studies",
+ "description": "Real benchmark MCQ from AI4Bharat MILU-1.5 (Kannada, validation split), Business Studies domain. Original question/options/answer unmodified.",
+ "language": "kannada",
+ "category": "business-studies",
+ "difficulty": "medium",
+ "source": "AI4Bharat MILU-1.5 (validation split)",
+ "sourceUrl": "https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+ "license": "CC-BY-4.0",
+ "questions": [
+  {
+   "type": "mcq",
+   "questionText": "ಕಳೆದವುಗಳಲ್ಲಿ ಯಾವ ಕೈಗಾರಿಕಾ ಸಂಬಂಧಗಳ ದೃಷ್ಟಿಕೋನವು ಎರಡೂ ಪಕ್ಷಗಳು ಆರ್ಥಿಕ (ವೇತನ ಮತ್ತು ಲಾಭ) ಮತ್ತು ರಾಜಕೀಯ (ನಿಯಂತ್ರಣ) ಶಕ್ತಿಯನ್ನು ಬಳಸಲು ಪ್ರಯತ್ನಿಸುತ್ತವೆ (ಮತ್ತು ಅವಕಾಶ ಹೊಂದಿವೆ) ಎಂಬ ಊಹೆಯನ್ನು ಆಧರಿಸಿದೆ?",
+   "options": [
+    "ಬಹುಮುಖ ದೃಷ್ಟಿಕೋನ",
+    "ಏಕಮತ ದೃಷ್ಟಿಕೋನ",
+    "ಮೂಲಭೂತ ದೃಷ್ಟಿಕೋನ",
+    "ಟ್ರಸ್ಟೀಶಿಪ್ ದೃಷ್ಟಿಕೋನ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Business Studies; subject=Business and Management"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ನಿರ್ಣಯ ತೆಗೆದುಕೊಳ್ಳುವ ಉದ್ದೇಶ ಏನು?",
+   "options": [
+    "ಸರಿಯಾದ ಆಯ್ಕೆಯನ್ನು ಮಾಡುವುದು",
+    "ಅತ್ಯುತ್ತಮ ಆಯ್ಕೆಯನ್ನು ಮಾಡುವುದು",
+    "ಜೊಖುಪೂರ್ಣ ಆಯ್ಕೆಯನ್ನು ಮಾಡುವುದು",
+    "ಬಲಪಡಿಸಿದ ಆಯ್ಕೆಯನ್ನು ಮಾಡುವುದು"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Business Studies; subject=Business and Management"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ನಿರ್ಣಯ ತೆಗೆದುಕೊಳ್ಳುವಿಕೆಗೆ ಸಂಬಂಧಿಸಿದ ಸಮಸ್ಯೆಗಳು ಯಾವುವು:",
+   "options": [
+    "ಭಯ",
+    "ಭಯ ಮತ್ತು ನಿರೀಕ್ಷೆಗಳು",
+    "ಭಯ ಮತ್ತು ತಪ್ಪು ನಿರೀಕ್ಷೆಗಳು",
+    "ಮೇಲಿನವುಗಳಲ್ಲಿ ಯಾವುದೂ ಅಲ್ಲ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Business Studies; subject=Business and Management"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಭಾರತೀಯ ಬ್ಯಾಂಕ್ ಯಾವ ವರ್ಷದಲ್ಲಿ ಸ್ಥಾಪಿತವಾಯಿತು?",
+   "options": [
+    "1955",
+    "1949",
+    "1956",
+    "1906"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Business Studies; subject=Finance and Investment"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಲೈನ್ ಮ್ಯಾನೇಜರ್‌ಗಳ ಮಾನವ ಸಂಪತ್ತು ನಿರ್ವಹಣೆಯ ಜವಾಬ್ದಾರಿಯಾಗಿದೆ?",
+   "options": [
+    "ಹುದ್ದೆಗೇರಿಸಬಹುದಾದ ಉದ್ಯೋಗಿಗಳನ್ನು ತೋರಿಸುವ ಸಿಬ್ಬಂದಿ ಯೋಜನೆಗಳನ್ನು ಅಭಿವೃದ್ಧಿಪಡಿಸಿ",
+    "ತರಬೇತಿ ಸಾಮಗ್ರಿಗಳನ್ನು ಮತ್ತು ಪರಿಚಯದ ದಾಖಲೆಗಳು ಮತ್ತು ರೂಪರೇಖೆಗಳನ್ನು ತಯಾರಿಸಿ",
+    "ಉದ್ಯೋಗ ವಿಶ್ಲೇಷಕರಿಗೆ ಸಹಾಯ ಮಾಡಿ, ಪ್ರಶ್ನೆಯಲ್ಲಿರುವ ಉದ್ಯೋಗದ ನಿರ್ದಿಷ್ಟ ಕರ್ತವ್ಯಗಳು ಮತ್ತು ಜವಾಬ್ದಾರಿಗಳನ್ನು ಪಟ್ಟಿ ಮಾಡಿ",
+    "ಪ್ರತೀ ಉದ್ಯೋಗದ ಸಂಬಂಧಿತ ಮೌಲ್ಯವನ್ನು ನಿರ್ಧರಿಸಲು ಉದ್ದೇಶಿತ ಉದ್ಯೋಗ ಮೌಲ್ಯಮಾಪನ ವಿಧಾನಗಳನ್ನು ನಡೆಸಿ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Business Studies; subject=Business and Management"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಕಾಂಜೀವರಂ ಸೀರೆಗಳ ಬೇಡಿಕೆ ವಕ್ರವು D = 73000 - 17P ಮತ್ತು ಪೂರೈಕೆ ವಕ್ರವು S = 28000 + 8P ಆಗಿದ್ದರೆ, ಸಮತೋಲನ ಬೆಲೆ (ರೂಪಾಯಿಗಳಲ್ಲಿ) ಎಷ್ಟು?",
+   "options": [
+    "2000",
+    "2200",
+    "1800",
+    "2400"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Business Studies; subject=Economics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "3 ವರ್ಷಗಳಿಗೆ ವರ್ಷಕ್ಕೆ 16(2/3)% ದರದಲ್ಲಿ ಒಂದು ನಿರ್ದಿಷ್ಟ ಮೊತ್ತದ ಮೇಲೆ ಸಂಯೋಜಿತ ಬಡ್ಡಿ ರೂ. 12,700 ಆಗಿದೆ. ಅದೇ ಮೊತ್ತದ ಮೇಲೆ, ಅದೇ ಬಡ್ಡಿದರದಲ್ಲಿ ಮತ್ತು ಅದೇ ಅವಧಿಗೆ ಸರಳ ಬಡ್ಡಿ ಎಷ್ಟು?",
+   "options": [
+    "ರೂ. 9,600",
+    "ರೂ. 10,800",
+    "ರೂ. 12,000",
+    "ರೂ. 10,200"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Business Studies; subject=Finance and Investment"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಆರ್ಥಿಕ ಒಳಗೊಳ್ಳುವಿಕೆ ಎಂದರೆ RBI ಪ್ರಕಾರ,",
+   "options": [
+    "ಹೊಸವಾಗಿ ಒಳಗೊಂಡ ಗ್ರಾಹಕರಿಗೆ ಹೆಚ್ಚಿನ ಗ್ರಾಹಕ ರಕ್ಷಣೆ.",
+    "ಸುಲಭವಾಗಿ ಪ್ರವೇಶಿಸಬಹುದಾದ ಮತ್ತು ವೇಗವಾದ ದೂರು ಪರಿಹಾರ ಪ್ರಕ್ರಿಯೆ.",
+    "ಆರ್ಥಿಕ ಸಾಕ್ಷರತೆ ಬಗ್ಗೆ ವಿಸ್ತೃತ ಪ್ರಯತ್ನಗಳು.",
+    "ಮೇಲಿನ ಎಲ್ಲಾ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Business Studies; subject=Finance and Investment"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಆರ್‌ಬಿಐಯ ನೋಟು ಬಿಡುಗಡೆ ವಿಭಾಗವು ಯಾವಾಗಲೂ ಕನಿಷ್ಠ ಎಷ್ಟು ಮೌಲ್ಯದ ಚಿನ್ನದ ಸಂಗ್ರಹವನ್ನು ಹೊಂದಿರಬೇಕು?",
+   "options": [
+    "ರೂ. 85 ಕೋಟಿ",
+    "ರೂ. 115 ಕೋಟಿ",
+    "ರೂ. 200 ಕೋಟಿ",
+    "ಮೇಲಿನ ಯಾವುದು ಅಲ್ಲ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Business Studies; subject=Economics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2 ವರ್ಷ 9 ತಿಂಗಳುಗಳ ಕಾಲ 8% ಸರಳ ಬಡ್ಡಿದರದಲ್ಲಿ ಹೂಡಿಕೆ ಮಾಡಿದ ಹಣದ ಮೊತ್ತ ಅವಧಿಯ ಅಂತ್ಯದಲ್ಲಿ ರೂ. 732 ಆಗಿದೆ. ಪ್ರಾರಂಭದಲ್ಲಿ ಹೂಡಿಕೆ ಮಾಡಿದ ಮೊತ್ತ ಎಷ್ಟು?",
+   "options": [
+    "ರೂ. 600",
+    "ರೂ. 575",
+    "ರೂ. 500",
+    "ರೂ. 550"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Business Studies; subject=Finance and Investment"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ರೂ. 4000 ರು. 5760 ಆಗಲು 2 ವರ್ಷಗಳಲ್ಲಿ ವಾರ್ಷಿಕ ಸಂಯೋಜಿತ ಬಡ್ಡಿಯಲ್ಲಿ (ವಾರ್ಷಿಕವಾಗಿ ಸಂಯೋಜಿತ) ಬಡ್ಡಿ ದರ ಎಷ್ಟು?",
+   "options": [
+    "10 ಶೇಕಡಾ",
+    "20 ಶೇಕಡಾ",
+    "15 ಶೇಕಡಾ",
+    "25 ಶೇಕಡಾ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Business Studies; subject=Finance and Investment"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ನಿರ್ದಿಷ್ಟ ಅವಧಿಯಲ್ಲಿ ಒಂದು ದೇಶದ ವಸ್ತುಗಳ ರಫ್ತು ಮೌಲ್ಯ ಮತ್ತು ಆಮದು ಮೌಲ್ಯದ ನಡುವಿನ ವ್ಯತ್ಯಾಸವನ್ನು ಏನೆಂದು ಕರೆಯಲಾಗುತ್ತದೆ?",
+   "options": [
+    "ವ್ಯಾಪಾರದ ಸಮತೋಲನ",
+    "ಮೂಲಧನ ಖಾತೆ",
+    "ಪ್ರಸ್ತುತ ಖಾತೆ",
+    "ಪಾವತಿ ಸಮತೋಲನ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Business Studies; subject=Economics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "A ಒಬ್ಬನು B ಗೆ 20% ಲಾಭದಲ್ಲಿ ತಲಪಾತ್ರೆಯನ್ನು ಮಾರುತ್ತಾನೆ. B ಅದನ್ನು C ಗೆ 25% ಲಾಭದಲ್ಲಿ ಮಾರುತ್ತಾನೆ. C ಅದಕ್ಕಾಗಿ ರೂ. 243 ಅನ್ನು ಪಾವತಿಸಿದರೆ, A ಗೆ ತಲಪಾತ್ರೆಯ ವೆಚ್ಚದ ಬೆಲೆ (ರೂಪಾಯಿಗಳಲ್ಲಿ) ಎಷ್ಟು?",
+   "options": [
+    "150",
+    "160",
+    "162",
+    "173"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Business Studies; subject=Finance and Investment"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಟಿ - ಹಬ್' ಎಂಬುದು ತೆಲಂಗಾಣ ರಾಜ್ಯ ಸರ್ಕಾರದ ಒಂದು ಪ್ರಾರಂಭವಾಗಿದೆ, ಇದು",
+   "options": [
+    "ರಾಜ್ಯದಲ್ಲಿ ಉದ್ಯಮಶೀಲತೆಯನ್ನು ಉತ್ತೇಜಿಸಲು ತಂತ್ರಜ್ಞಾನ ಇಂಕ್ಯುಬೇಶನ್ ಕೇಂದ್ರ.",
+    "ಸಾಮಾಜಿಕ ನ್ಯಾಯವನ್ನು ಉತ್ತೇಜಿಸಲು ಸಾಮಾಜಿಕ ಸೇವಾ ಕೇಂದ್ರ.",
+    "ಆವಿಷ್ಕಾರಗಳನ್ನು ಉತ್ತೇಜಿಸಲು ಕೈಗಾರಿಕಾ ಉದ್ಯಾನ.",
+    "ಐಟಿ ಉದ್ಯಮವನ್ನು ಮಾತ್ರ ಉತ್ತೇಜಿಸಲು ಸಾಫ್ಟ್‌ವೇರ್ ಪಾರ್ಕ್."
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Business Studies; subject=Business and Management"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ರಾಜ್ 3 ವರ್ಷಗಳ ಕಾಲ 10% ವಾರ್ಷಿಕ ಸಂಯುಕ್ತ ಬಡ್ಡಿದರದಲ್ಲಿ ಸಾಲವಾಗಿ ಪಡೆದಿರುವ ರೂ. 8000 ಮೇಲೆ ಎಷ್ಟು ಬಡ್ಡಿ ಪಾವತಿಸಬೇಕು ಎಂಬುದನ್ನು ಕಂಡುಹಿಡಿಯಿರಿ.",
+   "options": [
+    "ರೂ. 3200",
+    "ರೂ. 2700",
+    "ರೂ. 2648",
+    "ರೂ. 2555"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Business Studies; subject=Finance and Investment"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಎ ಮತ್ತು ಬಿ ಅವರ ಆದಾಯದ ಮೊತ್ತವು ಸಿ ಮತ್ತು ಡಿ ಅವರ ಆದಾಯದ ಮೊತ್ತಕ್ಕಿಂತ ಹೆಚ್ಚು. ಎ ಮತ್ತು ಸಿ ಅವರ ಆದಾಯದ ಮೊತ್ತವು ಬಿ ಮತ್ತು ಡಿ ಅವರ ಆದಾಯದ ಮೊತ್ತಕ್ಕೆ ಸಮಾನವಾಗಿದೆ. ಇದಲ್ಲದೆ, ಎ, ಬಿ ಮತ್ತು ಡಿ ಅವರ ಆದಾಯದ ಮೊತ್ತದ ಅರ್ಧವನ್ನು ಗಳಿಸುತ್ತಾನೆ. ಯಾರು ಹೆಚ್ಚು ಆದಾಯ ಹೊಂದಿದ್ದಾರೆ?",
+   "options": [
+    "ಎ",
+    "ಬಿ",
+    "ಸಿ",
+    "ಡಿ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Business Studies; subject=Economics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "USD 10 ಬಿಲಿಯನ್ ಮೌಲ್ಯಕ್ಕಿಂತ ಹೆಚ್ಚು ಇರುವ ವ್ಯವಹಾರಕ್ಕೆ ಯಾವ ಹೆಸರು ನೀಡಲಾಗಿದೆ?",
+   "options": [
+    "ಯುನಿಕಾರ್ನ್",
+    "ಡೆಕಾಕಾರ್ನ್",
+    "ಡೆಕಾಥ್ಲಾನ್",
+    "ಡೆಕಾಗಾನ್"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Business Studies; subject=Finance and Investment"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಭಾರತದಲ್ಲಿ, ರೂ. 1 ಕೋಟಿ ಹೂಡಿಕೆ ಮತ್ತು ರೂ. 5 ಕೋಟಿ ವಹಿವಾಟು ಹೊಂದಿರುವ ವ್ಯವಹಾರಗಳನ್ನು ಏನೆಂದು ಕರೆಯಲಾಗುತ್ತದೆ:",
+   "options": [
+    "ಚಿಕ್ಕ ಉದ್ಯಮ",
+    "ಸಣ್ಣ ಉದ್ಯಮ",
+    "ಮೈಕ್ರೋ ಉದ್ಯಮ",
+    "ಮಧ್ಯಮ ಉದ್ಯಮ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Business Studies; subject=Business and Management"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಒಬ್ಬ ವ್ಯಕ್ತಿ ಮೊದಲ ಎರಡು ವರ್ಷಗಳಿಗೆ 6% ವಾರ್ಷಿಕ ದರದಲ್ಲಿ, ಮುಂದಿನ ಮೂರು ವರ್ಷಗಳಿಗೆ 9% ವಾರ್ಷಿಕ ದರದಲ್ಲಿ, ಮತ್ತು ಐದು ವರ್ಷಗಳ ನಂತರದ ಅವಧಿಗೆ 12% ವಾರ್ಷಿಕ ದರದಲ್ಲಿ ಕೆಲವು ಹಣವನ್ನು ಸಾಲ ಪಡೆದನು. ಅವನು ಏಳು ವರ್ಷಗಳ ಕೊನೆಯಲ್ಲಿ ಒಟ್ಟು ಸರಳ ಬಡ್ಡಿಯಾಗಿ ರೂ. 49,140 ಪಾವತಿಸಿದರೆ, ಅವನು ಎಷ್ಟು ಹಣವನ್ನು ಸಾಲ ಪಡೆದನು?",
+   "options": [
+    "ರೂ. 76,100",
+    "ರೂ. 71,300",
+    "ರೂ. 78,000",
+    "ರೂ. 74,600"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Business Studies; subject=Finance and Investment"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಒಂದು ಕಂಪನಿಯ ಎಲ್ಲಾ ಉದ್ಯೋಗಿಗಳ ಸರಾಸರಿ ವೇತನ ರೂ.10500. ಎಲ್ಲಾ ಪುರುಷ ಉದ್ಯೋಗಿಗಳ ಸರಾಸರಿ ವೇತನ ರೂ.15000. ಎಲ್ಲಾ ಮಹಿಳಾ ಉದ್ಯೋಗಿಗಳ ಸರಾಸರಿ ವೇತನ ರೂ.8500. ಕಂಪನಿಯಲ್ಲಿ 36 ಪುರುಷ ಉದ್ಯೋಗಿಗಳು ಇದ್ದರೆ, ಕಂಪನಿಯ ಒಟ್ಟು ಉದ್ಯೋಗಿಗಳ ಸಂಖ್ಯೆ ಎಷ್ಟು?",
+   "options": [
+    "104",
+    "65",
+    "81",
+    "117"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Business Studies; subject=Economics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "1991ರಲ್ಲಿ ಹಣಕಾಸು ಸಂಕಟವನ್ನು ಉಂಟುಮಾಡಿದ ವಿದೇಶಿ ನಿಧಿಗಳ ನಷ್ಟಕ್ಕೆ ತಕ್ಷಣದ ಕಾರಣ ಏನು?",
+   "options": [
+    "ರಾಜಕೀಯ ಅಸ್ಥಿರತೆ ಮತ್ತು ಅನಿಶ್ಚಿತತೆ",
+    "ಅನೈಲ್ ಆಮದುಗಳಲ್ಲಿ ಹೆಚ್ಚಳ",
+    "ತೈಲ ಮತ್ತು ಪೆಟ್ರೋಲಿಯಂ ಉತ್ಪನ್ನಗಳ ಆಮದು ಮೌಲ್ಯದಲ್ಲಿ ತೀವ್ರ ಏರಿಕೆ",
+    "ಸೋವಿಯತ್ ಬ್ಲಾಕ್ ಮೂಲಕ ರೂಪಾಯಿ ವ್ಯಾಪಾರ ನಿಲ್ಲಿಕೆ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Business Studies; subject=Economics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಭಾರತದ 2020-21ರ ಕೇಂದ್ರ ಬಜೆಟ್‌ನಲ್ಲಿ ಶಿಕ್ಷಣ ಕ್ಷೇತ್ರಕ್ಕೆ ______ ಕೋಟಿ ಮೊತ್ತವನ್ನು ಮೀಸಲಿಟ್ಟಿದೆ.",
+   "options": [
+    "ರೂ. 99,300",
+    "ರೂ. 83,600",
+    "ರೂ. 95,800",
+    "ರೂ. 78,700"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Business Studies; subject=Economics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಈ ಕೆಳಗಿನ ಯಾವ ಯೋಜನೆಗಳಲ್ಲಿ ಭಾರತವು ಎರಡು ನಿರಂತರ ಯುದ್ಧಗಳನ್ನು ಅನುಭವಿಸಿತು?",
+   "options": [
+    "ಎರಡನೇ ಐದು ವರ್ಷದ ಯೋಜನೆ",
+    "ಮೂರನೇ ಐದು ವರ್ಷದ ಯೋಜನೆ",
+    "ನಾಲ್ಕನೇ ಐದು ವರ್ಷದ ಯೋಜನೆ",
+    "ಐದನೇ ಐದು ವರ್ಷದ ಯೋಜನೆ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Business Studies; subject=Economics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2019-2020 (ಪ್ರ)ರಲ್ಲಿ ಜಾರ್ಖಂಡ್‌ನ ಗುಂಪು ರಾಜ್ಯ ಮೌಲ್ಯ ಹೆಚ್ಚುವರಿ (GSVA)ಯಲ್ಲಿ ಕೈಗಾರಿಕಾ ಕ್ಷೇತ್ರದ ಪಾಲು ಎಷ್ಟು?",
+   "options": [
+    "39%",
+    "41%",
+    "32%",
+    "49%"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Business Studies; subject=Economics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಆಧುನಿಕ ಗ್ರಾಹಕ ಸೇವೆಯ ಪರಿಕಲ್ಪನೆ 1800ರ ದಶಕದ _______ ನಲ್ಲಿ ತನ್ನ ಬೇರುಗಳನ್ನು ಹೊಂದಿದೆ.",
+   "options": [
+    "ಕೃಷಿ ಆರ್ಥಿಕತೆ",
+    "ರಾಜನ ಆರ್ಥಿಕತೆ",
+    "ಕಲಾವಿದರ ಆರ್ಥಿಕತೆ",
+    "ಬ್ರಿಟಿಷ್ ಆರ್ಥಿಕತೆ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Business Studies; subject=Business and Management"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಯೋಜನಾ ಆಯೋಗವು 1978 ರಲ್ಲಿ ರೈಲು ಚಕ್ರ ಕಾರ್ಖಾನೆ ಯೋಜನೆಯನ್ನು ಎಷ್ಟು ವೆಚ್ಚದಲ್ಲಿ ಅನುಮೋದಿಸಿತು:",
+   "options": [
+    "ರೂ. 156 ಕೋಟಿ",
+    "ರೂ. 176 ಕೋಟಿ",
+    "ರೂ. 146 ಕೋಟಿ",
+    "ರೂ. 166 ಕೋಟಿ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Business Studies; subject=Economics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಒಂದು ಘಟನೆ ಎಂದರೆ:",
+   "options": [
+    "ಒಂದು ತಾತ್ಕಾಲಿಕ ಚಟುವಟಿಕೆ",
+    "ಒಂದು ಉಪಯುಕ್ತ ಮಾನದಂಡ",
+    "ಚಟುವಟಿಕೆಯ ಅಥವಾ ಚಟುವಟಿಕೆಗಳ ಗುಂಪಿನ ಪ್ರಾರಂಭ ಮತ್ತು / ಅಥವಾ ಅಂತ್ಯ",
+    "ನಿಶ್ಚಿತ ಕಾಲಾವಧಿ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Business Studies; subject=Business and Management"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಕೆಳಗಿನವರಲ್ಲಿ ಯಾರು ನಿರ್ವಹಣಾ ಅಭಿವೃದ್ಧಿ ಕಾರ್ಯಕ್ರಮದ ಬಹು ನಿರ್ವಹಣಾ ತಂತ್ರಗಳನ್ನು ಅಭಿವೃದ್ಧಿಪಡಿಸಿದರು?",
+   "options": [
+    "ಚಾರ್ಲ್ಸ್ ಪಿ ಮ್ಯಾಕಾರ್ಮಿಕ್",
+    "ಚಾರ್ಲ್ಸ್ ಬ್ಯಾಬೇಜ್",
+    "ಮೈಕ್ ಥಾಂಪ್ಸನ್",
+    "ಗೆರಿ ಡೆಸ್ಲರ್"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Business Studies; subject=Business and Management"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ನೀತಿ ಆಯೋಗವು ಸ್ಪರ್ಧಾತ್ಮಕತೆಯ ಸಂಸ್ಥೆಯೊಂದಿಗೆ ಸಹಭಾಗಿತ್ವದಲ್ಲಿ 2020ರ ಆಗಸ್ಟ್‌ನಲ್ಲಿ _______ ರಫ್ತು ಸಿದ್ಧತೆ ಸೂಚ್ಯಂಕವನ್ನು ಬಿಡುಗಡೆ ಮಾಡಿತು.",
+   "options": [
+    "ನಾಲ್ಕನೇ",
+    "ಮೂರನೇ",
+    "ಎರಡನೇ",
+    "ಮೊದಲ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Business Studies; subject=Economics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಭಾರತದಲ್ಲಿನ ಸೂಕ್ಷ್ಮ ಹಣಕಾಸು ಸಂಸ್ಥೆಗಳ ಉದ್ದೇಶಗಳಲ್ಲಿ ಯಾವುದು ಅಲ್ಲ?",
+   "options": [
+    "ಬಡತನ ನಿವಾರಣೆ",
+    "ಜೀವನಮಟ್ಟದ ಸುಧಾರಣೆ",
+    "ಬಡವರ ಕ್ರೆಡಿಟ್ ಸ್ಕೋರ್ ಸುಧಾರಣೆ",
+    "ಹಣಕಾಸು ಒಳಗೊಳ್ಳುವಿಕೆಯನ್ನು ಉತ್ತೇಜಿಸುವುದು"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Business Studies; subject=Economics"
+  }
+ ]
+}

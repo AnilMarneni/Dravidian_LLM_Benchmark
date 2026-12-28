@@ -1,0 +1,432 @@
+{
+ "name": "Telugu MILU — Engineering & Tech",
+ "description": "Real benchmark MCQ from AI4Bharat MILU-1.5 (Telugu, validation split), Engineering & Tech domain. Original question/options/answer unmodified.",
+ "language": "telugu",
+ "category": "engineering-tech",
+ "difficulty": "medium",
+ "source": "AI4Bharat MILU-1.5 (validation split)",
+ "sourceUrl": "https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+ "license": "CC-BY-4.0",
+ "questions": [
+  {
+   "type": "mcq",
+   "questionText": "______ అంటే CRT తో పోలిస్తే తక్కువ వాల్యూమ్, బరువు మరియు శక్తి అవసరాన్ని కలిగి ఉన్న వీడియో పరికరాల తరగతిని సూచిస్తుంది.",
+   "options": [
+    "విజువల్ డిస్ప్లే యూనిట్",
+    "డిస్ప్లే మానిటర్",
+    "కాథోడ్ రే ట్యూబ్ మానిటర్",
+    "ఫ్లాట్ ప్యానెల్ డిస్ప్లే మానిటర్"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Engineering & Tech; subject=Technology and Innovation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "భారతదేశంలో సౌరశక్తితో నడిచే మొదటి విమానాశ్రయం ఏది?",
+   "options": [
+    "చెన్నై",
+    "కొచ్చి",
+    "అహ్మదాబాద్",
+    "న్యూ ఢిల్లీ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Engineering & Tech; subject=Energy and Power"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఒక తరంగం యొక్క rms విలువ మరియు సగటు విలువల నిష్పత్తిని ఏమని నిర్వచిస్తారు:",
+   "options": [
+    "క్రెస్ట్ ఫాక్టర్",
+    "పీక్ ఫాక్టర్",
+    "ఫార్మ్ ఫాక్టర్",
+    "లోడ్ ఫాక్టర్"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Engineering & Tech; subject=Engineering"
+  },
+  {
+   "type": "mcq",
+   "questionText": "హైడ్రో పవర్ ప్లాంట్లలో,",
+   "options": [
+    "ప్రారంభ ఖర్చు ఎక్కువగా ఉంటుంది మరియు నిర్వహణ ఖర్చు తక్కువగా ఉంటుంది",
+    "ప్రారంభ ఖర్చు మరియు నిర్వహణ ఖర్చులు రెండూ ఎక్కువగా ఉంటాయి",
+    "ప్రారంభ ఖర్చు తక్కువగా ఉంటుంది మరియు నిర్వహణ ఖర్చు ఎక్కువగా ఉంటుంది",
+    "ప్రారంభ ఖర్చు మరియు నిర్వహణ ఖర్చులు రెండూ తక్కువగా ఉంటాయి"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Engineering & Tech; subject=Energy and Power"
+  },
+  {
+   "type": "mcq",
+   "questionText": "SSB-SC కి AM మాడ్యులేషన్ పై ఉన్న లోపం ఏమిటి?",
+   "options": [
+    "AM లో బ్యాండ్‌విడ్త్ అవసరం తక్కువ.",
+    "AM లో థర్మల్ శబ్దం తక్కువ.",
+    "AM లో శక్తి సామర్థ్యం పెరుగుతుంది.",
+    "AM యొక్క డిజైన్ తక్కువ సంక్లిష్టత కలిగి ఉంటుంది."
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Engineering & Tech; subject=Technology and Innovation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఒక ట్రాన్స్‌ఫర్ మెషీన్లు,",
+   "options": [
+    "ఫీడ్ స్టేషన్ నుండి అవుట్‌పుట్ స్టేషన్‌కు వర్క్‌పీస్‌ను తరలించే పనిని చేసే ఆటోమేటిక్ మెషీన్",
+    "ఒక స్టేషన్ నుండి మరొక స్టేషన్‌కు వర్క్‌పీస్ మరియు ఫిక్చర్‌ను తరలించే ఆటోమేటిక్ మెషీన్ మరియు అదే సమయంలో దానిపై అనేక ఆపరేషన్లు నిర్వహించబడతాయి",
+    "సంఖ్యాత్మకంగా నియంత్రిత సాంకేతికతల ద్వారా యాంత్రిక చలనాల బదిలీ కోసం ఒక పరికరం",
+    "జాబ్ టేబుల్ మరియు దానిని ఆటోమేటిక్‌గా నియంత్రించే వర్క్ మధ్య సమన్వయ మెషీన్"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Engineering & Tech; subject=Technology and Innovation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "అణుశక్తి విద్యుత్ నిగమ్ లిమిటెడ్ అనేది భారత అణు శక్తి సంస్థ మరియు ఏ సంస్థల సంయుక్త ఉపక్రమం?",
+   "options": [
+    "ఎన్.ఎం.డి.సి",
+    "ఎన్.హెచ్.పి.సి",
+    "భారత హెవీ ఎలక్ట్రికల్స్ లిమిటెడ్ (బి.హెచ్.ఇ.ఎల్)",
+    "ఎన్.టి.పి.సి"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Engineering & Tech; subject=Energy and Power"
+  },
+  {
+   "type": "mcq",
+   "questionText": "సాధారణంగా తంతువుల పొడవు వెంట కలిగే కలప ఉబ్బరం ఎంత వరకు ఉంటుంది:",
+   "options": [
+    "6 నుండి 12%",
+    "3 నుండి 5%",
+    "0.1 నుండి 0.8%",
+    "13 నుండి 15%"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Engineering & Tech; subject=Materials Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఎపిటాక్సియల్ వృద్ధి __________ పెంచడానికి ఉత్తమంగా సరిపోతుంది.",
+   "options": [
+    "పాలీక్రిస్టలైన్ సిలికాన్",
+    "సబ్స్ట్రేట్ పై చాలా పలుచని సింగిల్ క్రిస్టల్ పొర",
+    "కొన్ని అంగుళాల పరిమాణంలో సింగిల్ క్రిస్టల్స్",
+    "కొన్ని మిల్లీమీటర్ల పరిమాణంలో సింగిల్ క్రిస్టల్"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Engineering & Tech; subject=Materials Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఈ పాఠాన్ని చదివి, తరువాతి అంశాలకు సమాధానమివ్వండి. ఈ అంశాలకు మీ సమాధానాలు పాఠాల ఆధారంగా మాత్రమే ఉండాలి. కంప్యూటర్లు కేవలం క్రెడిట్ కార్డ్ వివరాలు మరియు డేటాబేస్ వంటి సారాంశ డేటాతోనే కాకుండా, భౌతిక వస్తువులు మరియు సున్నితమైన మానవ శరీరాలతో కూడా వ్యవహరిస్తున్నాయి. ఆధునిక కారు చక్రాలపై కంప్యూటర్; విమానం రెక్కలపై కంప్యూటర్. 'ఇంటర్నెట్ ఆఫ్ థింగ్స్' రాకతో రోడ్డు సంకేతాలు మరియు ఎంఆర్‌ఐ స్కానర్లు నుండి ప్రోస్థెటిక్స్ మరియు ఇన్సులిన్ పంపుల వరకు అన్నింటిలోనూ కంప్యూటర్లు ఉంటాయి. ఈ గాడ్జెట్లు వారి డెస్క్‌టాప్ భాగస్వాములతో పోలిస్తే మరింత నమ్మదగినవిగా ఉంటాయని తక్కువ సాక్ష్యం ఉంది. హ్యాకర్లు ఇప్పటికే ఇంటర్నెట్‌కు కనెక్ట్ అయిన కార్లు మరియు పేస్‌మేకర్‌లను రిమోట్ కంట్రోల్ చేయగలరని నిరూపించారు. పై పాఠం నుండి తీసుకోగల అత్యంత కీలకమైన నిర్ధారణను ప్రతిబింబించే ప్రకటన ఏది?",
+   "options": [
+    "కంప్యూటర్లు పూర్తిగా సురక్షితం కావు.",
+    "సాఫ్ట్‌వేర్ ఉత్పత్తి చేసే కంపెనీలు సైబర్ భద్రతను సీరియస్‌గా తీసుకోవు.",
+    "కఠినమైన డేటా భద్రతా చట్టాలు అవసరం.",
+    "ప్రస్తుత కమ్యూనికేషన్ టెక్నాలజీల ధోరణి భవిష్యత్తులో మన జీవితాలను ప్రభావితం చేస్తుంది."
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Engineering & Tech; subject=Information Technology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "MS-Word లో ఎంచుకున్న పాఠం మీద గీతను గీయడానికి క్రింది ఫార్మాటింగ్ ఎంపికలలో ఏది ఉపయోగిస్తారు?",
+   "options": [
+    "సూపర్‌స్క్రిప్ట్",
+    "బోల్డ్ ఇటాలిక్",
+    "స్ట్రైక్‌త్రూ",
+    "అండర్‌లైన్"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Engineering & Tech; subject=Technology and Innovation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "సింక్రోనస్ యంత్రం యొక్క వోల్టేజ్ నియంత్రణను పొందడానికి క్రింది పద్ధతులలో ఏది 'సాధారణ పద్ధతి' అని కూడా పిలుస్తారు?",
+   "options": [
+    "ఇ.ఎం.ఎఫ్. పద్ధతి",
+    "ఎం.ఎం.ఎఫ్. పద్ధతి",
+    "జీరో పవర్ ఫ్యాక్టర్ పద్ధతి",
+    "సాచ్యురేటెడ్ సింక్రోనస్ – రియాక్టెన్స్ పద్ధతి"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Engineering & Tech; subject=Engineering"
+  },
+  {
+   "type": "mcq",
+   "questionText": "క్రింది వాటిలో ఏది డాక్యుమెంట్ ప్రాసెసింగ్ సాఫ్ట్‌వేర్ కాదు?",
+   "options": [
+    "మైక్రోసాఫ్ట్ వర్డ్",
+    "నోట్ప్యాడ్",
+    "వర్డ్‌ప్యాడ్",
+    "ఓపెన్ ఆఫీస్ ఇంప్రెస్"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Engineering & Tech; subject=Technology and Innovation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "క్రింది అణు విద్యుత్ కేంద్రం మరియు రాష్ట్రం కలయికలో ఏది తప్పు?",
+   "options": [
+    "కలపాక్కం - కర్ణాటక",
+    "కాకరాపార్ - గుజరాత్",
+    "కూడంకుళం - తమిళనాడు",
+    "కైగ - కర్ణాటక"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Engineering & Tech; subject=Energy and Power"
+  },
+  {
+   "type": "mcq",
+   "questionText": "www యొక్క ఆవిష్కర్త ఎవరు?",
+   "options": [
+    "బిల్ గేట్స్",
+    "టిమ్ బెర్నర్స్-లీ",
+    "టిమోతి బిల్",
+    "రే టామ్లిన్సన్"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Engineering & Tech; subject=Technology and Innovation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "హాఫ్ వేవ్ రెక్టిఫైయర్ అవుట్‌పుట్ ఏమిటి:",
+   "options": [
+    "ఏసీ",
+    "పల్సేటింగ్ డీసీ",
+    "ఫిల్టర్డ్ డీసీ",
+    "డీసీ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Engineering & Tech; subject=Engineering"
+  },
+  {
+   "type": "mcq",
+   "questionText": "బ్లిస్టరింగ్ అనేది పూర్తయిన ప్లాస్టర్ ఉపరితలంపై కనిపించే క్రింది లక్షణ లోపానికి సూచిస్తుంది",
+   "options": [
+    "వాస్తు కారణాలకు సంబంధించినది కాని ఒకటి లేదా అంతకంటే ఎక్కువ చీలికల అభివృద్ధి",
+    "ఒకటి లేదా అంతకంటే ఎక్కువ స్థానిక ఉబ్బరాల అభివృద్ధి",
+    "ఒక శ్రేణి జుట్టు పగుళ్ల అభివృద్ధి",
+    "ప్లాస్టర్ ఉపరితలంపై కరిగే ఉప్పుల నిక్షేపం"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Engineering & Tech; subject=Materials Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "డేటాబేస్ యూజర్‌ను సృష్టించడానికి ఉపయోగించే కమాండ్ ఏమిటి?",
+   "options": [
+    "మేక్ యూజ్",
+    "క్రియేట్ యూజర్",
+    "యూజర్‌ను డేటాబేస్‌కు జోడించు",
+    "అన్ని ఎంపికలు సరైనవే"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Engineering & Tech; subject=Information Technology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "మెట్రో రైలు వ్యవస్థ పొందిన మొదటి భారతీయ నగరం _______.",
+   "options": [
+    "చెన్నై",
+    "కొలకతా",
+    "ముంబై",
+    "ఢిల్లీ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Engineering & Tech; subject=Transportation and Logistics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఫిష్ ప్లేట్ యొక్క పని రెండు రైల్స్‌ను కలిపి ఉంచడంలో ఉంది:",
+   "options": [
+    "అడ్డం మరియు నిలువు రెండింటిలో",
+    "కోణీయమైన సమతలంలో మాత్రమే",
+    "నిలువు సమతలంలో మాత్రమే",
+    "అడ్డం సమతలంలో మాత్రమే"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Engineering & Tech; subject=Engineering"
+  },
+  {
+   "type": "mcq",
+   "questionText": "గ్రామీణ మౌలిక సదుపాయాల అభివృద్ధికి కేంద్ర ప్రభుత్వం ప్రవేశపెట్టిన పథకం పేరే ___.",
+   "options": [
+    "స్మార్ట్ సిటీ",
+    "స్వచ్ఛ భారత్ అభియాన్",
+    "భారత్ నిర్మాణ్",
+    "ఇవేవీ కాదు"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Engineering & Tech; subject=Transportation and Logistics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2020లో WHO మరియు వరల్డ్ బ్యాంక్ సహకారంతో జరిగిన 3వ గ్లోబల్ రోడ్ సేఫ్టీ కాన్ఫరెన్స్ ఎక్కడ జరిగింది?",
+   "options": [
+    "స్టాక్‌హోమ్",
+    "కేలిఫోర్నియా",
+    "హాలండ్",
+    "జెనీవా"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Engineering & Tech; subject=Transportation and Logistics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "MS-Excel లో సెల్‌లకు వ్యాఖ్యలు చేర్చడానికి ఏది ఉపయోగించవచ్చు?",
+   "options": [
+    "ఎడిట్ > వ్యాఖ్యలు",
+    "ఇన్‌సర్ట్ > వ్యాఖ్యలు",
+    "ఫైల్ > వ్యాఖ్యలు",
+    "ఇవేవీ కాదు"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Engineering & Tech; subject=Information Technology"
+  },
+  {
+   "type": "mcq",
+   "questionText": "సౌర శక్తి ఒకటి:",
+   "options": [
+    "సాంప్రదాయ శక్తి వనరు",
+    "అసాంప్రదాయ శక్తి వనరు",
+    "అపునరుత్పాదక శక్తి వనరు",
+    "క్షీణించగల శక్తి వనరు"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Engineering & Tech; subject=Energy and Power"
+  },
+  {
+   "type": "mcq",
+   "questionText": "AM యొక్క బ్యాండ్‌విడ్త _________.",
+   "options": [
+    "455 కిలోహెర్ట్జ్",
+    "540 కిలోహెర్ట్జ్",
+    "600 కిలోహెర్ట్జ్",
+    "1110 కిలోహెర్ట్జ్"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Engineering & Tech; subject=Technology and Innovation"
+  },
+  {
+   "type": "mcq",
+   "questionText": "IS పద్ధతి ప్రకారం కాంక్రీట్ మిక్స్ డిజైన్ కోసం, M30 గ్రేడ్ కాంక్రీట్ యొక్క ప్రామాణిక వ్యత్యాసం ఎంత?",
+   "options": [
+    "3.5",
+    "3",
+    "5",
+    "4"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Engineering & Tech; subject=Engineering"
+  },
+  {
+   "type": "mcq",
+   "questionText": "చైనేజ్ అనేది కొలిచిన దూరం _________.",
+   "options": [
+    "ఒక చైన్ లైన్ వెంట",
+    "ఒక చైన్ లైన్ కు లంబంగా",
+    "ఒక టై లైన్ కు లంబంగా",
+    "ఇవేవీ కాదు"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Engineering & Tech; subject=Engineering"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఒక చాపర్ సర్క్యూట్ కోసం T సమయ వ్యవధి మరియు α దాని డ్యూటీ సైకిల్ అయితే, చాపింగ్ ఫ్రీక్వెన్సీ ఏమిటి?",
+   "options": [
+    "Ton/α",
+    "Toff/α",
+    "α/Toff",
+    "α/Ton"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Engineering & Tech; subject=Engineering"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ఆర్కిటిక్ ప్రాంతంలో ప్రపంచంలోనే మొదటి తేలియాడే అణు రియాక్టర్‌ను ప్రారంభించిన దేశం ఏది?",
+   "options": [
+    "రష్యా",
+    "స్వీడన్",
+    "ఫ్రాన్స్",
+    "నార్వే"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Engineering & Tech; subject=Energy and Power"
+  },
+  {
+   "type": "mcq",
+   "questionText": "లావాదేవీ గుండా throughput అంటే:",
+   "options": [
+    "ఒక లావాదేవీ సమర్పించడం మరియు లావాదేవీ అందుకోవడం మధ్య గడిచిన సమయం.",
+    "సెకనుకు ప్రాసెస్ చేయబడిన సగటు లావాదేవీల సంఖ్య.",
+    "ఒక లావాదేవీ ద్వారా ఉపయోగించబడిన వనరుల సంఖ్య.",
+    "ఇవేవీ కాదు"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "telugu",
+   "sourceRef": "MILU-1.5 Telugu validation; domain=Engineering & Tech; subject=Information Technology"
+  }
+ ]
+}

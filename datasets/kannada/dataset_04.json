@@ -1,0 +1,432 @@
+{
+ "name": "Kannada MILU — Environmental Sciences",
+ "description": "Real benchmark MCQ from AI4Bharat MILU-1.5 (Kannada, validation split), Environmental Sciences domain. Original question/options/answer unmodified.",
+ "language": "kannada",
+ "category": "environmental-sciences",
+ "difficulty": "medium",
+ "source": "AI4Bharat MILU-1.5 (validation split)",
+ "sourceUrl": "https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+ "license": "CC-BY-4.0",
+ "questions": [
+  {
+   "type": "mcq",
+   "questionText": "ವಿಪತ್ತು ನಿರ್ವಹಣೆಯ ಮೇಲೆ ಇಸ್ರೋ ಅಭಿವೃದ್ಧಿಪಡಿಸಿದ ಕಾರ್ಯಾಚರಣಾ ವಿಧಾನಶಾಸ್ತ್ರವನ್ನು ಈಗ ಕೇಂದ್ರ ಕೃಷಿ ಸಚಿವಾಲಯದ ಅಡಿಯಲ್ಲಿ ಕೆಳಗಿನ ಕೇಂದ್ರಗಳಲ್ಲಿ ಒಂದನ್ನು ಸ್ಥಾಪಿಸುವ ಮೂಲಕ ಸಂಸ್ಥಾನೀಕರಿಸಲಾಗಿದೆ:",
+   "options": [
+    "ರಾಷ್ಟ್ರೀಯ ಕೃಷಿ ಸಂಶೋಧನಾ ನಿರ್ವಹಣಾ ಅಕಾಡೆಮಿ (NAARM)",
+    "ಗಣಿತಶಾಸ್ತ್ರ ಸಂಸ್ಥೆ",
+    "ಮಹಾಲನೋಬಿಸ್ ರಾಷ್ಟ್ರೀಯ ಬೆಳೆ ಮುನ್ಸೂಚನೆ ಕೇಂದ್ರ",
+    "ಗ್ರಾಮೀಣ ನಿರ್ವಹಣಾ ಸಂಸ್ಥೆ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Environmental Sciences; subject=Environmental Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಪ್ರತಿ ತಿಂಗಳು ರೂ.1,000/- ಪಿಂಚಣಿ ನೀಡುವ ಯೋಜನೆಯನ್ನು ಆರಂಭಿಸಿದ ಮೊದಲ ಭಾರತೀಯ ರಾಜ್ಯ ಯಾವುದು?",
+   "options": [
+    "ಆಂಧ್ರ ಪ್ರದೇಶ",
+    "ಗುಜರಾತ್",
+    "ಹರಿಯಾಣ",
+    "ತೆಲಂಗಾಣ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Environmental Sciences; subject=Geography"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಹಸುಗಳು, ವಿಶೇಷವಾಗಿ ಹಾಲು ಕೊಡುವ ಹಸುಗಳಿಗೆ ಪೂರಕ ಆಹಾರವಾಗಿ ಬಳಸುವ ಜೈವಿಕ ರಸಗೊಬ್ಬರ ಯಾವುದು?",
+   "options": [
+    "ಅಜೋಟೋಬ್ಯಾಕ್ಟರ್",
+    "ಅಜೋಸ್ಪಿರಿಲ್ಲಮ್",
+    "ರೈಜೋಬಿಯಮ್",
+    "ಅಜೋಲ್ಲಾ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Environmental Sciences; subject=Agriculture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಕೆಳಗಿನ ಯಾವ ಕಾರಣಗಳು ಸಮುದ್ರದ ಉಪ್ಪಿನಂಶದ ಮೇಲೆ ನೇರವಾಗಿ ಪರಿಣಾಮ ಬೀರುವುದಿಲ್ಲ?",
+   "options": [
+    "ಕೋರೀಯೊಲಿಸ್ ಶಕ್ತಿ",
+    "ಗಾಳಿಗಳು",
+    "ಆವೇಶನ ಮತ್ತು ಮಳೆಯು",
+    "ನದಿಗಳಿಂದ ತಾಜಾ ನೀರಿನ ಹರಿವು"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Environmental Sciences; subject=Earth Sciences"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಗರ್ಜನೆ ಸಹಿತ ಮಳೆ ಸಂಭವಿಸಲು ಅನುಕೂಲಕರವಾದ ಪರಿಸ್ಥಿತಿ ಅಲ್ಲ?",
+   "options": [
+    "ಶರ್ತಾತ್ಮಕ ಮತ್ತು ಸಂವಹನ ಅಸ್ಥಿರತೆ",
+    "ಕೆಳಗಿನ ವಾತಾವರಣದಲ್ಲಿ ತೇವಾಂಶದ ಸಮರ್ಪಕ ಪೂರೈಕೆ",
+    "ಕೆಳಗಿನ ಟ್ರೊಪೋಸ್ಫಿಯರ್‌ನಲ್ಲಿ ತಂಪಾದ ಒಣಗಿದ ಗಾಳಿಯ ಪ್ರವಾಹ ಮತ್ತು ಮೇಲಿನ ಟ್ರೊಪೋಸ್ಫಿಯರ್‌ನಲ್ಲಿ ಬಿಸಿಯಾದ ತೇವಗಾಳಿಯ ಪ್ರವಾಹ",
+    "ಕಡಿಮೆ ಮಟ್ಟದ ಸಮಾಗಮ ಮತ್ತು ಮೇಲ್ಮಟ್ಟದ ವಿಭಜನೆಯ ಸಿಂಪ್ಟಿಕ್ ಪರಿಸ್ಥಿತಿ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Environmental Sciences; subject=Earth Sciences"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಎರಡು ಜೀವಿಗಳ ನಡುವಿನ ಪರಿವರ್ತನಾ ಪ್ರದೇಶವನ್ನು ಏನೆಂದು ಕರೆಯಲಾಗುತ್ತದೆ?",
+   "options": [
+    "ಇಕೋಝೋನ್",
+    "ಇಕೋಫೋಸ್",
+    "ಇಕೋಟೋನ್",
+    "ಇಕೋಟೈಪ್"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Environmental Sciences; subject=Environmental Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಗೋಧಿ ಬೆಳೆಸಲು ಅಗತ್ಯವಿರುವ ಹವಾಮಾನ ಪರಿಸ್ಥಿತಿಗಳ ಕುರಿತು ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಸತ್ಯವಲ್ಲ?",
+   "options": [
+    "ಇದು ತಂಪಾದ ಬೆಳೆಯುವ ಹವಾಮಾನವನ್ನು ಅಗತ್ಯವಿದೆ.",
+    "ಇದು ಹಣ್ಣಾಗುವ ಸಮಯದಲ್ಲಿ ತೇಜಸ್ವಿ ಸೂರ್ಯಪ್ರಕಾಶವನ್ನು ಅಗತ್ಯವಿದೆ.",
+    "ಇದು ವರ್ಷಕ್ಕೆ 100 ಸೆ.ಮೀ.ಗಿಂತ ಹೆಚ್ಚು ಮಳೆಯ ಅಗತ್ಯವಿದೆ.",
+    "ಇದು ಭಾರತದ ಎಲ್ಲಾ ಭಾಗಗಳಲ್ಲಿ ಬೆಳೆಸಬಹುದು."
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Environmental Sciences; subject=Agriculture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಕೆಳಗಿನ ಯಾವ ರೋಲರ್ ಅನ್ನು ದಪ್ಪ ಧಾನ್ಯಗಳ ಮಣ್ಣನ್ನು ಒತ್ತಿಸಲು ಬಳಸಲಾಗುತ್ತದೆ?",
+   "options": [
+    "ಡ್ರಮ್ ರೋಲರ್",
+    "ನ್ಯೂಮ್ಯಾಟಿಕ್ ಟೈರ್ಡ್ ರೋಲರ್",
+    "ವೈಬ್ರೇಟರಿ ರೋಲರ್",
+    "ಟ್ಯಾಂಪಿಂಗ್ ರೋಲರ್"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Environmental Sciences; subject=Agriculture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ರಾಷ್ಟ್ರೀಯ ಸಾಸಿವೆ ಸಂಶೋಧನಾ ಕೇಂದ್ರವು ಎಲ್ಲಿದೆ?",
+   "options": [
+    "ಟೋಂಕ್",
+    "ಝುಂಜುನು",
+    "ಸೆವಾರ್",
+    "ಬೆಹ್ರೋರ್"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Environmental Sciences; subject=Agriculture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ರಾಜಸ್ಥಾನ್ ಪ್ರವಾಸೋದ್ಯಮದ ಮಾರುಕಟ್ಟೆ ಅಭಿಯಾನದ ಪ್ರಸ್ತುತ ಟ್ಯಾಗ್ಲೈನ್ ಏನು?",
+   "options": [
+    "ಪಧಾರೋ ಮಹಾರೆ ದೇಶ್ - ರಾಜಸ್ಥಾನ್ - ದಿ ಇನ್‌ಕ್ರೆಡಿಬಲ್ ಸ್ಟೇಟ್ ಆಫ್ ಇಂಡಿಯಾ",
+    "ಜಾನೆ ಕ್ಯಾ ದಿಖ್ ಜಾಯೆ",
+    "ಕುಚ್ ದಿನ್ ತೋ ಗುಜಾರೆನ್ ರಾಜಸ್ಥಾನ್ ಮೇ",
+    "ಕಲರ್ಫುಲ್ ರಾಜಸ್ಥಾನ್"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Environmental Sciences; subject=Geography"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಛಾಯಾರಸಾಯನಿಕ ಹೊಗೆದೂಸರಣೆಯ ಘಟಕವಲ್ಲ?",
+   "options": [
+    "ಓಜೋನ್",
+    "ಪೆರಾಕ್ಸಿಯಾಸಿಟೈಲ್ ನೈಟ್ರೇಟ್",
+    "ಪಾಲಿಯಾರೋಮ್ಯಾಟಿಕ್ ಹೈಡ್ರೋಕಾರ್ಬನ್‌ಗಳು",
+    "ನೈಟ್ರಿಕ್ ಆಕ್ಸೈಡ್"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Environmental Sciences; subject=Environmental Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ರಾಜಸ್ಥಾನ ವಿಜ್ಞಾನ ಮತ್ತು ತಂತ್ರಜ್ಞಾನ ಇಲಾಖೆಯ ಅಡಿಯಲ್ಲಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತಿರುವ ರಾಜ್ಯ ದೂರ ಸಂವೇದನೆ ಅನ್ವಯಿಕ ಕೇಂದ್ರವು ಎಲ್ಲಿ ಇದೆ?",
+   "options": [
+    "ಜಲಾವಾರ್",
+    "ಅಜ್ಮೇರ್",
+    "ಜೋಧ್ಪುರ್",
+    "ಜೈಪುರ್"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Environmental Sciences; subject=Geography"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಕೆಳಗಿನ ದೇಶಗಳಲ್ಲಿ ಯಾವುದು ವಿಶ್ವದ ಅತಿದೊಡ್ಡ ಅಕ್ಕಿ ಉತ್ಪಾದಕ ರಾಷ್ಟ್ರವಾಗಿದೆ?",
+   "options": [
+    "ಆಸ್ಟ್ರೇಲಿಯಾ",
+    "ಅಮೆರಿಕಾ",
+    "ಭಾರತ",
+    "ಚೀನಾ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Environmental Sciences; subject=Agriculture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಮಧ್ಯಪ್ರದೇಶದ ಯಾವ ಜಿಲ್ಲೆಯಲ್ಲಿ ಕೈಗಾರಿಕಾ ಅಭಿವೃದ್ಧಿ ಕೇಂದ್ರ ಬನ್ಮೋರ್ ಇದೆ?",
+   "options": [
+    "ಮೋರೇನಾ",
+    "ಭಿಂಡ್",
+    "ಶಿವಪುರಿ",
+    "ಗುನಾ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Environmental Sciences; subject=Geography"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಬಾಹ್ಯ ಶಬ್ದದ ಪ್ರಾಥಮಿಕ ಮೂಲವಲ್ಲ?",
+   "options": [
+    "ಅತಿರಿಕ್ತ-ಭೌತಿಕ ಶಬ್ದ",
+    "ವಾತಾವರಣ ಶಬ್ದ",
+    "ತಾಪ ಶಬ್ದ",
+    "ಮಾನವ ನಿರ್ಮಿತ ಶಬ್ದ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Environmental Sciences; subject=Environmental Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "“ರೆಡ್ ಡೇಟಾ ಬುಕ್” ಅನ್ನು ಪ್ರಕಟಿಸುವವರು ಯಾರು?",
+   "options": [
+    "ಯುಎಸ್‌ಇಪಿಎ",
+    "ಐಯುಸಿಎನ್",
+    "ಡಬ್ಲ್ಯುಡಬ್ಲ್ಯುಎಫ್",
+    "ಐಜಿ-ಬಿಪಿ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Environmental Sciences; subject=Environmental Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ರಾಷ್ಟ್ರೀಯ ಆಹಾರ ಭದ್ರತಾ ಮಿಷನ್ ಅನ್ನು ಯಾವ ವಸ್ತು/ವಸ್ತುಗಳ ಉತ್ಪಾದನೆಯನ್ನು ಹೆಚ್ಚಿಸಲು ಪ್ರಾರಂಭಿಸಲಾಯಿತು?",
+   "options": [
+    "ಗೋಧಿ",
+    "ಅಕ್ಕಿ",
+    "ಕಾಳುಗಳು",
+    "ಇವೆಲ್ಲವೂ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Environmental Sciences; subject=Agriculture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "'PM-KISAN' ಯೋಜನೆಯ ಬಗ್ಗೆ ಕೆಳಗಿನ ಹೇಳಿಕೆಗಳನ್ನು ಓದಿ: a. 'ಪ್ರಧಾನ ಮಂತ್ರಿ ಕಿಸಾನ್ ಸಮ್ಮಾನ್ ನಿಧಿ' (PM-KISAN) ಯೋಜನೆಯನ್ನು ಭಾರತ ಸರ್ಕಾರ 2019ರ ಮಧ್ಯಂತರ ಬಜೆಟ್‌ನಲ್ಲಿ ಪರಿಚಯಿಸಿತು. b. ಈ ಯೋಜನೆ 2019ರ ಜನವರಿ 1ರಿಂದ ಜಾರಿಗೆ ಬಂತು. c. ಈ ಯೋಜನೆಯು ಸಣ್ಣ ಮತ್ತು ಅಲ್ಪಭೂಧಾರಕ ರೈತರ ಆರ್ಥಿಕ ಅಗತ್ಯಗಳನ್ನು ಪೂರೈಸಲು ಮತ್ತು ಸರಿಯಾದ ಕೃಷಿ ಆದಾಯವನ್ನು ಖಚಿತಪಡಿಸಲು ವಿವಿಧ ಇನ್ಪುಟ್‌ಗಳನ್ನು ಖರೀದಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ. d. ಪತಿ, ಪತ್ನಿ ಮತ್ತು ಅಪ್ರಾಪ್ತ ಮಕ್ಕಳನ್ನು ಒಳಗೊಂಡ ಕುಟುಂಬವು ಭೂಮಿ ದಾಖಲೆಗಳ ಪ್ರಕಾರ 2 ಹೆಕ್ಟೇರ್ ವರೆಗೆ ಕೃಷಿ ಭೂಮಿಯನ್ನು ಒಟ್ಟಾಗಿ ಹೊಂದಿದ್ದರೆ, ಪ್ರತಿ ಕುಟುಂಬಕ್ಕೆ ವರ್ಷಕ್ಕೆ ರೂ. 6,000 ಲಾಭವನ್ನು ನೀಡಲಾಗುತ್ತದೆ. ಸರಿಯಾದ ಹೇಳಿಕೆಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ:",
+   "options": [
+    "a, c ಮತ್ತು d ಮಾತ್ರ",
+    "b ಮತ್ತು d ಮಾತ್ರ",
+    "a, b ಮತ್ತು c ಮಾತ್ರ",
+    "b, c ಮತ್ತು d ಮಾತ್ರ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Environmental Sciences; subject=Agriculture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಜನವರಿ 2022ರಲ್ಲಿ ಭಾರತದಲ್ಲಿ ಮೊದಲ ಬಾರಿಗೆ ಯುನೈಟೆಡ್ ನೇಷನ್ಸ್ ಡೆವಲಪ್ಮೆಂಟ್ ಪ್ರೋಗ್ರಾಂ (UNDP) ಯುವ ಹವಾಮಾನ ಚಾಂಪಿಯನ್ ಆಗಿ ಆಯ್ಕೆಯಾದ ವಿಷಯ ಸೃಷ್ಟಿಕರ್ತ ಯಾರು?",
+   "options": [
+    "ಪ್ರಾಜಕ್ತಾ ಕೋಲಿ",
+    "ಭುವನ್ ಬಾಮ್",
+    "ಕುಶಾ ಕಪಿಲಾ",
+    "ಆಶಿಷ್ ಚಂಚ್ಲಾನಿ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Environmental Sciences; subject=Environmental Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ವಿವಿಧ ಬೆಳೆಗಳಿಗೆ ಕನಿಷ್ಠ ಬೆಂಬಲ ಬೆಲೆ ನಿಗದಿಪಡಿಸುವ ಕುರಿತು ಶಿಫಾರಸು ಮಾಡುವವರು ಯಾರು?",
+   "options": [
+    "ಭಾರತೀಯ ಕೃಷಿ ಸಂಶೋಧನಾ ಮಂಡಳಿ",
+    "ನಾಬಾರ್ಡ್",
+    "ಕೃಷಿ ವೆಚ್ಚ ಮತ್ತು ಬೆಲೆ ಆಯೋಗ",
+    "ಭಾರತೀಯ ಕೃಷಿ ಸಂಶೋಧನಾ ಸಂಸ್ಥೆ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Environmental Sciences; subject=Agriculture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2021 ರ ಕೃಷಿ ವರದಿಗಳಲ್ಲಿ ಭಾರತದ ಒಟ್ಟು ಬಿತ್ತನೆ ಪ್ರದೇಶ ______ ಮಿಲಿಯನ್ ಹೆಕ್ಟೇರ್ ಎಂದು ಉಲ್ಲೇಖಿಸಲಾಗಿದೆ.",
+   "options": [
+    "239.4",
+    "139.4",
+    "130.00",
+    "102.7"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Environmental Sciences; subject=Agriculture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಭಾರತವು ಇತ್ತೀಚೆಗೆ ಆಫ್ರಿಕಾ ದೇಶಗಳಿಗೆ ಹತ್ತಿ ತಾಂತ್ರಿಕ ಸಹಾಯ ಕಾರ್ಯಕ್ರಮದ ಎರಡನೇ ಹಂತವನ್ನು ಘೋಷಿಸಿದೆ. ಕೆಳಗಿನ ಹೇಳಿಕೆಗಳಲ್ಲಿ ಸರಿಯಾದವುಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ: 1. ಮಾಲಿ, ಬೆನಿನ್, ಬುರ್ಕಿನಾ ಫಾಸೋ ಮತ್ತು ಚಾಡ್ ಗುಂಪನ್ನು ಸಾಮಾನ್ಯವಾಗಿ ಹತ್ತಿ-4 ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ. 2. ಭಾರತದಲ್ಲಿ ಹತ್ತಿ ಬೆಳೆ ರೆಡ್ ಮತ್ತು ಲೇಟರಿಟಿಕ್ ಮಣ್ಣಿನಲ್ಲಿ ವಾಣಿಜ್ಯವಾಗಿ ಉತ್ತಮವಾಗಿ ಬೆಳೆಯುತ್ತದೆ. 3. ಹತ್ತಿ ನಿಗಮ ಆಫ್ ಇಂಡಿಯಾ ಲಿಮಿಟೆಡ್. ಖರೀದಿ ಹಂಗಾಮಿಯ ಪ್ರಾರಂಭದ ಮೊದಲು ಫೇರ್ ಅವರೆಜ್ ಕ್ವಾಲಿಟಿ ಗ್ರೇಡ್ ಕಪಾಸ್‌ಗೆ ಎಂಎಸ್‌ಪಿ ಬಿಡುಗಡೆ ಮಾಡುತ್ತದೆ.",
+   "options": [
+    "ಮಾತ್ರ 1",
+    "ಮಾತ್ರ 1 ಮತ್ತು 3",
+    "ಮಾತ್ರ 2 ಮತ್ತು 3",
+    "1, 2 ಮತ್ತು 3"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Environmental Sciences; subject=Agriculture"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ನೀರಿನ ಸರಬರಾಜಿಗಾಗಿ ಹಸಿರು ಕಟ್ಟಡ ಯೋಜನೆಗಳಲ್ಲಿ ಸಾಮಾನ್ಯವಾಗಿ ಬಳಸುವ ಪೈಪ್ಗಳನ್ನು ______ ಪೈಪ್ಗಳು ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ.",
+   "options": [
+    "ಕ್ಲೋರಿನೇಟೆಡ್ ಪಾಲಿವಿನೈಲ್ ಕ್ಲೋರೈಡ್",
+    "ಪಾಲಿಪ್ರೊಪಿಲೀನ್",
+    "ಪಾಲಿಬ್ಯೂಟಿಲೀನ್",
+    "ಪಾಲಿಥಿಲೀನ್"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Environmental Sciences; subject=Environmental Science"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಭಾರತೀಯ ಮಾನಕ ರೇಖಾಂಶ ಐದು ರಾಜ್ಯಗಳ ಮೂಲಕ ಹಾದುಹೋಗುತ್ತದೆ. ಅವುಗಳಲ್ಲಿ ಮೂರು ಉತ್ತರ ಪ್ರದೇಶ, ಮಧ್ಯ ಪ್ರದೇಶ ಮತ್ತು ಛತ್ತೀಸ್‌ಗಢ. ಉಳಿದ ಎರಡು ರಾಜ್ಯಗಳು ಯಾವುವು?",
+   "options": [
+    "ಆಂಧ್ರ ಪ್ರದೇಶ ಮತ್ತು ಕರ್ನಾಟಕ",
+    "ಒಡಿಶಾ ಮತ್ತು ಆಂಧ್ರ ಪ್ರದೇಶ",
+    "ಕರ್ನಾಟಕ ಮತ್ತು ತಮಿಳುನಾಡು",
+    "ಆಂಧ್ರ ಪ್ರದೇಶ ಮತ್ತು ತಮಿಳುನಾಡು"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Environmental Sciences; subject=Geography"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಕಬ್ಬಿಣದ ಖನಿಜದ ಒಂದು ಅಯಸ್ಕವಾಗಿದೆ?",
+   "options": [
+    "ಮಾಲಚೈಟ್",
+    "ಬಾಕ್ಸೈಟ್",
+    "ಹೀಮಟೈಟ್",
+    "ಕ್ರೋಮೈಟ್"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Environmental Sciences; subject=Earth Sciences"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಕೆಳಗಿನ ಪ್ರಶ್ನೆಯಲ್ಲಿ, ಕೊಟ್ಟಿರುವ ಪರ್ಯಾಯಗಳಲ್ಲಿ ಸಂಬಂಧಿತ ಪದವನ್ನು ಆಯ್ಕೆಮಾಡಿ. ಅಗ್ನಿಪರ್ವತ : ಭೂಮಿ :: ಸುನಾಮಿ : ?",
+   "options": [
+    "ಸಾಗರ",
+    "ಮರಣ",
+    "ತೀರ",
+    "ಮರಳು"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Environmental Sciences; subject=Earth Sciences"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಝಾರ್ಖಂಡ್‌ನ ಉಪ ರಾಜಧಾನಿ ಯಾವುದು?",
+   "options": [
+    "ಸಿತಾರ್ಗಂಜ್",
+    "ಪಲಾಮು",
+    "ಗರ್ಹ್ವಾ, ಲತೇಹರ್",
+    "ದುಮ್ಕಾ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Environmental Sciences; subject=Geography"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಭಾರತದಲ್ಲಿ ಅಳವಡಿಸಲಾದ ಮಾನಕ ಮಳೆ ಗೇಜ್ ಯಾವುದು?",
+   "options": [
+    "ಮೇಲಿನ ಯಾವುದು ಅಲ್ಲ",
+    "ಟಿಪ್ಪಿಂಗ್ ಬಕೆಟ್ ಪ್ರಕಾರ",
+    "ತೂಕದ ಬಕೆಟ್ ಪ್ರಕಾರ",
+    "ನೈಸರ್ಗಿಕ ಸಿಫನ್ ಪ್ರಕಾರ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Environmental Sciences; subject=Earth Sciences"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಕೋರ್ಸ್-ಗ್ರೇನ್, ಕಪ್ಪು ಬಣ್ಣದ, ಒಳಹರಿವು ಉಗ್ಮ ಶಿಲೆಯು ಯಾವುದು, ಇದು ಕಾಂಕ್ರೀಟ್ ಸಂಯೋಜಕ, ರಸ್ತೆ ಆಧಾರ ವಸ್ತು, ಮತ್ತು ರೈಲ್ವೆ ಬಲ್ಲಾಸ್ಟ್‌ಗಾಗಿ ಪುಡಿಮಾಡಿದ ಕಲ್ಲುಗಳಾಗಿ ವ್ಯಾಪಕವಾಗಿ ಬಳಸಲಾಗುತ್ತದೆ?",
+   "options": [
+    "ಕ್ವಾರ್ಟ್ಜೈಟ್",
+    "ಕಾಂಗ್ಲೊಮರೆಟ್",
+    "ಗ್ಯಾಬ್ರೋ",
+    "ಸ್ಯಾಂಡ್‌ಸ್ಟೋನ್"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Environmental Sciences; subject=Earth Sciences"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಮಳೆಯ ಪ್ರಮಾಣ ಅವಲಂಬಿತವಾಗಿರುವುದು:",
+   "options": [
+    "ವಾಯು ಒತ್ತಡ",
+    "ವಾತಾವರಣದಲ್ಲಿ ತೇವಾಂಶ",
+    "ನೀರು ಚಕ್ರ",
+    "ತಾಪಮಾನ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Environmental Sciences; subject=Earth Sciences"
+  }
+ ]
+}

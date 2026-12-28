@@ -1,0 +1,432 @@
+{
+ "name": "Kannada MILU — Law & Governance",
+ "description": "Real benchmark MCQ from AI4Bharat MILU-1.5 (Kannada, validation split), Law & Governance domain. Original question/options/answer unmodified.",
+ "language": "kannada",
+ "category": "law-governance",
+ "difficulty": "medium",
+ "source": "AI4Bharat MILU-1.5 (validation split)",
+ "sourceUrl": "https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+ "license": "CC-BY-4.0",
+ "questions": [
+  {
+   "type": "mcq",
+   "questionText": "ರಾಷ್ಟ್ರೀಯ ಮಾನವ ಹಕ್ಕುಗಳ ಆಯೋಗದ ಮೊದಲ ಬಹುಮಾನವನ್ನು ಇತ್ತೀಚೆಗೆ ಯಾವ ಚಲನಚಿತ್ರಕ್ಕೆ ನೀಡಲಾಗಿದೆ?",
+   "options": [
+    "ಪಿಂಕ್",
+    "ಬ್ಲಾಕ್ ಅಂಡ್ ವೈಟ್",
+    "ರೆಡ್ ಅಂಡ್ ವೈಟ್",
+    "ಬ್ಲಾಕ್"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Law & Governance; subject=Ethics and Human Rights"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಕೇಂದ್ರ ಸಶಸ್ತ್ರ ಪೊಲೀಸ್ ಪಡೆ (CAPF)?",
+   "options": [
+    "ಸಿಬಿಐ",
+    "ಎನ್‌ಐಎ",
+    "ಸಿಐಎಸ್‌ಎಫ್",
+    "ಎನ್‌ಪಿಎ"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Law & Governance; subject=Defense and Security"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2019 ರಲ್ಲಿ 'ಆರ್ಮಿ ಸ್ಕೌಟ್ಸ್ ಮಾಸ್ಟರ್ಸ್ ಸ್ಪರ್ಧೆ' ಯಾವ ನಗರದಲ್ಲಿ ನಡೆಯಿತು?",
+   "options": [
+    "ಪುಣೆ",
+    "ವಿಶಾಖಪಟ್ಟಣ",
+    "ಸೂರತ್",
+    "ಜೈಸಲ್ಮೇರ್"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Law & Governance; subject=Defense and Security"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಹಿಲರಿ ಕ್ಲಿಂಟನ್ ಅವರ ಹೊಸ ಪುಸ್ತಕವು ಜೂನ್, 2014 ರಲ್ಲಿ ಬಿಡುಗಡೆಗೊಂಡಿದ್ದು,",
+   "options": [
+    "ಲಿವಿಂಗ್ ಹಿಸ್ಟರಿ",
+    "ಹಾರ್ಡ್ ಚಾಯ್ಸಸ್",
+    "ಎ ಟೆರಿಬಲ್ ಬ್ಯೂಟಿ",
+    "ದಿ ಗರ್ಲ್ ಆನ್ ದಿ ಟ್ರೈನ್"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಜನವರಿ 2020ರಲ್ಲಿ, ಭಾರತೀಯ ಮಹಾಸಾಗರ ಪ್ರದೇಶದಲ್ಲಿ ಸಮುದ್ರದ ಭದ್ರತೆ ಖಚಿತಪಡಿಸಲು ಮತ್ತು ಗುಪ್ತಚರ ಮಾಹಿತಿಗಳ ಹಂಚಿಕೆಯನ್ನು ಬಲಪಡಿಸಲು ಭಾರತವು ಈ ಕೆಳಗಿನ ಯಾವ ದೇಶಗಳೊಂದಿಗೆ ಸಹಕಾರವನ್ನು ಮತ್ತಷ್ಟು ಬಲಪಡಿಸಲು ಒಪ್ಪಿಕೊಂಡಿದೆ?",
+   "options": [
+    "ಮಾಲ್ಡೀವ್ಸ್",
+    "ಶ್ರೀಲಂಕಾ",
+    "ಭೂತಾನ್",
+    "ನೇಪಾಳ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Law & Governance; subject=Defense and Security"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಭಾರತದ ಸಂವಿಧಾನದಲ್ಲಿ ರಾಜ್ಯದ ನೀತಿ ನಿರ್ದೇಶಕ ತತ್ವಗಳನ್ನು ಉಲ್ಲೇಖಿಸುವ ಸರಿಯಾದ ಜೋಡಿಯನ್ನು ಗುರುತಿಸಿ -",
+   "options": [
+    "ಸಮಾನ ನ್ಯಾಯ ಮತ್ತು ಉಚಿತ ಕಾನೂನು ಸಹಾಯ – ವಿಧಿ 42",
+    "ಕೃಷಿ ಮತ್ತು ಪಶುಸಂಗೋಪನದ ಸಂಘಟನೆ – ವಿಧಿ 43",
+    "ಗ್ರಾಮ ಪಂಚಾಯತ್‌ಗಳ ಸಂಘಟನೆ – ವಿಧಿ 41",
+    "ಪುರುಷರು ಮತ್ತು ಮಹಿಳೆಯರಿಗೆ ಸಮಾನ ಕೆಲಸಕ್ಕೆ ಸಮಾನ ವೇತನ – ವಿಧಿ 39"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Law & Governance; subject=Law and Ethics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಮೂವರು ಹಂತದ ಪಂಚಾಯತಿ ರಾಜ್ ವ್ಯವಸ್ಥೆಯಲ್ಲಿ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಮಧ್ಯಮ ಘಟಕವಾಗಿದೆ?",
+   "options": [
+    "ಗ್ರಾಮ ಪಂಚಾಯತ್",
+    "ಪಂಚಾಯತ್ ಸಮಿತಿ",
+    "ಜಿಲ್ಲಾ ಪರಿಷತ್",
+    "ಗ್ರಾಮ ಸಭೆ"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಭಾರತದಲ್ಲಿ ಮತದಾನದ ವಯಸ್ಸನ್ನು 21 ವರ್ಷಗಳಿಂದ 18 ವರ್ಷಗಳಿಗೆ ಇಳಿಸಿದ ಸಂವಿಧಾನ ತಿದ್ದುಪಡಿ ಮಸೂದೆ ಯಾವುದು?",
+   "options": [
+    "56",
+    "59",
+    "61",
+    "52"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Law & Governance; subject=Law and Ethics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "2018ರಲ್ಲಿ ಬೆಲಾವಾನ್‌ನಲ್ಲಿ ನಡೆದ 'ಭಾರತ-ಇಂಡೋನೇಷ್ಯಾ ಸಂಯೋಜಿತ ಪೆಟ್ರೋಲ್' ಯಾವ ಆವೃತ್ತಿಯಾಗಿದೆ?",
+   "options": [
+    "32ನೇ",
+    "30ನೇ",
+    "25ನೇ",
+    "28ನೇ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Law & Governance; subject=Defense and Security"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಭಾರತದ ರಾಷ್ಟ್ರಪತಿ ಅಥವಾ ಉಪರಾಷ್ಟ್ರಪತಿಯ ಚುನಾವಣೆಗೆ ಸಂಬಂಧಿಸಿದ ಅನುಮಾನಗಳು ಮತ್ತು ವಿವಾದಗಳನ್ನು ಈ ಕೆಳಗಿನ ಯಾವ ಸಂಸ್ಥೆ ನಿರ್ಧರಿಸುತ್ತದೆ?",
+   "options": [
+    "ಭಾರತದ ಚುನಾವಣಾ ಆಯೋಗ",
+    "ಭಾರತದ ಸುಪ್ರೀಂ ಕೋರ್ಟ್",
+    "ಸಂಯುಕ್ತ ಸಂಸತ್ತೀಯ ಸಮಿತಿ",
+    "ಭಾರತದ ಅಟಾರ್ನಿ ಜನರಲ್"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಸೂಪರ್‌ಸೋನಿಕ್ ಕ್ರೂಸ್ ಕ್ಷಿಪಣಿ ಬ್ರಹ್ಮೋಸ್ ಈ ಕೆಳಗಿನ ಯಾವ ದೇಶಗಳ ಜಂಟಿ ಯೋಜನೆ?",
+   "options": [
+    "ಭಾರತ ಮತ್ತು ರಷ್ಯಾ",
+    "ಭಾರತ ಮತ್ತು ಚೀನಾ",
+    "ಭಾರತ ಮತ್ತು ಇಸ್ರೇಲ್",
+    "ಮೇಲಿನವು ಯಾವುದೂ ಅಲ್ಲ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Law & Governance; subject=Defense and Security"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಪ್ರಸ್ತುತ (ಜೂನ್, 2023) ಭಾರತ ಸೇನೆಯ ಮುಖ್ಯಸ್ಥರು ಯಾರು?",
+   "options": [
+    "ಮನೋಜ್ ಪಾಂಡೆ",
+    "ಆರ್. ಹರಿ ಕುಮಾರ್",
+    "ಮಂಗಲ್ ರೈ",
+    "ಗುರ್ಬಿರ್ಪಾಲ್ ಸಿಂಗ್"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Law & Governance; subject=Defense and Security"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಛತ್ತೀಸ್‌ಗಢ್‌ನಲ್ಲಿನ ಎಲ್ಲಾ ಮಹಾನಗರ ಪಾಲಿಕೆಗಳ ಚುನಾವಣೆಯ ಮೇಲ್ವಿಚಾರಣೆ, ನಿರ್ದೇಶನ ಮತ್ತು ನಿಯಂತ್ರಣಕ್ಕಾಗಿ ಯಾವ ವಿಧಿಯಲ್ಲಿ ಪ್ರಾವಧಾನವಿದೆ?",
+   "options": [
+    "ವಿಧಿ 243 (ಖ)",
+    "ವಿಧಿ 243 (ಕ)",
+    "ವಿಧಿ 241 (ಗ)",
+    "ಈವುಗಳಲ್ಲಿ ಯಾವುದೂ ಅಲ್ಲ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಮಹಾರಾಷ್ಟ್ರದ ಶಾಸನ ಸಮಿತಿಯ ವ್ಯವಸ್ಥೆಯ ಕುರಿತು ಕೆಳಗಿನ ಹೇಳಿಕೆಗಳಲ್ಲಿ ಯಾವುದು ಸರಿಯಲ್ಲ?",
+   "options": [
+    "ಸಾರ್ವಜನಿಕ ಖಾತೆಗಳ ಸಮಿತಿ: ಈ ಸಮಿತಿಯ ಸದಸ್ಯರು ಹೊಸ ಸಮಿತಿ ರಚನೆಯಾಗುವವರೆಗೆ ಪದವಿಯಲ್ಲಿ ಇರುತ್ತಾರೆ.",
+    "ಅಂದಾಜು ಸಮಿತಿ: ಈ ಸಮಿತಿಯ ಎಲ್ಲಾ ಸದಸ್ಯರು ಕೇವಲ ವಿಧಾನಸಭೆಯಿಂದ ಮಾತ್ರ.",
+    "ಸಾರ್ವಜನಿಕ ಉದ್ಯಮಗಳ ಸಮಿತಿ: ಈ ಸಮಿತಿಯ ಸದಸ್ಯರು ಎರಡೂ ಸದನಗಳಿಂದ ಇದ್ದಾರೆ.",
+    "ನಿಯಮ ಸಮಿತಿ: ಸಭಾಧ್ಯಕ್ಷರು ಈ ಸಮಿತಿಯ ಹುದ್ದೆಯ ಅಧ್ಯಕ್ಷರಾಗಿರುತ್ತಾರೆ."
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "1882ರಲ್ಲಿ ಭಾರತಕ್ಕೆ ಸ್ಥಳೀಯ ಸ್ವಯಂ ಆಡಳಿತವನ್ನು ಪರಿಚಯಿಸಿದವರು ಯಾರು?",
+   "options": [
+    "ಲಾರ್ಡ್ ಕರ್ಝನ್",
+    "ಲಾರ್ಡ್ ವೆಲ್ಲೆಸ್ಲಿ",
+    "ಲಾರ್ಡ್ ರಿಪ್ಪನ್",
+    "ಲಾರ್ಡ್ ಹಾಸ್ಟಿಂಗ್"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಸಾಂವಿಧಾನಿಕವಾಗಿ ಎಷ್ಟು ಮೂಲಭೂತ ಕರ್ತವ್ಯಗಳನ್ನು ನೀಡಲಾಗಿದೆ?",
+   "options": [
+    "೧೧",
+    "೯",
+    "೧೦",
+    "೧೨"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Law & Governance; subject=Law and Ethics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಭಾರತದಲ್ಲಿ ಅಭಿವೃದ್ಧಿಪಡಿಸಿದ ಟ್ಯಾಂಕ್ ವಿರೋಧಿ ಮಾರ್ಗದರ್ಶಿತ ಕ್ಷಿಪಣಿ ಯಾವುದು __________.",
+   "options": [
+    "ಪೃಥ್ವಿ",
+    "ನಾಗ್",
+    "ತ್ರಿಶೂಲ್",
+    "ಬ್ರಹ್ಮೋಸ್"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Law & Governance; subject=Defense and Security"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಮಧ್ಯಯುಗದ ಸರ್ಕಾರವು ಸಂಯುಕ್ತ ರಚನೆಯಾಗಿತ್ತು. ಇದು ಸಂಯೋಜನೆಯಾಗಿತ್ತು,",
+   "options": [
+    "ಪರ್ಸೋ-ಅರೇಬಿಕ್, ತುರ್ಕೋ-ಮಂಗೋಲ್ (ಮಧ್ಯ ಏಷ್ಯನ್)",
+    "ಪರ್ಸೋ-ಅರೇಬಿಕ್, ತುರ್ಕೋ-ಮಂಗೋಲ್ - ಭಾರತೀಯ ಅಂಶಗಳು",
+    "ಪರ್ಸೋ-ಅರೇಬಿಕ್",
+    "ತುರ್ಕೋ-ಮಂಗೋಲ್ (ಮಧ್ಯ ಏಷ್ಯನ್)"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಯಾವ ದೇಶವು ತನ್ನ ಮೊದಲ ಹೈಡ್ರೋಜನ್ ಬಾಂಬ್ ಪರೀಕ್ಷೆಯನ್ನು ನಡೆಸಿದೆಯೆಂದು ಘೋಷಿಸಿದೆ?",
+   "options": [
+    "ದಕ್ಷಿಣ ಕೊರಿಯಾ",
+    "ಉತ್ತರ ಕೊರಿಯಾ",
+    "ಚೀನಾ",
+    "ಜಪಾನ್"
+   ],
+   "correctAnswer": "B",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Law & Governance; subject=Defense and Security"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಭಾರತದಲ್ಲಿ, ಕೆಳಗಿನ ಯಾವ ಸಂಸ್ಥೆಯು ಸಂವಿಧಾನಾತ್ಮಕ ಸ್ವಭಾವ ಹೊಂದಿದೆ?",
+   "options": [
+    "ನೀತಿ ಆಯೋಗ",
+    "ರಾಷ್ಟ್ರೀಯ ಮಾನವ ಹಕ್ಕು ಆಯೋಗ",
+    "ಕೇಂದ್ರ ಎಚ್ಚರಿಕೆ ಆಯೋಗ",
+    "ಹಣ ಆಯೋಗ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Law & Governance; subject=Law and Ethics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಪಾಕಿಸ್ತಾನವು ಮಧ್ಯಮ ಶ್ರೇಣಿಯ ಶಾಹೀನ್-III ಬ್ಯಾಲಿಸ್ಟಿಕ್ ಕ್ಷಿಪಣಿಯನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಪರೀಕ್ಷಿಸಿದೆ. ಶಾಹೀನ್-III ಯ ಉಡಾವಣೆ ಮೋಡ್ ಯಾವುದು?",
+   "options": [
+    "ಭೂಮಿಯಿಂದ ಭೂಮಿಗೆ ಕ್ಷಿಪಣಿ",
+    "ಭೂಮಿಯಿಂದ ಗಗನಕ್ಕೆ ಕ್ಷಿಪಣಿ",
+    "ಭೂಮಿ (ತೀರ) ಯಿಂದ ಸಮುದ್ರಕ್ಕೆ ಕ್ಷಿಪಣಿ",
+    "ಸಮುದ್ರದಿಂದ ಭೂಮಿ (ತೀರ) ಗೆ ಕ್ಷಿಪಣಿ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Law & Governance; subject=Defense and Security"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಯಾವ ಕಾನೂನಿನ ಮೂಲಕ, ಶಾಸನಸಭೆಯ ಸದಸ್ಯರು ಬಜೆಟ್ ಅನ್ನು ಟೀಕಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ?",
+   "options": [
+    "ಭಾರತೀಯ ಮಂಡಳಿ ಕಾಯಿದೆ-1892",
+    "ಭಾರತೀಯ ಮಂಡಳಿ ಕಾಯಿದೆ-1861",
+    "ಭಾರತೀಯ ಮಂಡಳಿ ಕಾಯಿದೆ-1909",
+    "ಭಾರತ ಸರ್ಕಾರ ಕಾಯಿದೆ-1919"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಫೆಬ್ರವರಿ - ಮಾರ್ಚ್ 2022 ರಲ್ಲಿ ನಡೆದ ರಾಜ್ಯ ವಿಧಾನಸಭಾ ಚುನಾವಣೆಯಲ್ಲಿ ಆಮ್ ಆದ್ಮಿ ಪಾರ್ಟಿ (AAP) ಯಾವ ರಾಜ್ಯದಲ್ಲಿ ಸರ್ಕಾರ ರಚಿಸಿತು?",
+   "options": [
+    "ಗೋವಾ",
+    "ಮಣಿಪುರ",
+    "ಉತ್ತರ ಪ್ರದೇಶ",
+    "ಪಂಜಾಬ್"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ರಾಷ್ಟ್ರೀಯ ಮಾನವ ಹಕ್ಕು ಆಯೋಗದ ಅಧ್ಯಕ್ಷರು ಮತ್ತು ಇತರ ಸದಸ್ಯರ ನೇಮಕಾತಿಗೆ ಶಿಫಾರಸುಗಳಿಗಾಗಿ ರಚಿಸಲಾದ ಸಮಿತಿಯ ಸದಸ್ಯರಲ್ಲದವರು ಯಾರು?",
+   "options": [
+    "ಪ್ರಧಾನಮಂತ್ರಿ",
+    "ಲೋಕಸಭೆಯ ಸ್ಪೀಕರ್",
+    "ಲೋಕಸಭೆಯ ವಿರೋಧ ಪಕ್ಷದ ನಾಯಕ",
+    "ರಾಜ್ಯಸಭೆಯ ಅಧ್ಯಕ್ಷರು"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Law & Governance; subject=Ethics and Human Rights"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಯಾರು ಹೇಳಿದರು, ಸಂವಿಧಾನ ಸಭೆಯೇ ದೇಶಕ್ಕೆ ಸ್ಥಳೀಯವಾದ ಮತ್ತು ಜನರ ಇಚ್ಛೆಯನ್ನು ನಿಜವಾಗಿಯೂ ಮತ್ತು ಸಂಪೂರ್ಣವಾಗಿ ಪ್ರತಿನಿಧಿಸುವ ಸಂವಿಧಾನವನ್ನು ರಚಿಸಬಲ್ಲದು?",
+   "options": [
+    "ಮಹಾತ್ಮ ಗಾಂಧಿ",
+    "ಡಾ. ಬಿ.ಆರ್. ಅಂಬೇಡ್ಕರ್",
+    "ಜವಾಹರಲಾಲ್ ನೆಹರು",
+    "ಅ್ಯಾನಿ ಬೆಸಂಟ್"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Law & Governance; subject=Law and Ethics"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಲಂಡನ್ ಆಧಾರಿತ ಮಾನವ ಹಕ್ಕು ಸಂಸ್ಥೆಯು ನಡೆಸಿದ ಸಮೀಕ್ಷೆಯ ಪ್ರಕಾರ, ಕೆಳಗಿನ ಯಾವ ದೇಶವು ವಿಶ್ವದ ಅತಿದೊಡ್ಡ ರಾಜ್ಯದ ಮರಣದಂಡನೆ ನೀಡುವ ದೇಶವಾಗಿದೆ?",
+   "options": [
+    "ಇರಾನ್",
+    "ಇರಾಕ್",
+    "ಚೀನಾ",
+    "ಪಾಕಿಸ್ತಾನ"
+   ],
+   "correctAnswer": "A",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Law & Governance; subject=Ethics and Human Rights"
+  },
+  {
+   "type": "mcq",
+   "questionText": "15 ಜುಲೈ 1948 ರಂದು 'ಏಕತೆ ಮತ್ತು ಶಿಸ್ತು' ಎಂಬ ಧ್ಯೇಯವಾಕ್ಯದೊಂದಿಗೆ ಯಾವ ಸಂಸ್ಥೆಯನ್ನು ಸ್ಥಾಪಿಸಲಾಯಿತು?",
+   "options": [
+    "RIMC",
+    "NDA",
+    "NCC",
+    "IMA"
+   ],
+   "correctAnswer": "C",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Law & Governance; subject=Defense and Security"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಅತಿ ಶ್ರೇಷ್ಠ ಶಾಂತಿಯುತ ಸಮಯದ ಶೌರ್ಯ ಪ್ರಶಸ್ತಿ _______ ಆಗಿದೆ.",
+   "options": [
+    "ವೀರ ಚಕ್ರ",
+    "ಪರಮ ವೀರ ಚಕ್ರ",
+    "ಮಹಾವೀರ ಚಕ್ರ",
+    "ಅಶೋಕ್ ಚಕ್ರ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Law & Governance; subject=Defense and Security"
+  },
+  {
+   "type": "mcq",
+   "questionText": "1907 ರ ಕಾಂಗ್ರೆಸ್ ಅಧಿವೇಶನದಲ್ಲಿ ಮಿತವ್ಯಯಿಗಳು ಮತ್ತು ತೀವ್ರವಾದಿಗಳ ನಡುವಿನ ಪ್ರಮುಖ ವ್ಯತ್ಯಾಸ ಯಾವುದು?",
+   "options": [
+    "ಸತ್ಯಾಗ್ರಹ",
+    "ಸ್ವರಾಜ್",
+    "ಶಿಕ್ಷಣ",
+    "ಬಹಿಷ್ಕಾರ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Law & Governance; subject=Politics and Governance"
+  },
+  {
+   "type": "mcq",
+   "questionText": "ಭಾರತದ ಸಂವಿಧಾನದ ಪ್ರಕಾರ, ಸಂವಿಧಾನ ತಿದ್ದುಪಡಿ ಮಸೂದೆಯನ್ನು ಯಾವ ಸಂಸತ್ತಿನ ಸದನ ಅಂಗೀಕರಿಸುತ್ತದೆ?",
+   "options": [
+    "ಎರಡೂ, ಮೇಲ್ಮನೆ ಮತ್ತು ಕೀಳ್ಮನೆ ಒಟ್ಟಿಗೆ",
+    "ಕೀಳ್ಮನೆ",
+    "ಮೇಲ್ಮನೆ",
+    "ಎರಡೂ, ಮೇಲ್ಮನೆ ಮತ್ತು ಕೀಳ್ಮನೆ ಪ್ರತ್ಯೇಕವಾಗಿ"
+   ],
+   "correctAnswer": "D",
+   "explanation": "",
+   "language": "kannada",
+   "sourceRef": "MILU-1.5 Kannada validation; domain=Law & Governance; subject=Law and Ethics"
+  }
+ ]
+}
